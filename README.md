@@ -1,0 +1,62 @@
+# Qing Audio — QQ Daddy Slim Manual
+
+The trilingual user and architecture manual for **QQ Daddy Slim**, built with Sphinx, MyST Markdown, Furo, and sphinx-design. The manual is available in English, Simplified Chinese, and Japanese, and distinguishes implemented features from partial, planned, and out-of-scope work.
+
+- Documentation source: `docs/source/`
+- Application source: [Qing-Audio/qq-daddy-slim](https://github.com/Qing-Audio/qq-daddy-slim)
+- Public downloads: [Qing-Audio/qq-daddy-slim-release](https://github.com/Qing-Audio/qq-daddy-slim-release/releases)
+- Documentation template: [brucekomike/furo-embeded](https://github.com/brucekomike/furo-embeded) at `ac7d375`
+
+## Local build
+
+From the repository root, either create the template's shell environment or use your own virtual environment:
+
+```bash
+bash bin/venv.sh
+python -m pip install -r docs/requirements.txt
+make -C docs html
+```
+
+`bin/venv.sh` creates `$HOME/.venv` when needed and starts a shell with it activated. To keep everything inside this checkout instead:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r docs/requirements.txt
+make -C docs html
+```
+
+The site is written to `docs/build/html/index.html`. A direct Sphinx invocation is equivalent:
+
+```bash
+python -m sphinx -M html docs/source docs/build
+```
+
+### Windows Git Bash notes
+
+Use `python` rather than `python3` if `python3` opens the Microsoft Store stub. Activate the checkout environment with:
+
+```bash
+source .venv/Scripts/activate
+python -m pip install -r docs/requirements.txt
+make -C docs html
+```
+
+If `make` is unavailable, run `python -m sphinx -M html docs/source docs/build` after activation. In Command Prompt, activate with `.venv\Scripts\activate`; in PowerShell, use `.venv\Scripts\Activate.ps1`.
+
+For a live-reloading local server, run `bash bin/live-docs.sh` with the environment activated.
+
+## Enable GitHub Pages
+
+The included Actions workflow deploys with the native GitHub Pages method. After the repository exists on GitHub, authenticate `gh` with an account that can administer repository Pages, inspect the read-only plan, and then apply it:
+
+```bash
+bin/enable-gh-pages.sh --repo Qing-Audio/qq-daddy-slim-docs
+bin/enable-gh-pages.sh --repo Qing-Audio/qq-daddy-slim-docs --apply
+```
+
+The first site deployment still requires a successful run of `.github/workflows/build.yml` on `main`.
+
+## Manual status
+
+Content is based on the local `qq-daddy-slim` source at `3cc93ee`, QQ-Daddy upstream source at `c5a5cf1`, the v0.5 route specification, and the current local release catalog. The catalog identifies Windows stable version `0.3.0`; some source features are newer development work, while macOS netinstall entries still point to the published `v0.1.0` assets. Each page labels these differences rather than presenting plans as shipped features.

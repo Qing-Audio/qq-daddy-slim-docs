@@ -1,0 +1,93 @@
+/* Minimal Furo-compatible progress bars.
+ * Uses Furo CSS variables so light and dark themes both stay high-contrast.
+ * Gracefully degrades to plain percentage text in Markdown viewers (e.g. GitHub).
+ * Keeps `.vibe-progress*` aliases for backward compatibility.
+ */
+.furo-progress,
+.vibe-progress {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 7.5rem;
+  width: 100%;
+  max-width: 12rem;
+  height: 1.15rem;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--color-background-border, #e5e7eb);
+  vertical-align: middle;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.furo-progress__fill,
+.vibe-progress__fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.2s ease;
+  background: var(--color-brand-primary, #2563eb);
+}
+
+.furo-progress__fill.pb-done,
+.vibe-progress__fill.pb-done {
+  background: #16a34a;
+}
+
+.furo-progress__fill.pb-partial,
+.vibe-progress__fill.pb-partial {
+  background: #2563eb;
+}
+
+.furo-progress__fill.pb-progress,
+.vibe-progress__fill.pb-progress {
+  background: #d97706;
+}
+
+.furo-progress__fill.pb-planned,
+.vibe-progress__fill.pb-planned {
+  background: #64748b;
+}
+
+.furo-progress__fill.pb-blocked,
+.vibe-progress__fill.pb-blocked {
+  background: #dc2626;
+}
+
+.furo-progress__label,
+.vibe-progress__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-foreground-primary, #111827);
+  text-shadow: 0 0 3px var(--color-background-primary, #ffffff);
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-color-scheme: dark) {
+  body:not([data-theme="light"]) .furo-progress__label,
+  body:not([data-theme="light"]) .vibe-progress__label {
+    color: #f8fafc;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.75);
+  }
+}
+
+body[data-theme="dark"] .furo-progress__label,
+body[data-theme="dark"] .vibe-progress__label {
+  color: #f8fafc;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.75);
+}
+
+@media print {
+  .furo-progress,
+  .furo-progress__fill,
+  .vibe-progress,
+  .vibe-progress__fill {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

@@ -1,0 +1,20 @@
+{%- extends "!page.html" -%}
+
+{%- block footer -%}
+{{ super() }}
+{%- if builder != 'epub' -%}
+<div class="footer-contribute">
+  <ul>
+    <li>
+      <a href="https://github.com/Qing-Audio/qq-daddy-slim-docs">Documentation repository</a>
+    </li>
+    <li>
+      <a href="https://github.com/Qing-Audio/qq-daddy-slim-docs/issues">Report a documentation issue</a>
+    </li>
+    <li>
+      <a href="https://github.com/Qing-Audio/qq-daddy-slim-release/releases">QQ Daddy Slim releases</a>
+    </li>
+  </ul>
+</div>
+{%- endif -%}
+{%- endblock footer -%}
