@@ -35,7 +35,18 @@ jobs:
           ref: main
           path: main-source
 
+      - name: Check for v0.5 branch
+        id: versions
+        run: |
+          refs="$(git -C main-source ls-remote origin refs/heads/v0.5)"
+          if [ -n "$refs" ]; then
+            echo "has_v05=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_v05=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout v0.5 documentation
+        if: steps.versions.outputs.has_v05 == 'true'
         uses: actions/checkout@v4.2.2
         with:
           ref: v0.5
@@ -47,28 +58,31 @@ jobs:
           python-version: '3.12'  # Or your Python version
 
       - name: Install dependencies
-        run: |
-          cd docs
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt
+        run: python -m pip install -r main-source/docs/requirements.txt
 
       - name: Build main documentation
         run: python main-source/bin/build-docs.py
         env:
           DOCS_VERSION: main
+          DOCS_INCLUDE_V05: ${{ steps.versions.outputs.has_v05 }}
 
       - name: Build v0.5 documentation
+        if: steps.versions.outputs.has_v05 == 'true'
         run: python v0.5-source/bin/build-docs.py
 
       - name: Assemble versioned site
+        env:
+          HAS_V05: ${{ steps.versions.outputs.has_v05 }}
         run: |
           python - <<'PY'
+          import os
           from pathlib import Path
           import shutil
 
           site = Path("site")
           shutil.copytree("main-source/docs/build/html", site)
-          shutil.copytree("v0.5-source/docs/build/html", site / "v0.5")
+          if os.environ["HAS_V05"] == "true":
+              shutil.copytree("v0.5-source/docs/build/html", site / "v0.5")
           PY
 
       - name: Setup Pages

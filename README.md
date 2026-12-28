@@ -72,9 +72,10 @@ The manual uses the template's built-in sidebar language switcher
 - **简体中文** and **日本語** are gettext catalogs under
   `docs/source/locale/<language>/LC_MESSAGES/` and deploy below `zh_CN/` and
   `ja_JP/` respectively.
-- The selector links to the same page in each language and between **Latest
-  (main)** and **v0.5**. GitHub Actions builds both branches and places the
-  frozen v0.5 site below `/v0.5/`; untranslated strings fall back to English.
+- The selector links between **Latest (main)** and **v0.5** when the `v0.5`
+  branch exists on GitHub. Actions skips the archived build and hides its
+  selector entry until that branch is published; once available, it places the
+  frozen v0.5 site below `/v0.5/`. Untranslated strings fall back to English.
 
 ## Translation workflow
 

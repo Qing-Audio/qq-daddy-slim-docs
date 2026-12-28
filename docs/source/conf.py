@@ -155,9 +155,17 @@ LANGUAGES = (
 )
 FALLBACK_LANGUAGE = "en"
 DOCS_VERSION = os.environ.get("DOCS_VERSION", "main")
+DOCS_INCLUDE_V05 = os.environ.get("DOCS_INCLUDE_V05", "true").lower() in {
+    "1",
+    "true",
+    "yes",
+}
 DOC_VERSIONS = (
     {"code": "main", "name": "Latest (main)", "prefix": "", "home": "manual"},
-    {"code": "v0.5", "name": "v0.5", "prefix": "v0.5", "home": "index"},
+) + (
+    ({"code": "v0.5", "name": "v0.5", "prefix": "v0.5", "home": "index"},)
+    if DOCS_INCLUDE_V05
+    else ()
 )
 if DOCS_VERSION not in {item["code"] for item in DOC_VERSIONS}:
     raise ValueError(f"Unsupported DOCS_VERSION: {DOCS_VERSION}")
