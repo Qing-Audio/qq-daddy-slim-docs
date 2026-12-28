@@ -26,7 +26,7 @@ python -m pip install -r docs/requirements.txt
 make -C docs html
 ```
 
-The site is written to `docs/build/html/index.html`. A direct build of all three editions is:
+The browser-language landing page is written to `docs/build/html/index.html`, with the English manual at `docs/build/html/manual.html`. A direct build of all three editions is:
 
 ```bash
 python bin/build-docs.py
@@ -63,13 +63,18 @@ The manual uses the template's built-in sidebar language switcher
 (`docs/source/_templates/sidebar/version-language-selector.html`, populated per page by
 `docs/source/conf.py` via the `html-page-context` hook).
 
-- **English is the main edition** and lives at the documentation root
-  (`docs/source/index.md`, `install.md`, `features.md`, `tools.md`,
-  `gpu-and-slots.md`, `releases.md`), so `/` serves the English manual.
+- `/` serves the upstream `version-landing.html` template. After a cancellable
+  10-second countdown, it opens the latest manual in the browser's preferred
+  available language, falling back to English.
+- **English is the main edition** and lives at root-relative paths such as
+  `manual.html`, `install.html`, and `features.html`; its home source is
+  `docs/source/manual.md`.
 - **简体中文** and **日本語** are gettext catalogs under
-  `docs/source/locale/<language>/LC_MESSAGES/`.
-- The switcher links to the same page in each language; untranslated strings fall back to
-  the English source.
+  `docs/source/locale/<language>/LC_MESSAGES/` and deploy below `zh_CN/` and
+  `ja_JP/` respectively.
+- The selector links to the same page in each language and between **Latest
+  (main)** and **v0.5**. GitHub Actions builds both branches and places the
+  frozen v0.5 site below `/v0.5/`; untranslated strings fall back to English.
 
 ## Translation workflow
 

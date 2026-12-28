@@ -3,6 +3,7 @@
 
 import subprocess
 import sys
+import os
 from pathlib import Path
 
 
@@ -18,6 +19,8 @@ def main():
         if language != "en":
             output /= language
         doctrees = BUILD / "doctrees" / language
+        environment = os.environ.copy()
+        environment.setdefault("DOCS_VERSION", "main")
         command = [
             sys.executable,
             "-m",
@@ -32,7 +35,7 @@ def main():
             str(SOURCE),
             str(output),
         ]
-        subprocess.run(command, cwd=ROOT, check=True)
+        subprocess.run(command, cwd=ROOT, env=environment, check=True)
 
 
 if __name__ == "__main__":

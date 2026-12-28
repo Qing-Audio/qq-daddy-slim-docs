@@ -2,6 +2,7 @@
 #
 # For the full list of built-in configuration values, see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
+import os
 import posixpath
 
 # -- Project information -----------------------------------------------------
@@ -13,6 +14,7 @@ author = 'Qing Audio'
 release = '0.3.0'
 version = release
 language = 'en'
+root_doc = 'manual'
 locale_dirs = ['locale/']
 gettext_compact = False
 
@@ -152,29 +154,82 @@ LANGUAGES = (
     },
 )
 FALLBACK_LANGUAGE = "en"
+DOCS_VERSION = os.environ.get("DOCS_VERSION", "main")
+DOC_VERSIONS = (
+    {"code": "main", "name": "Latest (main)", "prefix": "", "home": "manual"},
+    {"code": "v0.5", "name": "v0.5", "prefix": "v0.5", "home": "index"},
+)
+if DOCS_VERSION not in {item["code"] for item in DOC_VERSIONS}:
+    raise ValueError(f"Unsupported DOCS_VERSION: {DOCS_VERSION}")
+
+
+def _version_language_urls(version, page):
+    """Return page URLs for every language in a documentation version."""
+    return {
+        lang["code"]: posixpath.join(
+            version["prefix"], lang["prefix"], f"{page}.html"
+        )
+        for lang in LANGUAGES
+    }
+
+
+# Replace the normal root document with the upstream browser-language landing
+# page. The manual itself remains available as manual.html in each language.
+html_additional_pages = {"index": "version-landing.html"}
+html_context = {
+    "version_landing": {
+        "title": project,
+        "description": "Choose a language and documentation version.",
+        "fallback_language": FALLBACK_LANGUAGE,
+        "redirect_seconds": 10,
+        "languages": [
+            {
+                "code": lang["code"],
+                "name": lang["name"],
+                "browser_tags": list(lang["browser_tags"]),
+            }
+            for lang in LANGUAGES
+        ],
+        "default_title": "Latest (main)",
+        "default_urls": _version_language_urls(DOC_VERSIONS[0], "manual"),
+        "versions": [
+            {
+                "name": version["name"],
+                "ref": version["code"],
+                "url": _version_language_urls(version, version["home"])["en"],
+                "language_urls": _version_language_urls(version, version["home"]),
+            }
+            for version in DOC_VERSIONS
+        ],
+    }
+}
 
 
 def _install_language_selector(app, pagename, templatename, context, doctree):
-    """Populate the built-in sidebar language switcher for the current page."""
+    """Populate the sidebar language and version switcher for the current page."""
     language_code = app.config.language or FALLBACK_LANGUAGE
     current_lang = next(
         (lang for lang in LANGUAGES if lang["code"] == language_code),
         LANGUAGES[0],
     )
+    current_version = next(item for item in DOC_VERSIONS if item["code"] == DOCS_VERSION)
     found = set(getattr(app.env, "found_docs", ()) or ())
-    page = pagename if pagename in found else "index"
+    page = pagename if pagename in found else root_doc
     current_path = posixpath.join(
-        current_lang["prefix"], app.builder.get_target_uri(pagename)
+        current_version["prefix"],
+        current_lang["prefix"],
+        app.builder.get_target_uri(pagename),
     )
     current_dir = posixpath.dirname(current_path) or "."
     languages = []
     for lang in LANGUAGES:
-        target = page
         if lang["code"] == current_lang["code"]:
             url = "#"
         else:
             target_path = posixpath.join(
-                lang["prefix"], app.builder.get_target_uri(target)
+                current_version["prefix"],
+                lang["prefix"],
+                app.builder.get_target_uri(page),
             )
             url = posixpath.relpath(target_path, current_dir)
         languages.append(
@@ -186,10 +241,30 @@ def _install_language_selector(app, pagename, templatename, context, doctree):
                 "browser_tags": list(lang["browser_tags"]),
             }
         )
+    versions = []
+    for version in DOC_VERSIONS:
+        target = version["home"] if page == root_doc else page
+        if version["code"] == current_version["code"]:
+            url = "#"
+        else:
+            target_path = posixpath.join(
+                version["prefix"],
+                current_lang["prefix"],
+                app.builder.get_target_uri(target),
+            )
+            url = posixpath.relpath(target_path, current_dir)
+        versions.append(
+            {
+                "code": version["code"],
+                "name": version["name"],
+                "url": url,
+                "current": version["code"] == current_version["code"],
+            }
+        )
     context["version_language_selector"] = {
         "languages": languages,
-        "versions": [],
-        "source_url": "https://github.com/Qing-Audio/qq-daddy-slim-docs",
+        "versions": versions,
+        "source_url": f"https://github.com/Qing-Audio/qq-daddy-slim-docs/tree/{DOCS_VERSION}",
         "source_name": "GitHub repository",
     }
 
