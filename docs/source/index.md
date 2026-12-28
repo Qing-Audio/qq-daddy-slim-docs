@@ -38,7 +38,7 @@ The split avoids re-bundling immutable models, stem runtimes, CUDA libraries, an
 - [GPU and capability slots](gpu-and-slots.md) — all five slots, backend choices, Python isolation, models, and licensing.
 - [Releases and version history](releases.md) — publication flow, checksum verification, and known package versions.
 
-Switch the manual language from the language selector at the top of the sidebar. English is the main edition; 简体中文 and 日本語 follow the same structure and links.
+Switch the manual language from the selector in the sidebar. English is the main edition; 简体中文 and 日本語 follow the same structure and links.
 
 ```{toctree}
 :hidden:

@@ -75,13 +75,13 @@ html_static_path = ['_static']
 # `_install_language_selector` below.
 html_sidebars = {
     "**": [
-        "sidebar/version-language-selector.html",
+        "sidebar/scroll-start.html",
         "sidebar/brand.html",
         "sidebar/search.html",
-        "sidebar/scroll-start.html",
         "sidebar/navigation.html",
         "sidebar/ethical-ads.html",
         "sidebar/scroll-end.html",
+        "sidebar/version-language-selector.html",
         "sidebar/variant-selector.html",
     ]
 }
