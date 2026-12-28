@@ -81,8 +81,10 @@ html_sidebars = {
         "sidebar/navigation.html",
         "sidebar/ethical-ads.html",
         "sidebar/scroll-end.html",
-        "sidebar/version-language-selector.html",
         "sidebar/variant-selector.html",
+        # Last, outside the scrolling navigation area, so it pins to the
+        # bottom-left of the sidebar.
+        "sidebar/version-language-selector.html",
     ]
 }
 ## change required >>>
@@ -91,6 +93,7 @@ html_last_updated_fmt = ''
 html_css_files = [
         "footer.css",
         "version-language-selector.css",
+        "language-selector-bottom.css",
         "print-expand.css",
         "progress.css",
 ]
@@ -265,6 +268,7 @@ def setup(app):
             html_only_assets = (
                 'footer.css',
                 'version-language-selector.css',
+                'language-selector-bottom.css',
                 'print-expand.css',
                 'progress.css',
                 'print-expand.js',

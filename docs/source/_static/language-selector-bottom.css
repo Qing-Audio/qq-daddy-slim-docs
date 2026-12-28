@@ -1,0 +1,24 @@
+/* Pin the built-in language selector to the bottom of the left sidebar and
+   open its options upward, since it now sits below the sidebar scroll area. */
+.sidebar-sticky > .version-language-selector {
+  flex: 0 0 auto;
+  margin: 0.5rem;
+}
+
+.sidebar-sticky > .version-language-selector > details {
+  position: relative;
+}
+
+.sidebar-sticky > .version-language-selector .version-language-selector__options {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  margin-bottom: 0.25rem;
+  padding: 0.5rem 0.65rem;
+  background: var(--color-sidebar-background);
+  border: 1px solid var(--color-sidebar-background-border);
+  border-radius: 0.4rem;
+  box-shadow: 0 -2px 8px rgb(0 0 0 / 12%);
+}
