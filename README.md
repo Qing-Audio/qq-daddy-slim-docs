@@ -57,6 +57,20 @@ bin/enable-gh-pages.sh --repo Qing-Audio/qq-daddy-slim-docs --apply
 
 The first site deployment still requires a successful run of `.github/workflows/build.yml` on `main`.
 
+## Languages and layout
+
+The manual uses the template's built-in sidebar language switcher
+(`docs/source/_templates/sidebar/version-language-selector.html`, populated per page by
+`docs/source/conf.py` via the `html-page-context` hook).
+
+- **English is the main edition** and lives at the documentation root
+  (`docs/source/index.md`, `install.md`, `features.md`, `tools.md`,
+  `gpu-and-slots.md`, `releases.md`), so `/` serves the English manual.
+- **简体中文** mirrors the same page names under `docs/source/zh_CN/`.
+- **日本語** mirrors them under `docs/source/ja_JP/`.
+- The switcher on each page links to the same page in the other languages (falling back to
+  that language's index when a translation is missing).
+
 ## Manual status
 
 Content is based on the local `qq-daddy-slim` source at `3cc93ee`, QQ-Daddy upstream source at `c5a5cf1`, the v0.5 route specification, and the current local release catalog. The catalog identifies Windows stable version `0.3.0`; some source features are newer development work, while macOS netinstall entries still point to the published `v0.1.0` assets. Each page labels these differences rather than presenting plans as shipped features.

@@ -37,7 +37,6 @@ Slim はアップストリーム QQ Daddy と完全な機能互換を意味し�
 - [MCP と CLI ツール](tools.md)——21 個のローカル MCP ツール、コマンドライン、アダプターの経路。
 - [GPU と機能スロット](gpu-and-slots.md)——5 スロット、バックエンド、Python 分離、モデル、ライセンス。
 - [リリースとバージョン履歴](releases.md)——公開フロー、チェックサム検証、既知のパッケージ版。
-- [言語選択](../index.md)——English、简体中文、日本語。
 
 ```{toctree}
 :hidden:

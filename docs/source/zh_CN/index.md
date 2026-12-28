@@ -37,7 +37,6 @@ Slim 并不表示已经与上游 QQ Daddy 功能完全一致。目前它实现�
 - [MCP 与 CLI 工具](tools.md)——21 个本地 MCP 工具、命令行接口与适配器路线。
 - [GPU 与能力插槽](gpu-and-slots.md)——五个插槽、后端选择、Python 隔离、模型与许可证。
 - [发布与版本历史](releases.md)——发布流程、校验和验证与已知软件包版本。
-- [语言选择](../index.md)——English、简体中文、日本語。
 
 ```{toctree}
 :hidden:

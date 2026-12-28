@@ -70,6 +70,21 @@ exclude_patterns = ['_build', 'build', '**/__pycache__/**', 'Thumbs.db',
 
 html_theme = 'furo'
 html_static_path = ['_static']
+# Furo's default sidebar plus the built-in language selector template shipped
+# by the furo-embeded template. The selector data is filled per page in
+# `_install_language_selector` below.
+html_sidebars = {
+    "**": [
+        "sidebar/version-language-selector.html",
+        "sidebar/brand.html",
+        "sidebar/search.html",
+        "sidebar/scroll-start.html",
+        "sidebar/navigation.html",
+        "sidebar/ethical-ads.html",
+        "sidebar/scroll-end.html",
+        "sidebar/variant-selector.html",
+    ]
+}
 ## change required >>>
 html_title = "Qing Audio — QQ Daddy Slim Manual"
 html_last_updated_fmt = ''
@@ -105,6 +120,74 @@ ogp_use_first_image = True
 # -- Options for EPUB / LaTeX output -----------------------------------------
 # Exclude web search page and HTML-only CSS/JS, and expand interactive widgets
 epub_exclude_files = ['search.html']
+
+# -- Multilingual layout (English is the main edition) -----------------------
+# English pages live at the documentation root; the other languages mirror the
+# same page names under their locale directory. The built-in sidebar switcher
+# links to the equivalent page in each language (falling back to the locale's
+# index when a page has no translation).
+LANGUAGES = (
+    {
+        "code": "en",
+        "name": "English",
+        "prefix": "",
+        "browser_tags": ["en"],
+    },
+    {
+        "code": "zh_CN",
+        "name": "简体中文",
+        "prefix": "zh_CN",
+        "browser_tags": ["zh", "zh-CN", "zh_CN"],
+    },
+    {
+        "code": "ja_JP",
+        "name": "日本語",
+        "prefix": "ja_JP",
+        "browser_tags": ["ja", "ja-JP", "ja_JP"],
+    },
+)
+FALLBACK_LANGUAGE = "en"
+
+
+def _language_of_pagename(pagename):
+    """Return (language dict, page name relative to its locale root)."""
+    for lang in LANGUAGES:
+        prefix = lang["prefix"]
+        if prefix and (pagename == prefix or pagename.startswith(prefix + "/")):
+            rel = pagename[len(prefix):].lstrip("/") or "index"
+            return lang, rel
+    return LANGUAGES[0], pagename
+
+
+def _install_language_selector(app, pagename, templatename, context, doctree):
+    """Populate the built-in sidebar language switcher for the current page."""
+    current_lang, rel = _language_of_pagename(pagename)
+    found = set(getattr(app.env, "found_docs", ()) or ())
+    languages = []
+    for lang in LANGUAGES:
+        prefix = lang["prefix"]
+        target = f"{prefix}/{rel}" if prefix else rel
+        if found and target not in found:
+            target = f"{prefix}/index" if prefix else "index"
+        if target == pagename:
+            url = "#"
+        else:
+            url = app.builder.get_relative_uri(pagename, target)
+        languages.append(
+            {
+                "code": lang["code"],
+                "name": lang["name"],
+                "url": url,
+                "current": lang["code"] == current_lang["code"],
+                "browser_tags": list(lang["browser_tags"]),
+            }
+        )
+    context["version_language_selector"] = {
+        "languages": languages,
+        "versions": [],
+        "source_url": "https://github.com/Qing-Audio/qq-daddy-slim-docs",
+        "source_name": "GitHub repository",
+    }
 
 
 def _make_admonition(title_nodes, body_nodes):
@@ -197,3 +280,4 @@ def setup(app):
 
     app.add_post_transform(ExpandInteractiveWidgetsTransform)
     app.connect('builder-inited', _configure_non_html_builders)
+    app.connect('html-page-context', _install_language_selector)
