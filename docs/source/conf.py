@@ -2,6 +2,7 @@
 #
 # For the full list of built-in configuration values, see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
+import posixpath
 
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
@@ -12,6 +13,8 @@ author = 'Qing Audio'
 release = '0.3.0'
 version = release
 language = 'en'
+locale_dirs = ['locale/']
+gettext_compact = False
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -61,6 +64,7 @@ exclude_patterns = ['_build', 'build', '**/__pycache__/**', 'Thumbs.db',
   '.gitignore', '.gitattributes', '.git', 'Makefile',
   '*.py', '*.bat', '*.sh', 'LICENSE',
   'requirements.txt', '*venv',
+  'locale/**',
   '.DS_Store', '._*',
   '_static/**', '_templates/**',
 ]
@@ -124,11 +128,9 @@ ogp_use_first_image = True
 # Exclude web search page and HTML-only CSS/JS, and expand interactive widgets
 epub_exclude_files = ['search.html']
 
-# -- Multilingual layout (English is the main edition) -----------------------
-# English pages live at the documentation root; the other languages mirror the
-# same page names under their locale directory. The built-in sidebar switcher
-# links to the equivalent page in each language (falling back to the locale's
-# index when a page has no translation).
+# -- Multilingual layout (English is the source language) --------------------
+# Each language is built into its own output directory from the same sources;
+# Sphinx loads translated strings from locale/<language>/LC_MESSAGES.
 LANGUAGES = (
     {
         "code": "en",
@@ -152,30 +154,29 @@ LANGUAGES = (
 FALLBACK_LANGUAGE = "en"
 
 
-def _language_of_pagename(pagename):
-    """Return (language dict, page name relative to its locale root)."""
-    for lang in LANGUAGES:
-        prefix = lang["prefix"]
-        if prefix and (pagename == prefix or pagename.startswith(prefix + "/")):
-            rel = pagename[len(prefix):].lstrip("/") or "index"
-            return lang, rel
-    return LANGUAGES[0], pagename
-
-
 def _install_language_selector(app, pagename, templatename, context, doctree):
     """Populate the built-in sidebar language switcher for the current page."""
-    current_lang, rel = _language_of_pagename(pagename)
+    language_code = app.config.language or FALLBACK_LANGUAGE
+    current_lang = next(
+        (lang for lang in LANGUAGES if lang["code"] == language_code),
+        LANGUAGES[0],
+    )
     found = set(getattr(app.env, "found_docs", ()) or ())
+    page = pagename if pagename in found else "index"
+    current_path = posixpath.join(
+        current_lang["prefix"], app.builder.get_target_uri(pagename)
+    )
+    current_dir = posixpath.dirname(current_path) or "."
     languages = []
     for lang in LANGUAGES:
-        prefix = lang["prefix"]
-        target = f"{prefix}/{rel}" if prefix else rel
-        if found and target not in found:
-            target = f"{prefix}/index" if prefix else "index"
-        if target == pagename:
+        target = page
+        if lang["code"] == current_lang["code"]:
             url = "#"
         else:
-            url = app.builder.get_relative_uri(pagename, target)
+            target_path = posixpath.join(
+                lang["prefix"], app.builder.get_target_uri(target)
+            )
+            url = posixpath.relpath(target_path, current_dir)
         languages.append(
             {
                 "code": lang["code"],

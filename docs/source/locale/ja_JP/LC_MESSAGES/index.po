@@ -1,0 +1,254 @@
+# Japanese translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: ja_JP\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/index.md:1
+msgid "QQ Daddy Slim Manual"
+msgstr "QQ Daddy Slim マニュアル"
+
+#: ../../source/index.md:3
+msgid ""
+"QQ Daddy Slim is the modular edition of QQ Daddy: a lightweight product shell for managing a "
+"Python environment, selecting audio/ML backends, inspecting and editing supported project files, "
+"and connecting local or remote MCP tools. It keeps frequently changing application code separate "
+"from large, slowly changing models, stem engines, GPU libraries, and release inputs."
+msgstr ""
+"QQ Daddy Slim は QQ Daddy のモジュール版です。軽量なプロダクトシェルとして Python "
+"環境を管理し、音声・機械学習バックエンドを選択し、対応するプロジェクトファイルを検査・編集して、ローカルまたはリモートの MCP "
+"ツールへ接続します。更新頻度の高いアプリケーションコードと、大容量で更新頻度の低いモデル、ステムエンジン、GPU ライブラリ、リリース入力を分離しています。"
+
+#: ../../source/index.md:5
+msgid ""
+"Status baseline This manual describes `qq-daddy-slim` source at `3cc93ee`, QQ-Daddy upstream at "
+"`c5a5cf1`, and the local release catalog current at the time of writing. **Available** means code"
+" exists in the Slim source; it does not mean every DAW, plug-in, model, or operating system has "
+"been validated. **Partial**, **Planned**, and **Not in scope** are used explicitly throughout the"
+" [feature matrix](features.md)."
+msgstr ""
+"ステータスの基準 このマニュアルは `qq-daddy-slim` ソース `3cc93ee`、QQ-Daddy アップストリーム "
+"`c5a5cf1`、および執筆時点のローカルリリースカタログに基づきます。**Available（利用可能）** は Slim ソースに実装があることを意味し、すべての "
+"DAW、プラグイン、モデル、OS で検証済みという意味ではありません。[機能マトリックス](features.md)では "
+"**Partial（一部実装）**、**Planned（計画中）**、**Not in scope（対象外）** を明示します。"
+
+#: ../../source/index.md:9
+msgid "Choose an edition"
+msgstr "エディションの選択"
+
+#: ../../source/index.md:11
+msgid "Edition"
+msgstr "エディション"
+
+#: ../../source/index.md:11
+msgid "Intended use"
+msgstr "用途"
+
+#: ../../source/index.md:11
+msgid "Runtime and assets"
+msgstr "ランタイムとアセット"
+
+#: ../../source/index.md:13
+msgid "**Lite**"
+msgstr "**Lite**"
+
+#: ../../source/index.md:13
+msgid "Upstream QQ Daddy without stem-separation resources"
+msgstr "ステム分離リソースを使わないアップストリーム QQ Daddy"
+
+#: ../../source/index.md:13
+msgid "Bundled legacy Python runtime and pitch models; project transfer and audio-to-MIDI"
+msgstr "従来の Python ランタイムとピッチモデルを同梱。プロジェクト転送と音声から MIDI への変換"
+
+#: ../../source/index.md:14
+msgid "**Full**"
+msgstr "**Full**"
+
+#: ../../source/index.md:14
+msgid "Upstream all-in-one QQ Daddy, including stem separation"
+msgstr "ステム分離を含むアップストリームのオールインワン版"
+
+#: ../../source/index.md:14
+msgid "Larger application/resource downloads; optional CUDA/cuDNN on Windows"
+msgstr "アプリとリソースのダウンロードが大きく、Windows では CUDA/cuDNN を選択可能"
+
+#: ../../source/index.md:15
+msgid "**Slim**"
+msgstr "**Slim**"
+
+#: ../../source/index.md:15
+msgid "Modular setup, selective backends, small application packages, MCP/CLI workflows"
+msgstr "モジュール式セットアップ、必要なバックエンドの選択、小型パッケージ、MCP/CLI ワークフロー"
+
+#: ../../source/index.md:15
+msgid ""
+"Python 3.15-first core; optional isolated Python 3.11 compatibility workers; models, stems, and "
+"GPU packs downloaded separately"
+msgstr "コアは Python 3.15 優先。オプションで分離された Python 3.11 互換ワーカーを使用。モデル、ステム、GPU パックは個別に取得"
+
+#: ../../source/index.md:17
+msgid ""
+"Slim is not a claim of feature parity with upstream QQ Daddy. It currently implements a useful "
+"subset of the offline tools and adds slot management, a Tk Manager, a localhost Web UI, custom "
+"environment locations, and a small stdio MCP server."
+msgstr ""
+"Slim はアップストリーム QQ Daddy と完全な機能互換を意味しません。現時点では実用的なオフラインツールの一部を実装し、スロット管理、Tk Manager、localhost Web "
+"UI、カスタム環境パス、小型 stdio MCP サーバーを追加しています。"
+
+#: ../../source/index.md:19
+msgid "Architecture split"
+msgstr "アーキテクチャ分割"
+
+#: ../../source/index.md:21
+msgid "Repository"
+msgstr "リポジトリ"
+
+#: ../../source/index.md:21
+msgid "Responsibility"
+msgstr "役割"
+
+#: ../../source/index.md:21
+msgid "Update cadence"
+msgstr "更新頻度"
+
+#: ../../source/index.md:23
+msgid "`qq-daddy-slim`"
+msgstr "`qq-daddy-slim`"
+
+#: ../../source/index.md:23
+msgid ""
+"Tk/Web managers, environment and slot resolver, stdlib project/MIDI/preset tools, local MCP host,"
+" packaging scripts"
+msgstr "Tk/Web マネージャー、環境・スロット解決、標準ライブラリのプロジェクト/MIDI/プリセットツール、ローカル MCP ホスト、パッケージングスクリプト"
+
+#: ../../source/index.md:23
+msgid "Volatile application releases"
+msgstr "頻繁なアプリリリース"
+
+#: ../../source/index.md:24
+msgid "`qq-daddy-slim-macos`"
+msgstr "`qq-daddy-slim-macos`"
+
+#: ../../source/index.md:24
+msgid "Native SwiftUI app and Python 3.15/Tk bootstrap wrapper"
+msgstr "ネイティブ SwiftUI アプリと Python 3.15/Tk ブートストラップラッパー"
+
+#: ../../source/index.md:24
+msgid "macOS shell updates"
+msgstr "macOS シェルの更新時"
+
+#: ../../source/index.md:25
+msgid "`qq-daddy-models`"
+msgstr "`qq-daddy-models`"
+
+#: ../../source/index.md:25
+msgid "Persistent model manifests and on-demand model assets"
+msgstr "永続モデルマニフェストとオンデマンドモデルアセット"
+
+#: ../../source/index.md:25
+msgid "Rare, versioned asset releases"
+msgstr "まれなバージョン付きアセットリリース"
+
+#: ../../source/index.md:26
+msgid "`qq-daddy-stems`"
+msgstr "`qq-daddy-stems`"
+
+#: ../../source/index.md:26
+msgid "Stem worker packages and runtime manifests"
+msgstr "ステムワーカーパッケージとランタイムマニフェスト"
+
+#: ../../source/index.md:26
+msgid "Rare, platform-specific asset releases"
+msgstr "まれなプラットフォーム別リリース"
+
+#: ../../source/index.md:27
+msgid "`qq-daddy-runtimes`"
+msgstr "`qq-daddy-runtimes`"
+
+#: ../../source/index.md:27
+msgid "Optional Windows CUDA/cuDNN, CI Python inputs, SDK references"
+msgstr "Windows 用オプション CUDA/cuDNN、CI Python 入力、SDK 参照"
+
+#: ../../source/index.md:27
+msgid "Runtime/SDK changes only"
+msgstr "ランタイム/SDK の変更時のみ"
+
+#: ../../source/index.md:28
+msgid "`audio-hub-mcp` and `qd-*` adapters"
+msgstr "`audio-hub-mcp` と `qd-*` アダプター"
+
+#: ../../source/index.md:28
+msgid "Shared MCP orchestration and the planned offline/online DAW adapter split"
+msgstr "共通 MCP オーケストレーションと、計画中の DAW オフライン/オンライン分割"
+
+#: ../../source/index.md:28
+msgid "Independent tool releases"
+msgstr "独立したツールリリース"
+
+#: ../../source/index.md:29
+msgid "`qq-daddy-slim-release` → `qing-releases/index.json`"
+msgstr "`qq-daddy-slim-release` → `qing-releases/index.json`"
+
+#: ../../source/index.md:29
+msgid "Public artifacts, SHA-256 sidecars, and the auto-install catalog"
+msgstr "公開アーティファクト、SHA-256 サイドカー、自動インストールカタログ"
+
+#: ../../source/index.md:29
+msgid "Gated release publication"
+msgstr "ゲート付き公開"
+
+#: ../../source/index.md:31
+msgid ""
+"The split avoids re-bundling immutable models, stem runtimes, CUDA libraries, and both CPU "
+"architectures in every application release. It also creates explicit provenance and checksum "
+"boundaries."
+msgstr "この分割により、アプリをリリースするたびに不変のモデル、ステムランタイム、CUDA ライブラリ、両 CPU アーキテクチャを再同梱する必要がなくなり、出所とチェックサムの境界も明確になります。"
+
+#: ../../source/index.md:33
+msgid "Quick links"
+msgstr "クイックリンク"
+
+#: ../../source/index.md:35
+msgid ""
+"[Install and first launch](install.md) — Windows Setup.exe/netinstall, macOS packages, Python "
+"3.15, custom venvs, and mirrors."
+msgstr "[インストールと初回起動](install.md)——Windows Setup.exe/netinstall、macOS パッケージ、Python 3.15、カスタム venv、ミラー。"
+
+#: ../../source/index.md:36
+msgid ""
+"[Full feature matrix](features.md) — upstream capability versus current Slim status and target "
+"repository."
+msgstr "[完全な機能マトリックス](features.md)——アップストリーム機能、現在の Slim ステータス、対象リポジトリ。"
+
+#: ../../source/index.md:37
+msgid "[MCP and CLI tools](tools.md) — the 21 local MCP tools, command-line surfaces, and adapter route."
+msgstr "[MCP と CLI ツール](tools.md)——21 個のローカル MCP ツール、コマンドライン、アダプターの経路。"
+
+#: ../../source/index.md:38
+msgid ""
+"[GPU and capability slots](gpu-and-slots.md) — all five slots, backend choices, Python isolation,"
+" models, and licensing."
+msgstr "[GPU と機能スロット](gpu-and-slots.md)——5 スロット、バックエンド、Python 分離、モデル、ライセンス。"
+
+#: ../../source/index.md:39
+msgid ""
+"[Releases and version history](releases.md) — publication flow, checksum verification, and known "
+"package versions."
+msgstr "[リリースとバージョン履歴](releases.md)——公開フロー、チェックサム検証、既知のパッケージ版。"
+
+#: ../../source/index.md:41
+msgid ""
+"Switch the manual language from the selector in the sidebar. English is the main edition; 简体中文 "
+"and 日本語 follow the same structure and links."
+msgstr "サイドバーの言語セレクターでマニュアルの言語を切り替えられます。英語がメイン版で、簡体字中国語と日本語も同じ構成とリンクを維持しています。"

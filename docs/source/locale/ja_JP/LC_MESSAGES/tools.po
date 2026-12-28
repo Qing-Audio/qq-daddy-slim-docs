@@ -1,0 +1,586 @@
+# Japanese translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: ja_JP\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/tools.md:150
+msgid "`qd-reaper-online`"
+msgstr "`qd-reaper-online`"
+
+#: ../../source/tools.md:156
+msgid "`qd-logic-offline`"
+msgstr "`qd-logic-offline`"
+
+#: ../../source/tools.md:154
+msgid "`qd-cubase-offline`"
+msgstr "`qd-cubase-offline`"
+
+#: ../../source/tools.md:148
+msgid "`audio-hub-mcp`"
+msgstr "`audio-hub-mcp`"
+
+#: ../../source/tools.md:159
+msgid "`qq-daddy-mcp-client`"
+msgstr "`qq-daddy-mcp-client`"
+
+#: ../../source/tools.md:160
+msgid "`plugin-index-mcp`"
+msgstr "`plugin-index-mcp`"
+
+#: ../../source/tools.md:1
+msgid "MCP and CLI tools"
+msgstr "MCP と CLI ツール"
+
+#: ../../source/tools.md:3
+msgid "Local Slim MCP server"
+msgstr "ローカル Slim MCP サーバー"
+
+#: ../../source/tools.md:5
+msgid ""
+"`src/qq_daddy_mcp.py` is a pure-stdlib JSON-RPC 2.0 stdio server implementing MCP protocol "
+"`2024-11-05`. It currently exposes **21 tools**. Most are read-only or planning operations; "
+"`reaper_create_rpp` writes a new project and `reaper_render_cli` launches an installed REAPER "
+"process."
+msgstr ""
+"`src/qq_daddy_mcp.py` は標準ライブラリのみの JSON-RPC 2.0 stdio サーバーで、MCP プロトコル `2024-11-05` を実装し、現在 **21 "
+"個のツール**を公開します。大半は読み取り専用または計画操作ですが、`reaper_create_rpp` は新しいプロジェクトを書き込み、`reaper_render_cli` "
+"はインストール済みの REAPER プロセスを起動します。"
+
+#: ../../source/tools.md:7
+msgid ""
+"A client configuration should use paths appropriate to the local installation, not another user's"
+" hardcoded directories:"
+msgstr "クライアント設定には自分のインストールパスを使用し、別のユーザーのハードコードされたディレクトリをコピーしないでください。"
+
+#: ../../source/tools.md:23
+msgid ""
+"Run the server directly only for stdio diagnostics; it expects JSON-RPC messages on standard "
+"input:"
+msgstr "stdio 診断時だけサーバーを直接実行します。標準入力から JSON-RPC メッセージを読み取ります。"
+
+#: ../../source/tools.md:29
+msgid "Environment, features, and slots"
+msgstr "環境、機能、スロット"
+
+#: ../../source/tools.md:31 ../../source/tools.md:44 ../../source/tools.md:58
+msgid "MCP tool"
+msgstr "MCP ツール"
+
+#: ../../source/tools.md:31 ../../source/tools.md:44 ../../source/tools.md:58
+msgid "Purpose"
+msgstr "用途"
+
+#: ../../source/tools.md:33
+msgid "`features_list`"
+msgstr "`features_list`"
+
+#: ../../source/tools.md:33
+msgid "List optional features, dependencies, per-architecture sizes, and checksum status"
+msgstr "オプション機能、依存関係、アーキテクチャ別サイズ、チェックサム状態を一覧表示"
+
+#: ../../source/tools.md:34
+msgid "`features_plan`"
+msgstr "`features_plan`"
+
+#: ../../source/tools.md:34
+msgid "Resolve a transitive feature download plan, defaulting to CN mirrors"
+msgstr "依存関係を含む機能ダウンロード計画を解決。既定で CN ミラーを使用"
+
+#: ../../source/tools.md:35
+msgid "`env_status`"
+msgstr "`env_status`"
+
+#: ../../source/tools.md:35
+msgid "Report resolved core/stem Python interpreters, workspace venv, and persistent asset paths"
+msgstr "解決されたコア/ステム Python、ワークスペース venv、永続アセットパスを報告"
+
+#: ../../source/tools.md:36
+msgid "`pitch_backends`"
+msgstr "`pitch_backends`"
+
+#: ../../source/tools.md:36
+msgid "List and probe pitch providers, with optional preferred selection"
+msgstr "ピッチプロバイダーを一覧表示/プローブし、必要に応じて優先候補を指定"
+
+#: ../../source/tools.md:37
+msgid "`manager_status`"
+msgstr "`manager_status`"
+
+#: ../../source/tools.md:37
+msgid "Inspect the shared Python 3.15 environment and saved Manager state"
+msgstr "共有 Python 3.15 環境と保存された Manager 状態を検査"
+
+#: ../../source/tools.md:38
+msgid "`manager_plan`"
+msgstr "`manager_plan`"
+
+#: ../../source/tools.md:38
+msgid "Build a slot/profile dependency plan and randomized mirror failover chain"
+msgstr "スロット/プロファイル依存計画とランダム化したミラーフェイルオーバーチェーンを作成"
+
+#: ../../source/tools.md:39
+msgid "`manager_slots`"
+msgstr "`manager_slots`"
+
+#: ../../source/tools.md:39
+msgid "List, validate, or probe the five capability slots"
+msgstr "5 つの機能スロットを一覧表示、検証、プローブ"
+
+#: ../../source/tools.md:40
+msgid "`manager_test_matrix`"
+msgstr "`manager_test_matrix`"
+
+#: ../../source/tools.md:40
+msgid "Validate built-in slot presets and optionally probe their runtime availability"
+msgstr "組み込みスロットプリセットを検証し、必要に応じて実行時の可用性をプローブ"
+
+#: ../../source/tools.md:42
+msgid "Project, DAW, MIDI, and mixdown inspection"
+msgstr "プロジェクト、DAW、MIDI、ミックスダウン検査"
+
+#: ../../source/tools.md:46
+msgid "`project_formats`"
+msgstr "`project_formats`"
+
+#: ../../source/tools.md:46
+msgid "List project-api adapters and their declared read/write status"
+msgstr "project-api アダプターと宣言された読み書き状態を一覧表示"
+
+#: ../../source/tools.md:47
+msgid "`daw_detect`"
+msgstr "`daw_detect`"
+
+#: ../../source/tools.md:47
+msgid "Detect one project format or list all 13 registry entries"
+msgstr "1 つのプロジェクト形式を検出、または 13 個のレジストリ項目を一覧表示"
+
+#: ../../source/tools.md:48
+msgid "`project_diagnose`"
+msgstr "`project_diagnose`"
+
+#: ../../source/tools.md:48
+msgid "Run allowlisted, aggregate-only diagnostics and SHA-256 consistency checks"
+msgstr "許可リスト内の集計専用診断と SHA-256 整合性確認を実行"
+
+#: ../../source/tools.md:49
+msgid "`mixdown_inspect`"
+msgstr "`mixdown_inspect`"
+
+#: ../../source/tools.md:49
+msgid "Inspect a saved mixdown plan for bus/layout, insert, RIFF, and safety blockers"
+msgstr "保存済みミックスダウン計画のバス/レイアウト、インサート、RIFF、安全ブロッカーを検査"
+
+#: ../../source/tools.md:50
+msgid "`ardour_inspect`"
+msgstr "`ardour_inspect`"
+
+#: ../../source/tools.md:50
+msgid "Parse an `.ardour` XML session read-only"
+msgstr "`.ardour` XML セッションを読み取り専用で解析"
+
+#: ../../source/tools.md:51
+msgid "`reaper_inspect`"
+msgstr "`reaper_inspect`"
+
+#: ../../source/tools.md:51
+msgid "Inspect `.rpp` tempo, tracks, FX, items, markers, and regions read-only"
+msgstr "`.rpp` のテンポ、トラック、FX、アイテム、マーカー、リージョンを読み取り専用で検査"
+
+#: ../../source/tools.md:52
+msgid "`midi_inspect`"
+msgstr "`midi_inspect`"
+
+#: ../../source/tools.md:52
+msgid "Inspect SMF structure, tempo map, tracks, and note counts read-only"
+msgstr "SMF 構造、テンポマップ、トラック、ノート数を読み取り専用で検査"
+
+#: ../../source/tools.md:53
+msgid "`xml_session_inspect`"
+msgstr "`xml_session_inspect`"
+
+#: ../../source/tools.md:53
+msgid "Inspect supported XML-based `.als`, `.dawproject`, `.ardour`, and `.xml` files read-only"
+msgstr "対応する `.als`、`.dawproject`、`.ardour`、`.xml` を読み取り専用で検査"
+
+#: ../../source/tools.md:54
+msgid "`cpr_inspect`"
+msgstr "`cpr_inspect`"
+
+#: ../../source/tools.md:54
+msgid "Inspect Cubase/Nuendo `.cpr`/`.npr` RIF2/RIFX timing, tracks, and event counts read-only"
+msgstr "Cubase/Nuendo `.cpr`/`.npr` の RIF2/RIFX タイミング、トラック、イベント数を読み取り専用で検査"
+
+#: ../../source/tools.md:56
+msgid "REAPER output and preset planning"
+msgstr "REAPER 出力とプリセット計画"
+
+#: ../../source/tools.md:58
+msgid "Side effect"
+msgstr "副作用"
+
+#: ../../source/tools.md:60
+msgid "`reaper_create_rpp`"
+msgstr "`reaper_create_rpp`"
+
+#: ../../source/tools.md:60
+msgid ""
+"Create a renderable `.rpp` with tracks, MIDI/WAV items, markers, sends, FX chunks, and render "
+"bounds"
+msgstr "トラック、MIDI/WAV アイテム、マーカー、センド、FX チャンク、レンダー範囲を含む `.rpp` を作成"
+
+#: ../../source/tools.md:60
+msgid "Writes the requested output file and reports tag/chunk checks"
+msgstr "指定した出力ファイルを書き込み、タグ/チャンク確認を報告"
+
+#: ../../source/tools.md:61
+msgid "`reaper_render_cli`"
+msgstr "`reaper_render_cli`"
+
+#: ../../source/tools.md:61
+msgid "Run `reaper.exe -renderproject`, validate non-empty WAV output, and flag silence"
+msgstr "`reaper.exe -renderproject` を実行し、空でない WAV を検証して無音をフラグ付け"
+
+#: ../../source/tools.md:61
+msgid "Starts a local REAPER subprocess and writes rendered media"
+msgstr "ローカル REAPER サブプロセスを起動し、レンダー音声を書き込み"
+
+#: ../../source/tools.md:62
+msgid "`komplete_preset_parse`"
+msgstr "`komplete_preset_parse`"
+
+#: ../../source/tools.md:62
+msgid "Parse NI/VST preset metadata or captured state and explain opaque Kontakt/Battery payloads"
+msgstr "NI/VST プリセットメタデータまたはキャプチャ状態を解析し、不透明な Kontakt/Battery ペイロードを説明"
+
+#: ../../source/tools.md:62
+msgid "Read-only; may request a host-state capture workflow"
+msgstr "読み取り専用。ホスト状態キャプチャを求める場合あり"
+
+#: ../../source/tools.md:63
+msgid "`preset_inject_plan`"
+msgstr "`preset_inject_plan`"
+
+#: ../../source/tools.md:63
+msgid "Analyze captured NI states or inspect one source before offline REAPER/Ardour injection"
+msgstr "キャプチャした NI 状態を分析、またはオフライン REAPER/Ardour 注入前に単一ソースを検査"
+
+#: ../../source/tools.md:63
+msgid "Planning/read-only; actual injection is exposed through CLI modules"
+msgstr "計画/読み取り専用。実際の注入は CLI モジュールで実行"
+
+#: ../../source/tools.md:65
+msgid ""
+"The local MCP server does **not** expose every CLI editor as an MCP tool. In particular, use the "
+"CLI for Ableton/Studio One surgical edits, general MIDI edits, and actual preset injection."
+msgstr ""
+"ローカル MCP サーバーは、すべての CLI エディターを MCP ツールとして公開するわけではありません。特に Ableton/Studio One の精密編集、一般的な MIDI "
+"編集、実際のプリセット注入には CLI を使用してください。"
+
+#: ../../source/tools.md:67
+msgid "Command-line surfaces"
+msgstr "コマンドラインインターフェイス"
+
+#: ../../source/tools.md:69
+msgid ""
+"All commands below run from the `qq-daddy-slim` source/application directory with the intended "
+"Python environment selected."
+msgstr "以下のコマンドは `qq-daddy-slim` ソース/アプリディレクトリで、対象の Python 環境を選択して実行します。"
+
+#: ../../source/tools.md:71
+msgid "Manager, slots, and MCP control"
+msgstr "Manager、スロット、MCP 制御"
+
+#: ../../source/tools.md:83
+msgid ""
+"Global `--venv` selects a custom environment. `slots --set pitch=torchcrepe` and similar "
+"overrides change one backend; `daw_io` also supports multiple selections. `macos-wrapper "
+"status|build|test|launch` manages the sibling Swift wrapper when that repository is available."
+msgstr ""
+"グローバルな `--venv` でカスタム環境を選択します。`slots --set pitch=torchcrepe` などで個別バックエンドを上書きでき、`daw_io` "
+"は複数選択にも対応します。兄弟 Swift ラッパーリポジトリがある場合は、`macos-wrapper status|build|test|launch` で管理できます。"
+
+#: ../../source/tools.md:92
+msgid "The `audio-hub-mcp` process controller provides `status`, `start`, `stop`, and `config`:"
+msgstr "`audio-hub-mcp` プロセスコントローラーは `status`、`start`、`stop`、`config` を提供します。"
+
+#: ../../source/tools.md:101
+msgid ""
+"The default HTTP target is `127.0.0.1:4830`. Keep it on loopback where possible. For a macOS "
+"client, prefer SSH port forwarding over exposing the server to a LAN; pass authentication tokens "
+"through a protected environment/configuration mechanism, never in documentation or committed "
+"files."
+msgstr ""
+"既定の HTTP ターゲットは `127.0.0.1:4830` で、可能な限り loopback を維持してください。macOS クライアントではサーバーを LAN に公開するより SSH "
+"ポートフォワードを推奨します。認証トークンは保護された環境変数/設定で渡し、ドキュメントやコミット対象ファイルに書かないでください。"
+
+#: ../../source/tools.md:103
+msgid "Project and offline format tools"
+msgstr "プロジェクトとオフライン形式ツール"
+
+#: ../../source/tools.md:130
+msgid ""
+"Check each command's `--help` for exact edit flags. Dry-run defaults, output copies, atomic "
+"writes, backups, and readback checks are part of the safety boundary; never assume an unsupported"
+" `project_api.py apply` operation will write a file."
+msgstr ""
+"正確な編集フラグは各コマンドの `--help` を確認してください。既定の dry-run、出力コピー、アトミック書き込み、バックアップ、読み戻し確認が安全境界です。未対応の "
+"`project_api.py apply` 操作がファイルを書き込むと想定しないでください。"
+
+#: ../../source/tools.md:132
+msgid "Plug-in libraries and presets"
+msgstr "プラグインライブラリとプリセット"
+
+#: ../../source/tools.md:134
+msgid "`qq_daddy_plugins.py` scans and queries local VST3, VST2, CLAP, and AAX catalogs."
+msgstr "`qq_daddy_plugins.py` はローカルの VST3、VST2、CLAP、AAX カタログをスキャン/検索します。"
+
+#: ../../source/tools.md:135
+msgid ""
+"`qq_daddy_lib_parse.py` parses supported local instrument/preset libraries into the plug-in index"
+" database."
+msgstr "`qq_daddy_lib_parse.py` は対応するローカル楽器/プリセットライブラリをプラグインインデックスデータベースへ解析します。"
+
+#: ../../source/tools.md:136
+msgid "`qq_daddy_lib_harvest.py` harvests Ardour, REAPER, and standalone VST3 preset metadata."
+msgstr "`qq_daddy_lib_harvest.py` は Ardour、REAPER、スタンドアロン VST3 のプリセットメタデータを収集します。"
+
+#: ../../source/tools.md:137
+msgid "`qq_daddy_nksf_extract.py` extracts NI `.nksf` RIFF/NIKS and `PCHK` information."
+msgstr "`qq_daddy_nksf_extract.py` は NI `.nksf` の RIFF/NIKS と `PCHK` 情報を抽出します。"
+
+#: ../../source/tools.md:138
+msgid ""
+"`qq_daddy_preset_inject.py` provides `analyze`, `inspect`, `build-rpp`, `append-rpp`, `replace-"
+"rpp`, and `inject-ardour`."
+msgstr ""
+"`qq_daddy_preset_inject.py` は `analyze`、`inspect`、`build-rpp`、`append-rpp`、`replace-rpp`、`inject-"
+"ardour` を提供します。"
+
+#: ../../source/tools.md:140
+msgid ""
+"Opaque Kontakt/Battery `4KIN` state cannot be synthesized reliably from generic automation slots."
+" Load the preset in the authorized host, save a session to capture its state, and use that "
+"captured state for the documented offline operation. `qq_daddy_prism_host.py` is an optional "
+"Python wrapper around an externally installed Prism host, not a bundled Prism download."
+msgstr ""
+"不透明な Kontakt/Battery `4KIN` "
+"状態は、汎用オートメーションスロットから確実に合成できません。許可されたホストでプリセットを読み込み、セッションを保存して状態をキャプチャし、その状態を文書化されたオフライン操作に使用してください。`qq_daddy_prism_host.py`"
+" は外部 Prism ホストのオプション Python ラッパーで、Prism のダウンロードを提供しません。"
+
+#: ../../source/tools.md:142
+msgid "Standalone repositories and the v0.5 adapter route"
+msgstr "独立リポジトリと v0.5 アダプター経路"
+
+#: ../../source/tools.md:144
+msgid ""
+"The architectural direction is a thin `audio-hub-mcp` plus independent DAW adapters. Each adapter"
+" owns both CLI and standalone MCP entry points and can run without the hub. **Planned rows below "
+"are not claims that all named repositories or tools already exist.**"
+msgstr ""
+"目標は薄い `audio-hub-mcp` と独立した DAW アダプターです。各アダプターは CLI とスタンドアロン MCP "
+"エントリーポイントの両方を所有し、ハブなしでも実行できます。**以下の Planned は、名前を挙げたリポジトリやツールがすべて存在することを意味しません。**"
+
+#: ../../source/tools.md:146
+msgid "Repository or family"
+msgstr "リポジトリ/ファミリー"
+
+#: ../../source/tools.md:146
+msgid "Role"
+msgstr "役割"
+
+#: ../../source/tools.md:146
+msgid "Current route/status"
+msgstr "現在の経路/ステータス"
+
+#: ../../source/tools.md:148
+msgid ""
+"Shared HTTP/stdio MCP server, `audio-hub` CLI, cross-DAW orchestration, analysis, workspace "
+"tools, adapter discovery"
+msgstr "共通 HTTP/stdio MCP サーバー、`audio-hub` CLI、DAW 間オーケストレーション、分析、ワークスペースツール、アダプター検出"
+
+#: ../../source/tools.md:148
+msgid "Existing sibling; thin-hub and `offline"
+msgstr "既存の兄弟リポジトリ。薄いハブと `offline"
+
+#: ../../source/tools.md:149
+msgid "`qd-reaper-offline`"
+msgstr "`qd-reaper-offline`"
+
+#: ../../source/tools.md:149
+msgid "`.rpp` create/read/edit/render and offline automation"
+msgstr "`.rpp` 作成/読み取り/編集/レンダーとオフラインオートメーション"
+
+#: ../../source/tools.md:149
+msgid "Planned extraction from Slim/upstream/Ardour-related tooling"
+msgstr "Slim/アップストリーム/関連ツールからの抽出を計画"
+
+#: ../../source/tools.md:150
+msgid "Opt-in ReaScript Lua mailbox, guarded live controls, undo, online automation"
+msgstr "オプトイン ReaScript Lua mailbox、保護されたライブ制御、undo、オンラインオートメーション"
+
+#: ../../source/tools.md:150
+msgid "Planned from upstream v1.5.44"
+msgstr "アップストリーム v1.5.44 からの移植を計画"
+
+#: ../../source/tools.md:151
+msgid "`qd-ardour-offline`"
+msgstr "`qd-ardour-offline`"
+
+#: ../../source/tools.md:151
+msgid "`.ardour` inspection, new-session/populate/export CLI"
+msgstr "`.ardour` 検査、新規セッション/populate/export CLI"
+
+#: ../../source/tools.md:151
+msgid "Planned split from existing Ardour tooling"
+msgstr "既存 Ardour ツールからの分割を計画"
+
+#: ../../source/tools.md:152
+msgid "`qd-ardour-online`"
+msgstr "`qd-ardour-online`"
+
+#: ../../source/tools.md:152
+msgid "Ardour HTTP/Lua bridge and guarded live operations"
+msgstr "Ardour HTTP/Lua ブリッジと保護されたライブ操作"
+
+#: ../../source/tools.md:152
+msgid "Planned"
+msgstr "計画中"
+
+#: ../../source/tools.md:153
+msgid "`qd-sv2-offline` / `qd-sv2-online`"
+msgstr "`qd-sv2-offline` / `qd-sv2-online`"
+
+#: ../../source/tools.md:153
+msgid "Synthesizer V 2 saved-project tools and live mailbox operations"
+msgstr "Synthesizer V 2 の保存プロジェクトツールとライブ mailbox 操作"
+
+#: ../../source/tools.md:153
+msgid "Planned split"
+msgstr "分割を計画"
+
+#: ../../source/tools.md:154
+msgid "`.cpr`/`.npr` inspection, mixdown, processing history, arrangement, offline automation"
+msgstr "`.cpr`/`.npr` 検査、ミックスダウン、処理履歴、アレンジ、オフラインオートメーション"
+
+#: ../../source/tools.md:154
+msgid "Planned evolution from Cubase/upstream modules"
+msgstr "Cubase/アップストリームモジュールからの発展を計画"
+
+#: ../../source/tools.md:155
+msgid "`qd-cubase-online`"
+msgstr "`qd-cubase-online`"
+
+#: ../../source/tools.md:155
+msgid "Future MIDI Remote/DirectAccess control"
+msgstr "将来の MIDI Remote/DirectAccess 制御"
+
+#: ../../source/tools.md:155
+msgid "Planned future work, not current Slim functionality"
+msgstr "将来の計画で、現在の Slim 機能ではありません"
+
+#: ../../source/tools.md:156
+msgid "Logic read-only inspection, AU inventory, audit, media verification, target comparison"
+msgstr "Logic 読み取り専用検査、AU 一覧、監査、メディア検証、ターゲット比較"
+
+#: ../../source/tools.md:156
+msgid "Planned v0.5 extraction"
+msgstr "v0.5 で抽出を計画"
+
+#: ../../source/tools.md:157
+msgid "`qd-studio-offline`"
+msgstr "`qd-studio-offline`"
+
+#: ../../source/tools.md:157
+msgid "Studio One/Fender `.song` inspect/edit/compose"
+msgstr "Studio One/Fender `.song` 検査/編集/構成"
+
+#: ../../source/tools.md:157
+msgid "Planned; online MCU remains optional/experimental"
+msgstr "計画中。オンライン MCU はオプション/実験的"
+
+#: ../../source/tools.md:158
+msgid "`qd-xml-session-offline` / `qd-mixer1-online`"
+msgstr "`qd-xml-session-offline` / `qd-mixer1-online`"
+
+#: ../../source/tools.md:158
+msgid "Optional Ableton/Bitwig/Live XML and mixer SysEx routes"
+msgstr "オプションの Ableton/Bitwig/Live XML とミキサー SysEx 経路"
+
+#: ../../source/tools.md:158
+msgid "Optional later split"
+msgstr "後のオプション分割"
+
+#: ../../source/tools.md:159
+msgid "Zero-dependency macOS stdio-to-HTTP/SSE client bridge"
+msgstr "依存なし macOS stdio-to-HTTP/SSE クライアントブリッジ"
+
+#: ../../source/tools.md:159
+msgid "Existing separate client; does not own DAW tools"
+msgstr "既存の独立クライアント。DAW ツールは所有しません"
+
+#: ../../source/tools.md:160
+msgid "Standalone plug-in/library/preset index and MCP tools"
+msgstr "独立したプラグイン/ライブラリ/プリセットインデックスと MCP ツール"
+
+#: ../../source/tools.md:160
+msgid "Existing specialist; Slim scanner/parser/injection consolidation is partial"
+msgstr "既存の専門サービス。Slim のスキャン/解析/注入統合は一部完了"
+
+#: ../../source/tools.md:161
+msgid "`audio-mcp-releases` / `qing-releases`"
+msgstr "`audio-mcp-releases` / `qing-releases`"
+
+#: ../../source/tools.md:161
+msgid "Wheel/artifact distribution and unified catalog"
+msgstr "wheel/アーティファクト配布と統一カタログ"
+
+#: ../../source/tools.md:161
+msgid "Distribution infrastructure, not CLI/MCP tool owners"
+msgstr "配布基盤で、CLI/MCP ツールの所有者ではありません"
+
+#: ../../source/tools.md:163
+msgid "Offline versus online safety contract"
+msgstr "オフラインとオンラインの安全契約"
+
+#: ../../source/tools.md:165
+msgid ""
+"**Offline** tools operate on saved files, use copy-on-write/atomic output where supported, and do"
+" not require a running DAW. They cannot see unsaved session edits."
+msgstr "**オフライン**ツールは保存済みファイルを操作し、対応する場所で copy-on-write/アトミック出力を使用します。実行中の DAW は不要ですが、未保存のセッション編集は読み取れません。"
+
+#: ../../source/tools.md:166
+msgid ""
+"**Online** tools require an explicitly enabled bridge, read-before-write state, short-lived "
+"target tokens, confirmation, and scoped undo. A timeout must not be blindly retried because the "
+"original operation may have succeeded."
+msgstr ""
+"**オンライン**ツールは、明示的に有効化したブリッジ、書き込み前の読み取り、短期 target トークン、確認、スコープ付き undo "
+"を必要とします。元の操作が成功している可能性があるため、タイムアウトを盲目的に再試行してはいけません。"
+
+#: ../../source/tools.md:167
+msgid ""
+"CLI names follow `audio-hub offline <daw> <action>` and `audio-hub online <daw> <action>` in the "
+"planned route. MCP names use `<daw>_offline_<action>` and `<daw>_online_<action>`; legacy aliases"
+" are transitional."
+msgstr ""
+"計画された CLI 名は `audio-hub offline <daw> <action>` と `audio-hub online <daw> <action>` です。MCP 名は "
+"`<daw>_offline_<action>` と `<daw>_online_<action>` で、従来のエイリアスは移行期間のみ残ります。"
+
+#: ../../source/tools.md:168
+msgid ""
+"Project composers belong to offline adapters. The hub coordinates source export, target "
+"composition, verification, and explicit loss/unsupported-feature reports rather than pretending "
+"to be a lossless universal converter."
+msgstr "プロジェクトコンポーザーはオフラインアダプターに属します。ハブはソース書き出し、ターゲット構成、検証、明示的な損失/非対応機能レポートを調整し、無損失の汎用コンバーターを装いません。"

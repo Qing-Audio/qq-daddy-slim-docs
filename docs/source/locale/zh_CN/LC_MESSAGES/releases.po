@@ -1,0 +1,429 @@
+# Chinese (Simplified) translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: zh_CN\n"
+"Language-Team: Simplified Chinese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/releases.md:40
+msgid "macOS DMG"
+msgstr "macOS DMG"
+
+#: ../../source/releases.md:56
+msgid "Windows PowerShell"
+msgstr "Windows PowerShell"
+
+#: ../../source/releases.md:88
+msgid "Planned"
+msgstr "计划中"
+
+#: ../../source/releases.md:1
+msgid "Releases and version history"
+msgstr "发布与版本历史"
+
+#: ../../source/releases.md:3
+msgid "Distribution route"
+msgstr "分发路线"
+
+#: ../../source/releases.md:5
+msgid ""
+"QQ Daddy Slim separates source verification, native packaging, public artifact hosting, and "
+"catalog publication:"
+msgstr "QQ Daddy Slim 将源码验证、原生打包、公开资产托管和目录发布分开："
+
+#: ../../source/releases.md:23
+msgid ""
+"**Public source CI** runs tests on GitHub-hosted runners without release/signing secrets. Slim "
+"currently has Python 3.15 lint, unit tests, a Linux Tk smoke test, provenance check, and wheel "
+"dry-run."
+msgstr ""
+"**公开源码 CI** 在 GitHub 托管 runner 上运行测试，不持有发布/签名秘密。Slim 当前包含 Python 3.15 lint、单元测试、Linux Tk "
+"冒烟测试、来源检查和 wheel dry-run。"
+
+#: ../../source/releases.md:24
+msgid ""
+"**Native packaging** creates the Windows Setup.exe/netinstall ZIP and macOS per-arch app bundles "
+"without bundling models, PyTorch, or CUDA/cuDNN."
+msgstr "**原生打包**生成 Windows Setup.exe/netinstall ZIP 和 macOS 按架构 App bundle，不捆绑模型、PyTorch 或 CUDA/cuDNN。"
+
+#: ../../source/releases.md:25
+msgid ""
+"**`qq-daddy-slim-release`** is the single Slim artifact host. Every payload should have a "
+"matching `<asset>.sha256` sidecar."
+msgstr "**`qq-daddy-slim-release`** 是 Slim 的统一资产托管仓库。每个载荷都应有对应的 `<资产名>.sha256` 边车文件。"
+
+#: ../../source/releases.md:26
+msgid ""
+"**`qing-releases/index.json`** records the user-facing product version, platform, byte size, full"
+" SHA-256, install type, source repository, release tag, and asset name. A catalog entry is not "
+"validated merely because an asset exists."
+msgstr ""
+"**`qing-releases/index.json`** 记录面向用户的产品版本、平台、字节数、完整 SHA-256、安装类型、来源仓库、Release "
+"标签和资产名。资产存在并不代表目录条目已经验证。"
+
+#: ../../source/releases.md:28
+msgid ""
+"The Windows `windows/manual-rebuild.ps1` helper can run focused tests, rebuild the "
+"launcher/installer, report bytes/hash, optionally reinstall, and optionally publish through `gh`."
+" Release operators still need to update and validate `qing-releases`; the helper does not make "
+"catalog review unnecessary."
+msgstr ""
+"Windows 的 `windows/manual-rebuild.ps1` 辅助脚本可运行重点测试、重建启动器/安装器、报告字节数/哈希，并可选择重装或通过 `gh` "
+"发布。发布操作者仍需更新并验证 `qing-releases`，该辅助脚本不能替代目录审核。"
+
+#: ../../source/releases.md:30
+msgid "Current catalog artifacts"
+msgstr "当前目录资产"
+
+#: ../../source/releases.md:32
+msgid ""
+"The local catalog identifies product stable version **0.3.0**, but several sources still point to"
+" v0.1.0 assets. This distinction matters when selecting a download."
+msgstr "本地目录把产品稳定版标为 **0.3.0**，但其中几个来源仍指向 v0.1.0 资产。选择下载时必须注意这一差异。"
+
+#: ../../source/releases.md:34
+msgid "Catalog platform"
+msgstr "目录平台"
+
+#: ../../source/releases.md:34
+msgid "Product stable version"
+msgstr "产品稳定版本"
+
+#: ../../source/releases.md:34
+msgid "Current source tag and asset"
+msgstr "当前来源标签与资产"
+
+#: ../../source/releases.md:34
+msgid "Install contract"
+msgstr "安装约定"
+
+#: ../../source/releases.md:36
+msgid "`windows-x64`"
+msgstr "`windows-x64`"
+
+#: ../../source/releases.md:36 ../../source/releases.md:37 ../../source/releases.md:38
+#: ../../source/releases.md:39
+msgid "`0.3.0`"
+msgstr "`0.3.0`"
+
+#: ../../source/releases.md:36
+msgid "`v0.3.0` → `QQ-Daddy-Slim-0.3.0-Windows-x64-Setup.exe`"
+msgstr "`v0.3.0` → `QQ-Daddy-Slim-0.3.0-Windows-x64-Setup.exe`"
+
+#: ../../source/releases.md:36
+msgid "Silent EXE with `/VERYSILENT /NORESTART`"
+msgstr "使用 `/VERYSILENT /NORESTART` 的静默 EXE"
+
+#: ../../source/releases.md:37
+msgid "`windows-x64-netinstall`"
+msgstr "`windows-x64-netinstall`"
+
+#: ../../source/releases.md:37
+msgid "`v0.1.0` → `QQ-Daddy-Slim-Windows-netinstall-x64.zip`"
+msgstr "`v0.1.0` → `QQ-Daddy-Slim-Windows-netinstall-x64.zip`"
+
+#: ../../source/releases.md:37
+msgid "Extract archive and bootstrap manually"
+msgstr "解压归档并手动引导"
+
+#: ../../source/releases.md:38
+msgid "`darwin-arm64`"
+msgstr "`darwin-arm64`"
+
+#: ../../source/releases.md:38
+msgid "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-arm64.zip`"
+msgstr "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-arm64.zip`"
+
+#: ../../source/releases.md:38 ../../source/releases.md:39
+msgid "Install `QQ Daddy Slim.app` as an app bundle"
+msgstr "以 app bundle 形式安装 `QQ Daddy Slim.app`"
+
+#: ../../source/releases.md:39
+msgid "`darwin-x64`"
+msgstr "`darwin-x64`"
+
+#: ../../source/releases.md:39
+msgid "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-x86_64.zip`"
+msgstr "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-x86_64.zip`"
+
+#: ../../source/releases.md:40
+msgid "—"
+msgstr "—"
+
+#: ../../source/releases.md:40
+msgid "No current catalog entry documented here"
+msgstr "本文未记录当前目录条目"
+
+#: ../../source/releases.md:40
+msgid "**Planned** per-arch private-CI route"
+msgstr "**计划中**的按架构私有 CI 路线"
+
+#: ../../source/releases.md:42
+msgid ""
+"Do not infer that macOS received all 0.3.0 source changes merely because the product-level stable"
+" version says 0.3.0. Read the source tag and asset name, review the release notes, and verify the"
+" exact downloaded bytes."
+msgstr "不能因为产品级稳定版写着 0.3.0，就推断 macOS 已获得全部 0.3.0 源码变化。请阅读来源标签和资产名、查看发布说明，并验证实际下载的字节。"
+
+#: ../../source/releases.md:44
+msgid "Verify SHA-256"
+msgstr "验证 SHA-256"
+
+#: ../../source/releases.md:46
+msgid "Run verification from the directory containing both the artifact and its sidecar."
+msgstr "请在同时包含构建产物和边车文件的目录中运行验证。"
+
+#: ../../source/releases.md:48
+msgid "macOS or Linux"
+msgstr "macOS 或 Linux"
+
+#: ../../source/releases.md:54
+msgid ""
+"On systems with GNU coreutils, `sha256sum -c <asset>.sha256` is equivalent. The expected line "
+"ends with `OK` for the exact asset filename."
+msgstr "在带 GNU coreutils 的系统上，`sha256sum -c <资产名>.sha256` 等价。对于准确的资产文件名，预期输出以 `OK` 结尾。"
+
+#: ../../source/releases.md:63
+msgid ""
+"Compare the complete 64-character lowercase/uppercase-insensitive hexadecimal digest. Stop if the"
+" file is missing, truncated, different, or lacks a trustworthy sidecar. Slim's managed asset "
+"download path is fail-closed by default; bypassing verification with an explicit override is not "
+"a normal installation recommendation."
+msgstr "比较完整的 64 位十六进制摘要，大小写不影响比较。若文件缺失、被截断、不一致或没有可信边车文件，请停止。Slim 的受管资源下载默认失败即拒绝；通过显式覆盖绕过验证不是常规安装建议。"
+
+#: ../../source/releases.md:65
+msgid "Private `*-ci` packaging route"
+msgstr "私有 `*-ci` 打包路线"
+
+#: ../../source/releases.md:67
+msgid "The v0.5 route assigns sensitive or self-hosted packaging to private CI repositories:"
+msgstr "v0.5 路线把涉及秘密或自托管 runner 的打包分配给私有 CI 仓库："
+
+#: ../../source/releases.md:69
+msgid "Private repository"
+msgstr "私有仓库"
+
+#: ../../source/releases.md:69
+msgid "Planned responsibility"
+msgstr "计划职责"
+
+#: ../../source/releases.md:69
+msgid "Publication"
+msgstr "发布目标"
+
+#: ../../source/releases.md:71
+msgid "`qq-daddy-slim-ci`"
+msgstr "`qq-daddy-slim-ci`"
+
+#: ../../source/releases.md:71
+msgid "Windows Setup.exe/netinstall and macOS arm64/x86_64 DMG builds with sidecars"
+msgstr "构建 Windows Setup.exe/netinstall 与 macOS arm64/x86_64 DMG 及边车文件"
+
+#: ../../source/releases.md:71
+msgid "`qq-daddy-slim-release`, then optional reviewed `qing-releases` update"
+msgstr "`qq-daddy-slim-release`，之后可选经过审核的 `qing-releases` 更新"
+
+#: ../../source/releases.md:72
+msgid "`audio-mcp-ci`"
+msgstr "`audio-mcp-ci`"
+
+#: ../../source/releases.md:72
+msgid "Build the MCP wheelhouse from pinned adapter/hub tags and validate `SHA256SUMS.txt`"
+msgstr "从固定适配器/hub 标签构建 MCP wheelhouse 并验证 `SHA256SUMS.txt`"
+
+#: ../../source/releases.md:72
+msgid "`audio-mcp-releases`"
+msgstr "`audio-mcp-releases`"
+
+#: ../../source/releases.md:73
+msgid "`daw-adapters-ci` (optional)"
+msgstr "`daw-adapters-ci`（可选）"
+
+#: ../../source/releases.md:73
+msgid "Headless/live integration checks on licensed DAW hosts"
+msgstr "在持有许可证的 DAW 主机上进行 headless/live 集成检查"
+
+#: ../../source/releases.md:73
+msgid "Status only; no public artifact required"
+msgstr "仅状态；无需公开构建产物"
+
+#: ../../source/releases.md:74
+msgid "`qq-daddy-assets-ci` (optional)"
+msgstr "`qq-daddy-assets-ci`（可选）"
+
+#: ../../source/releases.md:74
+msgid "Validate model/stem/runtime manifests, hashes, and notices"
+msgstr "验证模型/分轨/运行时清单、哈希和声明"
+
+#: ../../source/releases.md:74
+msgid "Relevant asset release and checksum report"
+msgstr "相关资源 Release 与校验报告"
+
+#: ../../source/releases.md:76
+msgid ""
+"These repositories should use `workflow_dispatch` or controlled internal tags, not public pull-"
+"request triggers. Signing and release credentials must be scoped to the target release repository"
+" and must never be exposed to forked PR jobs. The private **macOS DMG route is planned**, not a "
+"statement that signed DMGs already exist."
+msgstr ""
+"这些仓库应使用 `workflow_dispatch` 或受控内部标签，而不是公开 PR 触发器。签名与发布凭据必须限域到目标发布仓库，绝不能暴露给 fork PR 任务。私有 **macOS "
+"DMG 路线仍是计划**，不表示签名 DMG 已经存在。"
+
+#: ../../source/releases.md:78
+msgid "Slim version history"
+msgstr "Slim 版本历史"
+
+#: ../../source/releases.md:80
+msgid ""
+"This table combines the local release catalog, available local artifacts, and source history. A "
+"source-development row is not a published stable release."
+msgstr "下表综合本地发布目录、可用的本地构建产物和源码历史。源码开发行不表示已发布稳定版。"
+
+#: ../../source/releases.md:82
+msgid "Version/route"
+msgstr "版本/路线"
+
+#: ../../source/releases.md:82
+msgid "Status"
+msgstr "状态"
+
+#: ../../source/releases.md:82
+msgid "Main content"
+msgstr "主要内容"
+
+#: ../../source/releases.md:84
+msgid "**0.1.0**"
+msgstr "**0.1.0**"
+
+#: ../../source/releases.md:84
+msgid "Published asset baseline"
+msgstr "已发布资产基线"
+
+#: ../../source/releases.md:84
+msgid ""
+"Initial Slim netinstall architecture, Windows native launcher/Inno Setup, custom venv support, "
+"per-arch macOS ZIPs, Windows netinstall ZIP, SHA-256 sidecars; still the source tag for current "
+"macOS and Windows netinstall catalog assets"
+msgstr ""
+"初始 Slim netinstall 架构、Windows 原生启动器/Inno Setup、自定义 venv、按架构 macOS ZIP、Windows netinstall "
+"ZIP、SHA-256 边车文件；仍是当前 macOS 与 Windows netinstall 目录资产的来源标签"
+
+#: ../../source/releases.md:85
+msgid "**0.2.0**"
+msgstr "**0.2.0**"
+
+#: ../../source/releases.md:85
+msgid "Local artifact/history"
+msgstr "本地构建产物/历史"
+
+#: ../../source/releases.md:85
+msgid ""
+"First-run venv setup, revised MCP controls, split Library Viewer tabs, preset injection and host "
+"controls; local Windows Setup artifact exists but is not the current stable catalog entry"
+msgstr "首次启动 venv 设置、改进 MCP 控件、拆分 Library Viewer 标签页、预置注入和宿主控制；本地存在 Windows Setup 构建产物，但不是当前稳定目录条目"
+
+#: ../../source/releases.md:86
+msgid "**0.3.0**"
+msgstr "**0.3.0**"
+
+#: ../../source/releases.md:86
+msgid "Current Windows stable catalog version"
+msgstr "当前 Windows 稳定目录版本"
+
+#: ../../source/releases.md:86
+msgid ""
+"MCP startup fix, zh-CN layout adjustments, Copy CLI, auto-update work, REAPER create/render, and "
+"manual rebuild flow"
+msgstr "MCP 启动修复、zh-CN 布局调整、Copy CLI、自动更新工作、REAPER 创建/渲染和手动重建流程"
+
+#: ../../source/releases.md:87
+msgid "**0.4.0 development source**"
+msgstr "**0.4.0 开发源码**"
+
+#: ../../source/releases.md:87
+msgid "Newer than the stable catalog; not listed as a stable release here"
+msgstr "新于稳定目录；本文未列为稳定发布"
+
+#: ../../source/releases.md:87
+msgid ""
+"Subsequent source work includes NCHAN sidechain parity, optional Prism host wrapper, "
+"Cubase/lossless REAPER editor work, logging improvements, bundled MCP wheel updates, and the "
+"v1.5.44 stem I/O boundary"
+msgstr ""
+"后续源码包括 NCHAN sidechain 对齐、可选 Prism host 包装器、Cubase/无损 REAPER 编辑工作、日志改进、捆绑 MCP wheel 更新和 v1.5.44 "
+"分轨 I/O 边界"
+
+#: ../../source/releases.md:88
+msgid "**v0.5.x route**"
+msgstr "**v0.5.x 路线**"
+
+#: ../../source/releases.md:88
+msgid ""
+"Pinned upstream backports, `qd-<daw>-offline`/`qd-<daw>-online` split, guarded offline/online "
+"tool names, modular automation, and dedicated private release CI"
+msgstr "固定上游回移、`qd-<daw>-offline`/`qd-<daw>-online` 拆分、受保护离线/在线工具名称、模块化自动化和专用私有发布 CI"
+
+#: ../../source/releases.md:90
+msgid ""
+"Upstream QQ-Daddy **1.5.44** at `cbba6dc` is a migration reference, not a QQ Daddy Slim version. "
+"Its current license policy and third-party model restrictions must be evaluated per migrated file"
+" and asset; see [GPU and slots](gpu-and-slots.md)."
+msgstr ""
+"上游 QQ-Daddy **1.5.44**（`cbba6dc`）是迁移参考，不是 QQ Daddy Slim 版本。其当前许可证政策和第三方模型限制必须按移植文件与资源逐项评估；见 [GPU "
+"与插槽](gpu-and-slots.md)。"
+
+#: ../../source/releases.md:92
+msgid "Release review checklist"
+msgstr "发布审核清单"
+
+#: ../../source/releases.md:94
+msgid "Pin the application and native-shell source revisions; do not build from a floating branch."
+msgstr "固定应用与原生外壳源码版本，不要从浮动分支构建。"
+
+#: ../../source/releases.md:95
+msgid "Run source tests and record actual exit codes."
+msgstr "运行源码测试并记录真实退出码。"
+
+#: ../../source/releases.md:96
+msgid ""
+"Confirm that no model weights, CUDA packs, credentials, private signing material, or unrelated "
+"dirty files entered the package."
+msgstr "确认软件包中没有模型权重、CUDA 包、凭据、私有签名材料或无关的脏文件。"
+
+#: ../../source/releases.md:97
+msgid "Produce separate architecture artifacts and reject accidental universal/mixed payloads."
+msgstr "生成独立架构产物并拒绝意外的 Universal/混合载荷。"
+
+#: ../../source/releases.md:98
+msgid "Generate and independently verify full 64-hex SHA-256 sidecars."
+msgstr "生成并独立验证完整 64 位十六进制 SHA-256 边车文件。"
+
+#: ../../source/releases.md:99
+msgid "Upload only to `qq-daddy-slim-release` (or the appropriate unified MCP/asset release host)."
+msgstr "仅上传到 `qq-daddy-slim-release`（或相应的统一 MCP/资源发布仓库）。"
+
+#: ../../source/releases.md:100
+msgid ""
+"Update `qing-releases/index.json` with the real version, bytes, hash, source tag, asset, and "
+"install contract; do not leave stale metadata unintentionally."
+msgstr "用真实版本、字节数、哈希、来源标签、资产和安装约定更新 `qing-releases/index.json`；避免无意中保留过期元数据。"
+
+#: ../../source/releases.md:101
+msgid "From the `qing-releases` checkout, run its validator and review the result:"
+msgstr "在 `qing-releases` 检出中运行其验证器并检查结果："
+
+#: ../../source/releases.md:107
+msgid ""
+"Test the catalog install path on each claimed platform and keep planned assets out of the stable "
+"catalog until they actually exist."
+msgstr "在每个声明支持的平台上测试目录安装路径；计划中的资产在实际存在之前不得放入稳定目录。"

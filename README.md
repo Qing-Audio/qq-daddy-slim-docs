@@ -26,10 +26,10 @@ python -m pip install -r docs/requirements.txt
 make -C docs html
 ```
 
-The site is written to `docs/build/html/index.html`. A direct Sphinx invocation is equivalent:
+The site is written to `docs/build/html/index.html`. A direct build of all three editions is:
 
 ```bash
-python -m sphinx -M html docs/source docs/build
+python bin/build-docs.py
 ```
 
 ### Windows Git Bash notes
@@ -42,7 +42,7 @@ python -m pip install -r docs/requirements.txt
 make -C docs html
 ```
 
-If `make` is unavailable, run `python -m sphinx -M html docs/source docs/build` after activation. In Command Prompt, activate with `.venv\Scripts\activate`; in PowerShell, use `.venv\Scripts\Activate.ps1`.
+If `make` is unavailable, run `python bin/build-docs.py` after activation. In Command Prompt, activate with `.venv\Scripts\activate`; in PowerShell, use `.venv\Scripts\Activate.ps1`.
 
 For a live-reloading local server, run `bash bin/live-docs.sh` with the environment activated.
 
@@ -66,10 +66,25 @@ The manual uses the template's built-in sidebar language switcher
 - **English is the main edition** and lives at the documentation root
   (`docs/source/index.md`, `install.md`, `features.md`, `tools.md`,
   `gpu-and-slots.md`, `releases.md`), so `/` serves the English manual.
-- **简体中文** mirrors the same page names under `docs/source/zh_CN/`.
-- **日本語** mirrors them under `docs/source/ja_JP/`.
-- The switcher on each page links to the same page in the other languages (falling back to
-  that language's index when a translation is missing).
+- **简体中文** and **日本語** are gettext catalogs under
+  `docs/source/locale/<language>/LC_MESSAGES/`.
+- The switcher links to the same page in each language; untranslated strings fall back to
+  the English source.
+
+## Translation workflow
+
+After changing English source text, regenerate the message templates and update both
+translation catalogs:
+
+```bash
+python -m sphinx -b gettext docs/source docs/build/gettext
+sphinx-intl update -p docs/build/gettext -d docs/source/locale -l zh_CN -l ja_JP
+```
+
+Edit the `msgstr` values in `docs/source/locale/zh_CN/LC_MESSAGES/` and
+`docs/source/locale/ja_JP/LC_MESSAGES/`. Keep inline markup, links, and code tokens from
+each `msgid` intact. Build all language editions with `python bin/build-docs.py` or
+`make -C docs html`.
 
 ## Manual status
 

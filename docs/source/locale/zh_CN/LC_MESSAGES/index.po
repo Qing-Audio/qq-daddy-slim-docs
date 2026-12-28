@@ -1,0 +1,252 @@
+# Chinese (Simplified) translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: zh_CN\n"
+"Language-Team: Simplified Chinese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/index.md:1
+msgid "QQ Daddy Slim Manual"
+msgstr "QQ Daddy Slim 手册"
+
+#: ../../source/index.md:3
+msgid ""
+"QQ Daddy Slim is the modular edition of QQ Daddy: a lightweight product shell for managing a "
+"Python environment, selecting audio/ML backends, inspecting and editing supported project files, "
+"and connecting local or remote MCP tools. It keeps frequently changing application code separate "
+"from large, slowly changing models, stem engines, GPU libraries, and release inputs."
+msgstr ""
+"QQ Daddy Slim 是 QQ Daddy 的模块化版本：它以轻量产品外壳管理 Python 环境、选择音频与机器学习后端、检查并编辑受支持的工程文件，同时连接本地或远程 MCP "
+"工具。频繁变化的应用代码与体积庞大、更新缓慢的模型、分轨引擎、GPU 库和发布输入被拆分到不同仓库。"
+
+#: ../../source/index.md:5
+msgid ""
+"Status baseline This manual describes `qq-daddy-slim` source at `3cc93ee`, QQ-Daddy upstream at "
+"`c5a5cf1`, and the local release catalog current at the time of writing. **Available** means code"
+" exists in the Slim source; it does not mean every DAW, plug-in, model, or operating system has "
+"been validated. **Partial**, **Planned**, and **Not in scope** are used explicitly throughout the"
+" [feature matrix](features.md)."
+msgstr ""
+"状态基线 本手册依据 `qq-daddy-slim` 源码 `3cc93ee`、QQ-Daddy 上游源码 `c5a5cf1` 以及编写时的本地发布目录。**Available（可用）** "
+"仅表示 Slim 源码中已有实现，不代表所有 DAW、插件、模型或操作系统都已验证。[完整功能矩阵](features.md)会明确标注 "
+"**Partial（部分实现）**、**Planned（计划中）** 和 **Not in scope（不在范围内）**。"
+
+#: ../../source/index.md:9
+msgid "Choose an edition"
+msgstr "选择版本"
+
+#: ../../source/index.md:11
+msgid "Edition"
+msgstr "版本"
+
+#: ../../source/index.md:11
+msgid "Intended use"
+msgstr "适用场景"
+
+#: ../../source/index.md:11
+msgid "Runtime and assets"
+msgstr "运行时与资源"
+
+#: ../../source/index.md:13
+msgid "**Lite**"
+msgstr "**Lite**"
+
+#: ../../source/index.md:13
+msgid "Upstream QQ Daddy without stem-separation resources"
+msgstr "不需要分轨资源的上游 QQ Daddy"
+
+#: ../../source/index.md:13
+msgid "Bundled legacy Python runtime and pitch models; project transfer and audio-to-MIDI"
+msgstr "捆绑旧版 Python 运行时和音高模型；提供工程迁徙与音频转 MIDI"
+
+#: ../../source/index.md:14
+msgid "**Full**"
+msgstr "**Full**"
+
+#: ../../source/index.md:14
+msgid "Upstream all-in-one QQ Daddy, including stem separation"
+msgstr "包含分轨功能的上游一体化 QQ Daddy"
+
+#: ../../source/index.md:14
+msgid "Larger application/resource downloads; optional CUDA/cuDNN on Windows"
+msgstr "应用与资源下载较大；Windows 可选 CUDA/cuDNN"
+
+#: ../../source/index.md:15
+msgid "**Slim**"
+msgstr "**Slim**"
+
+#: ../../source/index.md:15
+msgid "Modular setup, selective backends, small application packages, MCP/CLI workflows"
+msgstr "模块化安装、按需选择后端、小体积应用包、MCP/CLI 工作流"
+
+#: ../../source/index.md:15
+msgid ""
+"Python 3.15-first core; optional isolated Python 3.11 compatibility workers; models, stems, and "
+"GPU packs downloaded separately"
+msgstr "核心优先使用 Python 3.15；可选隔离的 Python 3.11 兼容 worker；模型、分轨和 GPU 包单独下载"
+
+#: ../../source/index.md:17
+msgid ""
+"Slim is not a claim of feature parity with upstream QQ Daddy. It currently implements a useful "
+"subset of the offline tools and adds slot management, a Tk Manager, a localhost Web UI, custom "
+"environment locations, and a small stdio MCP server."
+msgstr ""
+"Slim 并不表示已经与上游 QQ Daddy 功能完全一致。目前它实现了部分实用离线工具，并新增插槽管理、Tk 管理器、localhost Web UI、自定义环境位置和小型 stdio "
+"MCP 服务器。"
+
+#: ../../source/index.md:19
+msgid "Architecture split"
+msgstr "架构拆分"
+
+#: ../../source/index.md:21
+msgid "Repository"
+msgstr "仓库"
+
+#: ../../source/index.md:21
+msgid "Responsibility"
+msgstr "职责"
+
+#: ../../source/index.md:21
+msgid "Update cadence"
+msgstr "更新节奏"
+
+#: ../../source/index.md:23
+msgid "`qq-daddy-slim`"
+msgstr "`qq-daddy-slim`"
+
+#: ../../source/index.md:23
+msgid ""
+"Tk/Web managers, environment and slot resolver, stdlib project/MIDI/preset tools, local MCP host,"
+" packaging scripts"
+msgstr "Tk/Web 管理器、环境与插槽解析、纯标准库工程/MIDI/预置工具、本地 MCP host、打包脚本"
+
+#: ../../source/index.md:23
+msgid "Volatile application releases"
+msgstr "频繁的应用版本"
+
+#: ../../source/index.md:24
+msgid "`qq-daddy-slim-macos`"
+msgstr "`qq-daddy-slim-macos`"
+
+#: ../../source/index.md:24
+msgid "Native SwiftUI app and Python 3.15/Tk bootstrap wrapper"
+msgstr "原生 SwiftUI 应用与 Python 3.15/Tk 引导包装器"
+
+#: ../../source/index.md:24
+msgid "macOS shell updates"
+msgstr "macOS 外壳更新"
+
+#: ../../source/index.md:25
+msgid "`qq-daddy-models`"
+msgstr "`qq-daddy-models`"
+
+#: ../../source/index.md:25
+msgid "Persistent model manifests and on-demand model assets"
+msgstr "持久化模型清单和按需模型资源"
+
+#: ../../source/index.md:25
+msgid "Rare, versioned asset releases"
+msgstr "少量、独立的资源版本"
+
+#: ../../source/index.md:26
+msgid "`qq-daddy-stems`"
+msgstr "`qq-daddy-stems`"
+
+#: ../../source/index.md:26
+msgid "Stem worker packages and runtime manifests"
+msgstr "分轨 worker 包与运行时清单"
+
+#: ../../source/index.md:26
+msgid "Rare, platform-specific asset releases"
+msgstr "少量、按平台划分的资源版本"
+
+#: ../../source/index.md:27
+msgid "`qq-daddy-runtimes`"
+msgstr "`qq-daddy-runtimes`"
+
+#: ../../source/index.md:27
+msgid "Optional Windows CUDA/cuDNN, CI Python inputs, SDK references"
+msgstr "Windows 可选 CUDA/cuDNN、CI Python 输入、SDK 引用"
+
+#: ../../source/index.md:27
+msgid "Runtime/SDK changes only"
+msgstr "仅运行时或 SDK 变化时更新"
+
+#: ../../source/index.md:28
+msgid "`audio-hub-mcp` and `qd-*` adapters"
+msgstr "`audio-hub-mcp` 与 `qd-*` 适配器"
+
+#: ../../source/index.md:28
+msgid "Shared MCP orchestration and the planned offline/online DAW adapter split"
+msgstr "共享 MCP 编排，以及计划中的 DAW 离线/在线适配器拆分"
+
+#: ../../source/index.md:28
+msgid "Independent tool releases"
+msgstr "独立工具版本"
+
+#: ../../source/index.md:29
+msgid "`qq-daddy-slim-release` → `qing-releases/index.json`"
+msgstr "`qq-daddy-slim-release` → `qing-releases/index.json`"
+
+#: ../../source/index.md:29
+msgid "Public artifacts, SHA-256 sidecars, and the auto-install catalog"
+msgstr "公开构建产物、SHA-256 边车文件与自动安装目录"
+
+#: ../../source/index.md:29
+msgid "Gated release publication"
+msgstr "经过检查的发布流程"
+
+#: ../../source/index.md:31
+msgid ""
+"The split avoids re-bundling immutable models, stem runtimes, CUDA libraries, and both CPU "
+"architectures in every application release. It also creates explicit provenance and checksum "
+"boundaries."
+msgstr "这种拆分避免在每次应用发布中重复捆绑不变的模型、分轨运行时、CUDA 库和两种 CPU 架构，同时建立清晰的来源与校验边界。"
+
+#: ../../source/index.md:33
+msgid "Quick links"
+msgstr "快速入口"
+
+#: ../../source/index.md:35
+msgid ""
+"[Install and first launch](install.md) — Windows Setup.exe/netinstall, macOS packages, Python "
+"3.15, custom venvs, and mirrors."
+msgstr "[安装与首次启动](install.md)——Windows Setup.exe/netinstall、macOS 包、Python 3.15、自定义 venv 与镜像。"
+
+#: ../../source/index.md:36
+msgid ""
+"[Full feature matrix](features.md) — upstream capability versus current Slim status and target "
+"repository."
+msgstr "[完整功能矩阵](features.md)——上游能力、当前 Slim 状态与目标仓库对照。"
+
+#: ../../source/index.md:37
+msgid "[MCP and CLI tools](tools.md) — the 21 local MCP tools, command-line surfaces, and adapter route."
+msgstr "[MCP 与 CLI 工具](tools.md)——21 个本地 MCP 工具、命令行接口与适配器路线。"
+
+#: ../../source/index.md:38
+msgid ""
+"[GPU and capability slots](gpu-and-slots.md) — all five slots, backend choices, Python isolation,"
+" models, and licensing."
+msgstr "[GPU 与能力插槽](gpu-and-slots.md)——五个插槽、后端选择、Python 隔离、模型与许可证。"
+
+#: ../../source/index.md:39
+msgid ""
+"[Releases and version history](releases.md) — publication flow, checksum verification, and known "
+"package versions."
+msgstr "[发布与版本历史](releases.md)——发布流程、校验和验证与已知软件包版本。"
+
+#: ../../source/index.md:41
+msgid ""
+"Switch the manual language from the selector in the sidebar. English is the main edition; 简体中文 "
+"and 日本語 follow the same structure and links."
+msgstr "请使用侧边栏中的语言选择器切换手册语言。英语是主要版本；简体中文和日语遵循相同的结构和链接。"

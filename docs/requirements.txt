@@ -1,5 +1,6 @@
 furo
 sphinx
+sphinx-intl
 myst-parser
 myst-parser[linkify]
 sphinx-inline-tabs

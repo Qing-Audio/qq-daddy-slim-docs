@@ -49,6 +49,4 @@ features
 tools
 gpu-and-slots
 releases
-zh_CN/index
-ja_JP/index
 ```

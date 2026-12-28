@@ -1,0 +1,616 @@
+# Japanese translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: ja_JP\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/gpu-and-slots.md:118
+msgid "Repository"
+msgstr "リポジトリ"
+
+#: ../../source/gpu-and-slots.md:123
+msgid "`qq-daddy-slim`"
+msgstr "`qq-daddy-slim`"
+
+#: ../../source/gpu-and-slots.md:120
+msgid "`qq-daddy-models`"
+msgstr "`qq-daddy-models`"
+
+#: ../../source/gpu-and-slots.md:121
+msgid "`qq-daddy-stems`"
+msgstr "`qq-daddy-stems`"
+
+#: ../../source/gpu-and-slots.md:122
+msgid "`qq-daddy-runtimes`"
+msgstr "`qq-daddy-runtimes`"
+
+#: ../../source/gpu-and-slots.md:101
+msgid "Purpose"
+msgstr "用途"
+
+#: ../../source/gpu-and-slots.md:1
+msgid "GPU and capability slots"
+msgstr "GPU と機能スロット"
+
+#: ../../source/gpu-and-slots.md:3
+msgid ""
+"QQ Daddy Slim separates optional capabilities into five backends slots. The default is "
+"deliberately small: algorithmic pitch, no stem engine, MIDI file support, read-only Ardour XML, "
+"and stdlib file dialogs."
+msgstr ""
+"QQ Daddy Slim はオプション機能を 5 つのバックエンドスロットに分離しています。既定値は意図的に小さく、アルゴリズムによるピッチ、ステムエンジンなし、MIDI "
+"ファイル対応、読み取り専用 Ardour XML、標準ライブラリのファイルダイアログです。"
+
+#: ../../source/gpu-and-slots.md:15
+msgid ""
+"A backend ID describes a runtime adapter and its dependency plan. It does not guarantee that its "
+"external executable, model, DAW, or plug-in is installed. Use **Plan**, **Install**, **Verify**, "
+"and **Test Combinations** in the Manager, or the CLI probes below."
+msgstr ""
+"バックエンド ID はランタイムアダプターと依存計画を表し、外部実行ファイル、モデル、DAW、プラグインのインストールを保証しません。Manager の "
+"**Plan**、**Install**、**Verify**、**Test Combinations**、または以下の CLI プローブを使用してください。"
+
+#: ../../source/gpu-and-slots.md:17
+msgid "Backend catalog"
+msgstr "バックエンドカタログ"
+
+#: ../../source/gpu-and-slots.md:19
+msgid "`pitch` — audio-to-MIDI and F0 transcription"
+msgstr "`pitch` — 音声から MIDI への変換と F0 転写"
+
+#: ../../source/gpu-and-slots.md:21 ../../source/gpu-and-slots.md:35 ../../source/gpu-and-slots.md:47
+#: ../../source/gpu-and-slots.md:59 ../../source/gpu-and-slots.md:70
+msgid "Backend"
+msgstr "バックエンド"
+
+#: ../../source/gpu-and-slots.md:21 ../../source/gpu-and-slots.md:35 ../../source/gpu-and-slots.md:47
+#: ../../source/gpu-and-slots.md:59 ../../source/gpu-and-slots.md:70
+msgid "Runtime"
+msgstr "ランタイム"
+
+#: ../../source/gpu-and-slots.md:21 ../../source/gpu-and-slots.md:35 ../../source/gpu-and-slots.md:47
+#: ../../source/gpu-and-slots.md:59 ../../source/gpu-and-slots.md:70
+msgid "Python 3.15 status and requirements"
+msgstr "Python 3.15 のステータスと要件"
+
+#: ../../source/gpu-and-slots.md:23
+msgid "`pyin-dsp`"
+msgstr "`pyin-dsp`"
+
+#: ../../source/gpu-and-slots.md:23 ../../source/gpu-and-slots.md:24 ../../source/gpu-and-slots.md:25
+#: ../../source/gpu-and-slots.md:37 ../../source/gpu-and-slots.md:38 ../../source/gpu-and-slots.md:49
+#: ../../source/gpu-and-slots.md:50 ../../source/gpu-and-slots.md:61 ../../source/gpu-and-slots.md:62
+#: ../../source/gpu-and-slots.md:63 ../../source/gpu-and-slots.md:72 ../../source/gpu-and-slots.md:73
+#: ../../source/gpu-and-slots.md:74
+msgid "In-process Python 3.15"
+msgstr "Python 3.15 プロセス内"
+
+#: ../../source/gpu-and-slots.md:23
+msgid "Default; `numpy`, `scipy`, `soundfile`, `librosa`; algorithmic monophonic F0 without ML weights"
+msgstr "既定。`numpy`、`scipy`、`soundfile`、`librosa`。ML 重みを使わないアルゴリズム式モノフォニック F0"
+
+#: ../../source/gpu-and-slots.md:24
+msgid "`torchcrepe`"
+msgstr "`torchcrepe`"
+
+#: ../../source/gpu-and-slots.md:24
+msgid ""
+"`torch`, `torchaudio`, `torchcrepe`, NumPy/SciPy; optional neural monophonic F0, with MPS where "
+"supported"
+msgstr "`torch`、`torchaudio`、`torchcrepe`、NumPy/SciPy。オプションのニューラルモノフォニック F0 で、対応時は MPS を利用"
+
+#: ../../source/gpu-and-slots.md:25
+msgid "`rmvpe`"
+msgstr "`rmvpe`"
+
+#: ../../source/gpu-and-slots.md:25
+msgid "`torch`, NumPy/SciPy; robust vocal F0 selection, model/runtime availability still requires probing"
+msgstr "`torch`、NumPy/SciPy。堅牢なボーカル F0 の選択で、モデル/ランタイムの可用性プローブが必要"
+
+#: ../../source/gpu-and-slots.md:26
+msgid "`coreml-pitch`"
+msgstr "`coreml-pitch`"
+
+#: ../../source/gpu-and-slots.md:26
+msgid "External native CLI"
+msgstr "外部ネイティブ CLI"
+
+#: ../../source/gpu-and-slots.md:26
+msgid ""
+"Apple silicon CoreML route; requires `QQ_DADDY_COREML_PITCH_BIN` or the managed `qq-pitch-coreml`"
+" executable"
+msgstr "Apple silicon CoreML 経路。`QQ_DADDY_COREML_PITCH_BIN` または管理された `qq-pitch-coreml` 実行ファイルが必要"
+
+#: ../../source/gpu-and-slots.md:27
+msgid "`basic-pitch-onnx`"
+msgstr "`basic-pitch-onnx`"
+
+#: ../../source/gpu-and-slots.md:27 ../../source/gpu-and-slots.md:28 ../../source/gpu-and-slots.md:39
+#: ../../source/gpu-and-slots.md:40 ../../source/gpu-and-slots.md:51 ../../source/gpu-and-slots.md:52
+msgid "Isolated Python 3.11 subprocess"
+msgstr "分離された Python 3.11 サブプロセス"
+
+#: ../../source/gpu-and-slots.md:27
+msgid "**Deprecated compatibility route** using `onnxruntime` and external `nmp.onnx`"
+msgstr "**非推奨の互換経路**。`onnxruntime` と外部 `nmp.onnx` を使用"
+
+#: ../../source/gpu-and-slots.md:28
+msgid "`concert-notes-onnx`"
+msgstr "`concert-notes-onnx`"
+
+#: ../../source/gpu-and-slots.md:28
+msgid "**Deprecated compatibility route** using `onnxruntime` and external `concert-notes.onnx`"
+msgstr "**非推奨の互換経路**。`onnxruntime` と外部 `concert-notes.onnx` を使用"
+
+#: ../../source/gpu-and-slots.md:29 ../../source/gpu-and-slots.md:41 ../../source/gpu-and-slots.md:53
+#: ../../source/gpu-and-slots.md:64 ../../source/gpu-and-slots.md:75
+msgid "`disabled`"
+msgstr "`disabled`"
+
+#: ../../source/gpu-and-slots.md:29 ../../source/gpu-and-slots.md:41 ../../source/gpu-and-slots.md:53
+#: ../../source/gpu-and-slots.md:64 ../../source/gpu-and-slots.md:75
+msgid "None"
+msgstr "なし"
+
+#: ../../source/gpu-and-slots.md:29
+msgid "No pitch transcription dependencies"
+msgstr "ピッチ転写依存関係を導入しません"
+
+#: ../../source/gpu-and-slots.md:31
+msgid ""
+"`fcpe`/`torchfcpe`, `yourmt3+`/`mt3`, `onnx2torch`, OpenVINO, and `tract` have been researched as"
+" Python 3.15 candidates but are **not implemented slot adapters**. Do not select them as if they "
+"were registered backends."
+msgstr ""
+"`fcpe`/`torchfcpe`、`yourmt3+`/`mt3`、`onnx2torch`、OpenVINO、`tract` は Python 3.15 "
+"候補として調査されていますが、**実装済みスロットアダプターではありません**。登録済みバックエンドのように選択しないでください。"
+
+#: ../../source/gpu-and-slots.md:33
+msgid "`stems` — source separation"
+msgstr "`stems` — ソース分離"
+
+#: ../../source/gpu-and-slots.md:37
+msgid "`demucs-torch`"
+msgstr "`demucs-torch`"
+
+#: ../../source/gpu-and-slots.md:37
+msgid "Demucs 4.1+ with PyTorch/torchaudio; no legacy `diffq` requirement"
+msgstr "Demucs 4.1+ と PyTorch/torchaudio。従来の `diffq` は不要"
+
+#: ../../source/gpu-and-slots.md:38
+msgid "`msst-torch`"
+msgstr "`msst-torch`"
+
+#: ../../source/gpu-and-slots.md:38
+msgid "PyTorch/torchaudio plus MSST support packages and separately obtained checkpoints"
+msgstr "PyTorch/torchaudio、MSST サポートパッケージ、個別取得したチェックポイントが必要"
+
+#: ../../source/gpu-and-slots.md:39
+msgid "`audio-separator-subproc`"
+msgstr "`audio-separator-subproc`"
+
+#: ../../source/gpu-and-slots.md:39
+msgid "Legacy full stem stack; heavy dependencies and external workers/models"
+msgstr "従来の完全なステムスタック。大きな依存関係と外部ワーカー/モデルが必要"
+
+#: ../../source/gpu-and-slots.md:40
+msgid "`onnx-stems-subproc`"
+msgstr "`onnx-stems-subproc`"
+
+#: ../../source/gpu-and-slots.md:40
+msgid "**Deprecated** ONNX worker route; requires legacy runtime and assets"
+msgstr "**非推奨**の ONNX ワーカー経路。従来のランタイムとアセットが必要"
+
+#: ../../source/gpu-and-slots.md:41
+msgid "Default; no stem runtime or model download"
+msgstr "既定。ステムランタイムやモデルをダウンロードしません"
+
+#: ../../source/gpu-and-slots.md:43
+msgid ""
+"`qq_daddy_stem_io.py` supplies the common WAV/MP3 boundary, RF64 size handling, output "
+"verification, cooperative cancellation, and collision-safe publication. It calls the installed "
+"stem catalog/engine; it is not itself a bundled separation model."
+msgstr ""
+"`qq_daddy_stem_io.py` は共通 WAV/MP3 境界、RF64 "
+"サイズ処理、出力検証、協調キャンセル、衝突回避付き公開を提供します。インストール済みステムカタログ/エンジンを呼び出すもので、それ自体は同梱分離モデルではありません。"
+
+#: ../../source/gpu-and-slots.md:45
+msgid "`midi` — file and live-port I/O"
+msgstr "`midi` — ファイルとライブポート I/O"
+
+#: ../../source/gpu-and-slots.md:49
+msgid "`mido-file`"
+msgstr "`mido-file`"
+
+#: ../../source/gpu-and-slots.md:49
+msgid "Default; pure-Python MIDI file/message handling"
+msgstr "既定。Pure Python の MIDI ファイル/メッセージ処理"
+
+#: ../../source/gpu-and-slots.md:50
+msgid "`coremidi-native`"
+msgstr "`coremidi-native`"
+
+#: ../../source/gpu-and-slots.md:50
+msgid "`mido` and `pyobjc-framework-CoreMIDI` on macOS; native live MIDI ports"
+msgstr "macOS で `mido` と `pyobjc-framework-CoreMIDI` を使用するネイティブライブ MIDI ポート"
+
+#: ../../source/gpu-and-slots.md:51
+msgid "`rtmidi2`"
+msgstr "`rtmidi2`"
+
+#: ../../source/gpu-and-slots.md:51
+msgid "No Python 3.15 wheel in the verified matrix; use only through legacy isolation"
+msgstr "検証済みマトリックスに Python 3.15 wheel はなく、従来の分離環境でのみ使用"
+
+#: ../../source/gpu-and-slots.md:52
+msgid "`python-rtmidi-subproc`"
+msgstr "`python-rtmidi-subproc`"
+
+#: ../../source/gpu-and-slots.md:52
+msgid "Legacy live MIDI route where Python 3.15 wheels are unavailable"
+msgstr "Python 3.15 wheel がない場合の従来のライブ MIDI 経路"
+
+#: ../../source/gpu-and-slots.md:53
+msgid "No MIDI backend"
+msgstr "MIDI バックエンドを使用しません"
+
+#: ../../source/gpu-and-slots.md:55
+msgid ""
+"The stdlib `qq_daddy_midi_edit.py` inspector/editor works independently of the optional `mido` "
+"slot dependency."
+msgstr "標準ライブラリの `qq_daddy_midi_edit.py` 検査/エディターは、オプションの `mido` スロット依存関係なしで動作します。"
+
+#: ../../source/gpu-and-slots.md:57
+msgid "`daw_io` — project/session integration"
+msgstr "`daw_io` — プロジェクト/セッション統合"
+
+#: ../../source/gpu-and-slots.md:61
+msgid "`ardour-xml`"
+msgstr "`ardour-xml`"
+
+#: ../../source/gpu-and-slots.md:61
+msgid "Default; stdlib-only read-only `.ardour` XML inspection"
+msgstr "既定。標準ライブラリのみの読み取り専用 `.ardour` XML 検査"
+
+#: ../../source/gpu-and-slots.md:62
+msgid "`reaper-rpp`"
+msgstr "`reaper-rpp`"
+
+#: ../../source/gpu-and-slots.md:62
+msgid "Stdlib `.rpp` text parser; offline editing/render support is provided by separate modules"
+msgstr "標準ライブラリ `.rpp` テキストパーサー。オフライン編集/レンダーは別モジュールが提供"
+
+#: ../../source/gpu-and-slots.md:63
+msgid "`osc-bridge`"
+msgstr "`osc-bridge`"
+
+#: ../../source/gpu-and-slots.md:63
+msgid "`python-osc` UDP bridge; not proof of live write support for every DAW"
+msgstr "`python-osc` UDP ブリッジ。すべての DAW でライブ書き込みできることを意味しません"
+
+#: ../../source/gpu-and-slots.md:64
+msgid "Disable DAW integration"
+msgstr "DAW 統合を無効化"
+
+#: ../../source/gpu-and-slots.md:66
+msgid ""
+"`daw_io` is multi-select. For example, Ardour XML and REAPER RPP can coexist. An empty selection "
+"normalizes to `disabled`."
+msgstr "`daw_io` は複数選択に対応し、Ardour XML と REAPER RPP を共存させられます。空の選択は `disabled` に正規化されます。"
+
+#: ../../source/gpu-and-slots.md:68
+msgid "`gui_dnd` — desktop/browser file input"
+msgstr "`gui_dnd` — デスクトップ/ブラウザーのファイル入力"
+
+#: ../../source/gpu-and-slots.md:72
+msgid "`tk-filedialog`"
+msgstr "`tk-filedialog`"
+
+#: ../../source/gpu-and-slots.md:72
+msgid "Default; stdlib Tk/ttk file dialogs using the interpreter's bundled Tcl/Tk"
+msgstr "既定。インタープリター同梱 Tcl/Tk を使う標準ライブラリ Tk/ttk ファイルダイアログ"
+
+#: ../../source/gpu-and-slots.md:73
+msgid "`tkinterdnd2`"
+msgstr "`tkinterdnd2`"
+
+#: ../../source/gpu-and-slots.md:73
+msgid "`tkinterdnd2>=0.7.0`; native drag-and-drop verified with Tk 9.1/tkdnd 2.10.3"
+msgstr "`tkinterdnd2>=0.7.0`。Tk 9.1/tkdnd 2.10.3 でネイティブドラッグ＆ドロップを検証済み"
+
+#: ../../source/gpu-and-slots.md:74
+msgid "`web-upload`"
+msgstr "`web-upload`"
+
+#: ../../source/gpu-and-slots.md:74
+msgid "Localhost Web UI using stdlib HTTP; no external CDN"
+msgstr "標準ライブラリ HTTP を使う localhost Web UI。外部 CDN なし"
+
+#: ../../source/gpu-and-slots.md:75
+msgid "Headless CLI/MCP only"
+msgstr "ヘッドレス CLI/MCP のみ"
+
+#: ../../source/gpu-and-slots.md:77
+msgid "Presets and verification"
+msgstr "プリセットと検証"
+
+#: ../../source/gpu-and-slots.md:79
+msgid "Preset"
+msgstr "プリセット"
+
+#: ../../source/gpu-and-slots.md:79
+msgid "Main selection"
+msgstr "主な選択"
+
+#: ../../source/gpu-and-slots.md:81
+msgid "`py315-minimal`"
+msgstr "`py315-minimal`"
+
+#: ../../source/gpu-and-slots.md:81
+msgid "Pitch/stems/MIDI disabled, Ardour XML, Tk file dialog"
+msgstr "ピッチ/ステム/MIDI なし、Ardour XML、Tk ファイルダイアログ"
+
+#: ../../source/gpu-and-slots.md:82
+msgid "`py315-dsp`"
+msgstr "`py315-dsp`"
+
+#: ../../source/gpu-and-slots.md:82
+msgid "pYIN, no stems, mido, Ardour XML, Tk file dialog"
+msgstr "pYIN、ステムなし、mido、Ardour XML、Tk ファイルダイアログ"
+
+#: ../../source/gpu-and-slots.md:83
+msgid "`py315-full-torch`"
+msgstr "`py315-full-torch`"
+
+#: ../../source/gpu-and-slots.md:83
+msgid "TorchCREPE, MSST, mido, Ardour XML, Tk file dialog"
+msgstr "TorchCREPE、MSST、mido、Ardour XML、Tk ファイルダイアログ"
+
+#: ../../source/gpu-and-slots.md:84
+msgid "`hybrid-apple-silicon`"
+msgstr "`hybrid-apple-silicon`"
+
+#: ../../source/gpu-and-slots.md:84
+msgid "CoreML pitch CLI, MSST, CoreMIDI, Ardour XML, Tk file dialog"
+msgstr "CoreML ピッチ CLI、MSST、CoreMIDI、Ardour XML、Tk ファイルダイアログ"
+
+#: ../../source/gpu-and-slots.md:85
+msgid "`legacy-py311-onnx`"
+msgstr "`legacy-py311-onnx`"
+
+#: ../../source/gpu-and-slots.md:85
+msgid "Deprecated Basic Pitch ONNX, legacy audio-separator, legacy rtmidi, Ardour XML, tkinterdnd2"
+msgstr "非推奨 Basic Pitch ONNX、従来の audio-separator、従来の rtmidi、Ardour XML、tkinterdnd2"
+
+#: ../../source/gpu-and-slots.md:95
+msgid ""
+"A successful schema validation only says the IDs and combinations are known. A runtime probe "
+"additionally checks interpreter imports, required native CLIs, and model paths. Test combinations"
+" with `--no-probe` when you need an offline structural check."
+msgstr ""
+"スキーマ検証の成功は ID と組み合わせが既知であることだけを示します。ランタイムプローブは、インタープリターのインポート、必要なネイティブ "
+"CLI、モデルパスも確認します。オフラインの構造確認だけが必要な場合は `--no-probe` を使用してください。"
+
+#: ../../source/gpu-and-slots.md:97
+msgid "Python 3.15 core versus isolated Python 3.11"
+msgstr "Python 3.15 コアと分離された Python 3.11"
+
+#: ../../source/gpu-and-slots.md:99
+msgid "Keep these environments separate:"
+msgstr "次の環境は分離して維持してください。"
+
+#: ../../source/gpu-and-slots.md:101
+msgid "Environment"
+msgstr "環境"
+
+#: ../../source/gpu-and-slots.md:101
+msgid "Rule"
+msgstr "ルール"
+
+#: ../../source/gpu-and-slots.md:103
+msgid "Python 3.15.3 core"
+msgstr "Python 3.15.3 コア"
+
+#: ../../source/gpu-and-slots.md:103
+msgid "Tk/Web Manager, stdlib tools, DSP, native PyTorch/MPS/CoreMIDI backends"
+msgstr "Tk/Web Manager、標準ライブラリツール、DSP、ネイティブ PyTorch/MPS/CoreMIDI"
+
+#: ../../source/gpu-and-slots.md:103
+msgid "Primary host; use official Python with working Tcl/Tk"
+msgstr "プライマリホスト。動作する Tcl/Tk を含む公式 Python を使用"
+
+#: ../../source/gpu-and-slots.md:104
+msgid "Python 3.11 legacy worker"
+msgstr "Python 3.11 レガシーワーカー"
+
+#: ../../source/gpu-and-slots.md:104
+msgid "Old ONNX, rtmidi, or audio-separator dependencies"
+msgstr "従来の ONNX、rtmidi、audio-separator 依存関係"
+
+#: ../../source/gpu-and-slots.md:104
+msgid "Optional compatibility subprocess, not the core venv"
+msgstr "オプションの互換サブプロセスで、コア venv ではありません"
+
+#: ../../source/gpu-and-slots.md:105
+msgid "Separate MCP environment"
+msgstr "独立した MCP 環境"
+
+#: ../../source/gpu-and-slots.md:105
+msgid "`audio-hub-mcp` and sibling MCP dependencies"
+msgstr "`audio-hub-mcp` と兄弟 MCP 依存関係"
+
+#: ../../source/gpu-and-slots.md:105
+msgid ""
+"Keep its own supported Python/ABI; communicate over stdio/HTTP/CLI rather than mixing site-"
+"packages"
+msgstr "独自の対応 Python/ABI を維持し、site-packages を混ぜず stdio/HTTP/CLI で通信"
+
+#: ../../source/gpu-and-slots.md:107
+msgid ""
+"The verified compatibility work found no Python 3.15 wheels for `onnxruntime`, `python-rtmidi`, "
+"or legacy `diffq`. Therefore:"
+msgstr ""
+"検証済みの互換性調査では、`onnxruntime`、`python-rtmidi`、従来の `diffq` に Python 3.15 wheel "
+"が見つかりませんでした。そのため、次の方針を取ります。"
+
+#: ../../source/gpu-and-slots.md:109
+msgid ""
+"**ONNX Runtime is deprecated for the Slim core.** Do not compile it silently into the Python 3.15"
+" host."
+msgstr "**Slim コアの ONNX Runtime は非推奨です。** Python 3.15 ホストで暗黙にコンパイルしないでください。"
+
+#: ../../source/gpu-and-slots.md:110
+msgid "Prefer pYIN, TorchCREPE, Demucs, MSST, CoreML, or mido/CoreMIDI as appropriate."
+msgstr "用途に応じて pYIN、TorchCREPE、Demucs、MSST、CoreML、mido/CoreMIDI を優先します。"
+
+#: ../../source/gpu-and-slots.md:111
+msgid ""
+"Use a Python 3.11 subprocess only when an exact legacy model/workflow requires it and its "
+"assets/license are available."
+msgstr "正確なレガシーモデル/ワークフローが必要で、アセットとライセンスが利用できる場合のみ Python 3.11 サブプロセスを使用します。"
+
+#: ../../source/gpu-and-slots.md:112
+msgid ""
+"`onnx2torch`, OpenVINO, and `tract` are migration candidates, not completed adapters. Numerical "
+"parity must be tested per model before replacing a legacy backend."
+msgstr "`onnx2torch`、OpenVINO、`tract` は移行候補で、完成したアダプターではありません。レガシーバックエンドを置き換える前に、モデルごとの数値一致を検証する必要があります。"
+
+#: ../../source/gpu-and-slots.md:114
+msgid ""
+"Useful overrides include `QQ_DADDY_CORE_PYTHON`, `QQ_DADDY_STEM_PYTHON`, `QQ_DADDY_STEM_ENGINE`, "
+"`QQ_DADDY_VENV_PATH`, and `QQ_DADDY_STEM_ROOT`. The legacy `QQ_DADDY_PITCH_MODEL`, "
+"`QQ_DADDY_DRUM_MODEL`, `QQ_DADDY_DRUM6_MODEL`, and `QQ_DADDY_SONG_MODELS` variables select "
+"explicit model paths where supported."
+msgstr ""
+"主な上書き変数は "
+"`QQ_DADDY_CORE_PYTHON`、`QQ_DADDY_STEM_PYTHON`、`QQ_DADDY_STEM_ENGINE`、`QQ_DADDY_VENV_PATH`、`QQ_DADDY_STEM_ROOT`"
+" です。対応する場所では、従来の "
+"`QQ_DADDY_PITCH_MODEL`、`QQ_DADDY_DRUM_MODEL`、`QQ_DADDY_DRUM6_MODEL`、`QQ_DADDY_SONG_MODELS` "
+"で明示的なモデルパスを指定できます。"
+
+#: ../../source/gpu-and-slots.md:116
+msgid "GPU and persistent asset repositories"
+msgstr "GPU と永続アセットリポジトリ"
+
+#: ../../source/gpu-and-slots.md:118
+msgid "Content"
+msgstr "内容"
+
+#: ../../source/gpu-and-slots.md:118
+msgid "GPU/runtime guidance"
+msgstr "GPU/ランタイムガイド"
+
+#: ../../source/gpu-and-slots.md:120
+msgid ""
+"Model manifests and on-demand assets such as `concert-notes.onnx`, `nmp.onnx`, and stem "
+"checkpoint references"
+msgstr "`concert-notes.onnx`、`nmp.onnx`、ステムチェックポイント参照などのモデルマニフェストとオンデマンドアセット"
+
+#: ../../source/gpu-and-slots.md:120
+msgid "Models are not bundled in Slim; prefer CN/HF mirrors where pinned and verify full SHA-256 values"
+msgstr "モデルは Slim に同梱しません。固定された CN/HF ミラーを優先し、完全な SHA-256 を検証"
+
+#: ../../source/gpu-and-slots.md:121
+msgid "`worker-arm64`, `worker-x86_64`, stem runtime manifests and engine packages"
+msgstr "`worker-arm64`、`worker-x86_64`、ステムランタイムマニフェスト、エンジンパッケージ"
+
+#: ../../source/gpu-and-slots.md:121
+msgid "Match worker architecture and engine; workers and runtimes are separate downloads"
+msgstr "ワーカーのアーキテクチャとエンジンを一致させ、ワーカーとランタイムを個別に取得"
+
+#: ../../source/gpu-and-slots.md:122
+msgid "Optional Windows CUDA/cuDNN packs, CI Python inputs, SDK references, optional wheels"
+msgstr "Windows 用オプション CUDA/cuDNN、CI Python 入力、SDK 参照、オプション wheel"
+
+#: ../../source/gpu-and-slots.md:122
+msgid "CUDA/cuDNN is optional and external; do not copy it into the core app package"
+msgstr "CUDA/cuDNN は外部オプションで、コアアプリパッケージにコピーしません"
+
+#: ../../source/gpu-and-slots.md:123
+msgid "Application, backend registry, environment resolver, stem I/O boundary"
+msgstr "アプリ、バックエンドレジストリ、環境リゾルバー、ステム I/O 境界"
+
+#: ../../source/gpu-and-slots.md:123
+msgid "Contains no promise that every backend supports GPU acceleration"
+msgstr "すべてのバックエンドが GPU 加速に対応するとは保証しません"
+
+#: ../../source/gpu-and-slots.md:125
+msgid ""
+"On Apple silicon, native PyTorch builds may use **MPS** for supported TorchCREPE/Demucs/MSST "
+"operations. On Windows, CUDA and cuDNN versions must match the selected PyTorch/engine build and "
+"GPU driver. CPU remains a valid fallback for supported engines. GPU availability does not remove "
+"model compatibility, memory, or licensing checks."
+msgstr ""
+"Apple silicon では、ネイティブ PyTorch ビルドが対応する TorchCREPE/Demucs/MSST 処理に **MPS** を使用できます。Windows では "
+"CUDA と cuDNN のバージョンを、選択した PyTorch/エンジンビルドと GPU ドライバーに一致させる必要があります。対応エンジンでは CPU へのフォールバックも有効です。GPU"
+" が利用できても、モデル互換性、メモリ、ライセンスの確認は不要になりません。"
+
+#: ../../source/gpu-and-slots.md:127
+msgid "Licenses and provenance"
+msgstr "ライセンスと来歴"
+
+#: ../../source/gpu-and-slots.md:129
+msgid ""
+"Licensing is per source file and per asset, not inherited automatically from a repository name or"
+" download mirror."
+msgstr "ライセンスはソースファイルとアセットごとに適用され、リポジトリ名やダウンロードミラーから自動的に継承されません。"
+
+#: ../../source/gpu-and-slots.md:131
+msgid ""
+"`src/qq_daddy_stem_io.py` is derived from QQ-Daddy v1.5.44 at pinned commit `cbba6dc` and carries"
+" `LicenseRef-Qing-Audio-NC-Source-Share-1.0`. `docs/provenance.md` records the source and change "
+"notice."
+msgstr ""
+"`src/qq_daddy_stem_io.py` は固定コミット `cbba6dc` の QQ-Daddy v1.5.44 から派生し、`LicenseRef-Qing-Audio-NC-"
+"Source-Share-1.0` を持ちます。`docs/provenance.md` にソースと変更通知が記録されています。"
+
+#: ../../source/gpu-and-slots.md:132
+msgid ""
+"The Qing Audio Non-Commercial Source-Share License 1.0 prohibits commercial use and includes "
+"corresponding-source, attribution/change-notice, and share-alike requirements. It is not an OSI-"
+"approved open-source license."
+msgstr ""
+"Qing Audio Non-Commercial Source-Share License 1.0 は商用利用を禁止し、対応ソース、帰属/変更通知、共有継承の要件を含みます。OSI "
+"承認のオープンソースライセンスではありません。"
+
+#: ../../source/gpu-and-slots.md:133
+msgid ""
+"The Slim source checkout's provenance document states that adding a root license remains an owner"
+" decision. Do not label all Slim code MIT, BSD, GPL, or Apache based on the documentation "
+"template."
+msgstr ""
+"Slim ソースチェックアウトの来歴文書では、ルートライセンスの追加は所有者の決定事項とされています。ドキュメントテンプレートに基づいて Slim コード全体を "
+"MIT、BSD、GPL、Apache と表示しないでください。"
+
+#: ../../source/gpu-and-slots.md:134
+msgid ""
+"Model weights, sample libraries, DAW/plug-in binaries, SDKs, CUDA/cuDNN, and other third-party "
+"components retain their own terms. Some model redistribution rights require confirmation; do not "
+"bundle or republish unverified weights."
+msgstr "モデルの重み、サンプルライブラリ、DAW/プラグインバイナリ、SDK、CUDA/cuDNN、その他のサードパーティコンポーネントには独自の条件があります。一部のモデルは再配布権の確認が必要で、未検証の重みを同梱または再公開しないでください。"
+
+#: ../../source/gpu-and-slots.md:135
+msgid ""
+"The BSD license included with this manual's Furo template covers the template as identified "
+"there. It does **not** relicense QQ-Daddy-derived application code or third-party models."
+msgstr ""
+"このマニュアルの Furo テンプレートに含まれる BSD ライセンスは、そこで特定されたテンプレートを対象とし、QQ-Daddy "
+"派生アプリコードやサードパーティモデルを再ライセンス**しません**。"
+
+#: ../../source/gpu-and-slots.md:137
+msgid ""
+"Before distributing a derived adapter or release, record the source commit/tag, preserve required"
+" notices and corresponding source, classify third-party content separately, and stop for owner "
+"confirmation when provenance or redistribution rights are unclear."
+msgstr "派生アダプターやリリースを配布する前に、ソースコミット/タグを記録し、必要な通知と対応ソースを保持し、サードパーティコンテンツを個別に分類してください。来歴または再配布権が不明な場合は停止して所有者に確認してください。"

@@ -1,0 +1,393 @@
+# Chinese (Simplified) translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: zh_CN\n"
+"Language-Team: Simplified Chinese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/install.md:1
+msgid "Install and first launch"
+msgstr "安装与首次启动"
+
+#: ../../source/install.md:3
+msgid "1. Choose the package that exists today"
+msgstr "1. 选择当前实际存在的软件包"
+
+#: ../../source/install.md:5
+msgid ""
+"Download artifacts from [qq-daddy-slim-release](https://github.com/Qing-Audio/qq-daddy-slim-"
+"release/releases), then compare each file with its `<asset>.sha256` sidecar before running it."
+msgstr ""
+"从 [qq-daddy-slim-release](https://github.com/Qing-Audio/qq-daddy-slim-release/releases) "
+"下载构建产物，运行前先与对应的 `<资产名>.sha256` 边车文件核对。"
+
+#: ../../source/install.md:7
+msgid "Platform"
+msgstr "平台"
+
+#: ../../source/install.md:7
+msgid "Current catalog route"
+msgstr "当前目录中的发布方式"
+
+#: ../../source/install.md:7
+msgid "Important status"
+msgstr "重要状态"
+
+#: ../../source/install.md:9
+msgid "Windows x64"
+msgstr "Windows x64"
+
+#: ../../source/install.md:9
+msgid "`QQ-Daddy-Slim-<version>-Windows-x64-Setup.exe`"
+msgstr "`QQ-Daddy-Slim-<版本>-Windows-x64-Setup.exe`"
+
+#: ../../source/install.md:9
+msgid "Stable catalog version is `0.3.0`; user-level installation is supported"
+msgstr "目录中的稳定版为 `0.3.0`；支持当前用户安装"
+
+#: ../../source/install.md:10
+msgid "Windows x64 portable source"
+msgstr "Windows x64 便携源码"
+
+#: ../../source/install.md:10
+msgid "`QQ-Daddy-Slim-Windows-netinstall-x64.zip`"
+msgstr "`QQ-Daddy-Slim-Windows-netinstall-x64.zip`"
+
+#: ../../source/install.md:10
+msgid "Published netinstall entry currently references the `v0.1.0` asset"
+msgstr "已发布的 netinstall 条目目前仍引用 `v0.1.0` 资产"
+
+#: ../../source/install.md:11
+msgid "macOS Apple silicon"
+msgstr "macOS Apple 芯片"
+
+#: ../../source/install.md:11
+msgid "`QQ-Daddy-Slim-macOS-netinstall-arm64.zip`"
+msgstr "`QQ-Daddy-Slim-macOS-netinstall-arm64.zip`"
+
+#: ../../source/install.md:11
+msgid "Catalog currently references the `v0.1.0` ZIP and installs `QQ Daddy Slim.app`"
+msgstr "目录目前引用 `v0.1.0` ZIP，并安装 `QQ Daddy Slim.app`"
+
+#: ../../source/install.md:12
+msgid "macOS Intel"
+msgstr "macOS Intel"
+
+#: ../../source/install.md:12
+msgid "`QQ-Daddy-Slim-macOS-netinstall-x86_64.zip`"
+msgstr "`QQ-Daddy-Slim-macOS-netinstall-x86_64.zip`"
+
+#: ../../source/install.md:12
+msgid "Separate x86_64 ZIP; do not substitute the arm64 package"
+msgstr "独立的 x86_64 ZIP；不要改用 arm64 包"
+
+#: ../../source/install.md:13
+msgid "macOS DMG"
+msgstr "macOS DMG"
+
+#: ../../source/install.md:13
+msgid "Per-arch `.dmg` is in the planned private release-CI route"
+msgstr "按架构生成 `.dmg` 属于计划中的私有发布 CI 路线"
+
+#: ../../source/install.md:13
+msgid "**Planned, not a confirmed current catalog artifact**"
+msgstr "**计划中，不是已确认的当前目录资产**"
+
+#: ../../source/install.md:15
+msgid ""
+"Windows ARM64 packaging is accepted by the packaging script, but no current stable Windows ARM64 "
+"catalog entry is documented here. Mixed/universal architecture packages are intentionally "
+"rejected unless a packager explicitly overrides the guard."
+msgstr "打包脚本接受 Windows ARM64，但本文没有记录当前稳定的 Windows ARM64 目录条目。混合/Universal 架构包默认会被拒绝，除非打包者明确覆盖此保护。"
+
+#: ../../source/install.md:17
+msgid "2. Windows"
+msgstr "2. Windows"
+
+#: ../../source/install.md:19
+msgid "Setup.exe"
+msgstr "Setup.exe"
+
+#: ../../source/install.md:21
+msgid "Download the x64 Setup.exe and its `.sha256` file."
+msgstr "下载 x64 Setup.exe 及其 `.sha256` 文件。"
+
+#: ../../source/install.md:22
+msgid "Verify the hash in PowerShell:"
+msgstr "在 PowerShell 中验证哈希："
+
+#: ../../source/install.md:29
+msgid "The hexadecimal values must match exactly."
+msgstr "两段十六进制值必须完全一致。"
+
+#: ../../source/install.md:30
+msgid ""
+"Run Setup.exe. The Inno Setup package defaults to `QQ Daddy Slim` under the selected program-"
+"files location, supports a low-privilege install, and can create desktop and Start Menu "
+"shortcuts."
+msgstr "运行 Setup.exe。Inno Setup 包默认把 `QQ Daddy Slim` 放在所选程序文件目录下，支持低权限安装，并可创建桌面和开始菜单快捷方式。"
+
+#: ../../source/install.md:31
+msgid ""
+"Start **QQ Daddy Slim**. If no environment is configured, use the first-open setup screen or **QQ"
+" Daddy Slim Env Setup** (`qq-daddy-slim.exe --setup`)."
+msgstr ""
+"启动 **QQ Daddy Slim**。若尚未配置环境，使用首次打开的设置界面，或 **QQ Daddy Slim Env Setup**（`qq-daddy-slim.exe "
+"--setup`）。"
+
+#: ../../source/install.md:32
+msgid ""
+"Select or create a Python 3.15 environment, choose slots, then use **Plan**, **Install**, and "
+"**Verify**."
+msgstr "选择或创建 Python 3.15 环境，选择插槽，然后依次使用 **Plan**、**Install**、**Verify**。"
+
+#: ../../source/install.md:34
+msgid "For managed unattended installation, the catalog uses:"
+msgstr "目录中的托管静默安装参数为："
+
+#: ../../source/install.md:40
+msgid "Netinstall ZIP"
+msgstr "Netinstall ZIP"
+
+#: ../../source/install.md:42
+msgid "Extract the complete ZIP; do not run scripts from inside the ZIP preview."
+msgstr "完整解压 ZIP；不要在 ZIP 预览窗口中直接运行脚本。"
+
+#: ../../source/install.md:43
+msgid "Open PowerShell in the extracted `QQ-Daddy-Slim` directory."
+msgstr "在解压后的 `QQ-Daddy-Slim` 目录打开 PowerShell。"
+
+#: ../../source/install.md:44
+msgid "Create the environment and launch the Tk Manager:"
+msgstr "创建环境并启动 Tk 管理器："
+
+#: ../../source/install.md:52
+msgid ""
+"`bootstrap-env.ps1` writes `env-config.json` with `QQ_DADDY_CORE_VENV` and `QQ_DADDY_VENV_PATH`. "
+"It prefers `py -3`, then `python`, then `python3`; install Python 3.15+ if none is available. The"
+" script creates the venv but does not itself install every optional audio/ML package—use the "
+"Manager or CLI plan for those."
+msgstr ""
+"`bootstrap-env.ps1` 会把 `QQ_DADDY_CORE_VENV` 和 `QQ_DADDY_VENV_PATH` 写入 `env-config.json`。解释器查找顺序为 "
+"`py -3`、`python`、`python3`；若都不可用，请安装 Python 3.15+。该脚本只创建 venv，不会自动安装全部可选音频/机器学习包；这些依赖由管理器或 CLI "
+"计划安装。"
+
+#: ../../source/install.md:54
+msgid "3. macOS"
+msgstr "3. macOS"
+
+#: ../../source/install.md:56
+msgid "Published per-arch netinstall ZIP"
+msgstr "已发布的按架构 netinstall ZIP"
+
+#: ../../source/install.md:58
+msgid ""
+"Choose **arm64** for Apple silicon or **x86_64** for Intel. Verify the ZIP against its sidecar, "
+"extract it fully, and place `QQ Daddy Slim.app` in `~/Applications` (no `sudo` required) or "
+"another user-writable applications folder. The catalog's `app-bundle` install contract expects "
+"that exact app name."
+msgstr ""
+"Apple 芯片选择 **arm64**，Intel 选择 **x86_64**。用边车文件校验 ZIP，完整解压后，把 `QQ Daddy Slim.app` 放入 "
+"`~/Applications`（无需 `sudo`）或其他当前用户可写的应用目录。目录中的 `app-bundle` 安装约定要求使用这个准确的 App 名称。"
+
+#: ../../source/install.md:60
+msgid "The legacy shell bundle helper remains available for compatible source checkouts:"
+msgstr "兼容源码检出仍可调用旧版 shell bundle 辅助脚本："
+
+#: ../../source/install.md:66
+msgid ""
+"For a new native build, use the dedicated `qq-daddy-slim-macos` repository rather than the legacy"
+" generated app directory:"
+msgstr "若需新的原生构建，请使用独立的 `qq-daddy-slim-macos` 仓库，不要依赖旧版生成的 App 目录："
+
+#: ../../source/install.md:74
+msgid ""
+"This produces `dist/QQ Daddy Slim Wrapper.app`. The wrapper probes official Python 3.15.3 and "
+"bundled Tcl/Tk, configures mirrors, manages the shared venv, and launches "
+"`qq_daddy_manager_tk.py`."
+msgstr ""
+"构建结果为 `dist/QQ Daddy Slim Wrapper.app`。该包装器检测官方 Python 3.15.3 与随附 Tcl/Tk，配置镜像，管理共享 venv，并启动 "
+"`qq_daddy_manager_tk.py`。"
+
+#: ../../source/install.md:76
+msgid "DMG route"
+msgstr "DMG 路线"
+
+#: ../../source/install.md:78
+msgid ""
+"A future release may provide separate arm64 and x86_64 `.dmg` files from the private `qq-daddy-"
+"slim-ci` packaging repository. If such an artifact is published and cataloged, mount the DMG, "
+"drag **QQ Daddy Slim.app** to Applications, unmount the DMG, and verify the SHA-256 before first "
+"launch. **Do not treat this planned DMG route as an available download today.**"
+msgstr ""
+"未来版本可能由私有 `qq-daddy-slim-ci` 打包仓库提供独立的 arm64 与 x86_64 `.dmg`。若该资产正式发布并进入目录，请先验证 SHA-256，再挂载 DMG，把"
+" **QQ Daddy Slim.app** 拖入 Applications，卸载 DMG 后启动。**目前不要把这条计划中的 DMG 路线当成可下载资产。**"
+
+#: ../../source/install.md:80
+msgid ""
+"The older `netinstall/install.sh` path is a CPython 3.11 compatibility installer with `--profile "
+"core|stems|full`, `--arch`, `--prefix`, `--with-models`, `--dry-run`, and `--verify`. It is "
+"distinct from the Python 3.15-first native wrapper; use it only when that legacy runtime is "
+"intended."
+msgstr ""
+"旧版 `netinstall/install.sh` 是 CPython 3.11 兼容安装器，支持 `--profile core|stems|full`、`--arch`、`--prefix"
+"`、`--with-models`、`--dry-run` 和 `--verify`。它与 Python 3.15 优先的原生包装器不同，仅在明确需要旧版运行时时使用。"
+
+#: ../../source/install.md:82
+msgid "4. Python 3.15 venv and custom locations"
+msgstr "4. Python 3.15 venv 与自定义位置"
+
+#: ../../source/install.md:84
+msgid ""
+"The primary core environment is Python 3.15.3 with working Tcl/Tk. Keep legacy ONNX or `python-"
+"rtmidi` dependencies in a separate Python 3.11 worker rather than downgrading the core "
+"environment."
+msgstr ""
+"核心环境以 Python 3.15.3 和可用的 Tcl/Tk 为主。旧版 ONNX 或 `python-rtmidi` 依赖应放在独立的 Python 3.11 worker "
+"中，不要为了它们降低核心环境版本。"
+
+#: ../../source/install.md:86
+msgid "Windows PowerShell"
+msgstr "Windows PowerShell"
+
+#: ../../source/install.md:95
+msgid ""
+"The last command records the existing custom venv without recreating it. `QQ_DADDY_CORE_PYTHON`, "
+"`QQ_DADDY_VENV_PATH`, `--venv`, and the Manager path picker can override discovery. Stem-specific"
+" overrides include `QQ_DADDY_STEM_PYTHON`, `QQ_DADDY_STEM_ENGINE`, and `QQ_DADDY_STEM_ROOT`."
+msgstr ""
+"最后一条命令会记录已有的自定义 venv，而不会重新创建。`QQ_DADDY_CORE_PYTHON`、`QQ_DADDY_VENV_PATH`、`--venv` "
+"和管理器路径选择器均可覆盖自动发现。分轨相关覆盖项包括 `QQ_DADDY_STEM_PYTHON`、`QQ_DADDY_STEM_ENGINE` 和 `QQ_DADDY_STEM_ROOT`。"
+
+#: ../../source/install.md:97
+msgid "macOS or Linux shell"
+msgstr "macOS 或 Linux shell"
+
+#: ../../source/install.md:105
+msgid ""
+"With `uv`, `uv venv --python 3.15 /path/to/venvs/qq-daddy-core` is also supported. On Apple "
+"silicon, the native CoreMIDI extra is `midi-coremidi`; heavy `pitch-torch` and `stems-torch` "
+"extras are optional and large."
+msgstr ""
+"若使用 `uv`，也可执行 `uv venv --python 3.15 /path/to/venvs/qq-daddy-core`。Apple 芯片的原生 CoreMIDI extra 为 "
+"`midi-coremidi`；大型 `pitch-torch` 与 `stems-torch` extra 均为可选。"
+
+#: ../../source/install.md:107
+msgid "5. Tk Manager and Web UI"
+msgstr "5. Tk 管理器与 Web UI"
+
+#: ../../source/install.md:109
+msgid "From the application/source directory:"
+msgstr "在应用/源码目录运行："
+
+#: ../../source/install.md:117
+msgid ""
+"**Tk Manager** provides environment selection, CN mirror controls, five slot selectors, "
+"Plan/Install/Verify/Test Combinations, logs, library/preset tools, and MCP controls."
+msgstr "**Tk 管理器**提供环境选择、CN 镜像控制、五个插槽选择器、Plan/Install/Verify/Test Combinations、日志、音色库/预置工具和 MCP 控制。"
+
+#: ../../source/install.md:118
+msgid ""
+"**Web UI** listens only on `127.0.0.1:8766`, uses no external CDN, and provides a browser "
+"alternative for feature selection, environment diagnostics, slots, packaging, and read-only "
+"Ardour inspection. POST routes require the per-session CSRF token."
+msgstr ""
+"**Web UI**仅监听 `127.0.0.1:8766`，不使用外部 CDN，可在浏览器中选择功能、诊断环境、配置插槽、打包以及只读检查 Ardour。POST 路由要求每次会话的 CSRF"
+" token。"
+
+#: ../../source/install.md:119
+msgid ""
+"**CLI parity** is available through `python src/qq_daddy_manager.py "
+"status|mirrors|slots|plan|install|verify|test-matrix`."
+msgstr ""
+"**CLI 对等接口**为 `python src/qq_daddy_manager.py status|mirrors|slots|plan|install|verify|test-"
+"matrix`。"
+
+#: ../../source/install.md:121
+msgid "6. CN mirror policy"
+msgstr "6. CN 镜像策略"
+
+#: ../../source/install.md:123
+msgid ""
+"CN mirrors are enabled by default. The Manager shuffles a pool containing Tsinghua TUNA, Aliyun, "
+"USTC, Tencent Cloud, Huawei Cloud, and BFSU, then fails over across the pool before official "
+"PyPI. Use `--no-cn` or the GUI control to select official upstreams explicitly."
+msgstr ""
+"默认启用 CN 镜像。管理器会随机排列清华 TUNA、阿里云、USTC、腾讯云、华为云和 BFSU 组成的 PyPI 镜像池，在池内自动故障转移，最后才回退到官方 PyPI。可通过 `--no-"
+"cn` 或 GUI 控件明确使用官方上游。"
+
+#: ../../source/install.md:125
+msgid "Resource"
+msgstr "资源"
+
+#: ../../source/install.md:125
+msgid "First choice"
+msgstr "首选"
+
+#: ../../source/install.md:125
+msgid "Fallback/integrity"
+msgstr "回退与完整性"
+
+#: ../../source/install.md:127
+msgid "Python wheels"
+msgstr "Python wheels"
+
+#: ../../source/install.md:127
+msgid "Randomized CN PyPI pool"
+msgstr "随机排序的 CN PyPI 镜像池"
+
+#: ../../source/install.md:127
+msgid "`https://pypi.org/simple` after CN failover"
+msgstr "CN 故障转移后为 `https://pypi.org/simple`"
+
+#: ../../source/install.md:128
+msgid "Hugging Face models"
+msgstr "Hugging Face 模型"
+
+#: ../../source/install.md:128
+msgid "`https://hf-mirror.com` (`HF_ENDPOINT`)"
+msgstr "`https://hf-mirror.com`（`HF_ENDPOINT`）"
+
+#: ../../source/install.md:128
+msgid "`https://huggingface.co`; manifest SHA-256"
+msgstr "`https://huggingface.co`；清单 SHA-256"
+
+#: ../../source/install.md:129
+msgid "Qing Audio models/stems/runtimes"
+msgstr "Qing Audio 模型/分轨/运行时"
+
+#: ../../source/install.md:129
+msgid "Public Qing Audio release assets when no CN equivalent exists"
+msgstr "无 CN 等价物时使用 Qing Audio 公开 Release 资产"
+
+#: ../../source/install.md:129
+msgid "User-supplied local path/mirror; SHA-256 is fail-closed unless explicitly overridden"
+msgstr "用户提供的本地路径/镜像；除非明确覆盖，SHA-256 默认失败即拒绝"
+
+#: ../../source/install.md:130
+msgid "Python installer"
+msgstr "Python 安装器"
+
+#: ../../source/install.md:130
+msgid "Official python.org installer or an available trusted mirror"
+msgstr "官方 python.org 安装器或可用的可信镜像"
+
+#: ../../source/install.md:130
+msgid "Official upstream; verify signature/hash"
+msgstr "官方上游；验证签名/哈希"
+
+#: ../../source/install.md:132
+msgid ""
+"A mirror changes download location, not package or model licensing. Review [GPU and slots](gpu-"
+"and-slots.md) before downloading large or redistribution-restricted assets."
+msgstr "镜像只改变下载位置，不改变软件包或模型许可证。下载大型或再分发权尚未确认的资源前，请阅读 [GPU 与插槽](gpu-and-slots.md)。"

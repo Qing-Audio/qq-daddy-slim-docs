@@ -1,0 +1,1028 @@
+# Chinese (Simplified) translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: zh_CN\n"
+"Language-Team: Simplified Chinese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/features.md:13 ../../source/features.md:14 ../../source/features.md:15
+#: ../../source/features.md:16 ../../source/features.md:17 ../../source/features.md:18
+#: ../../source/features.md:28 ../../source/features.md:29 ../../source/features.md:30
+#: ../../source/features.md:31 ../../source/features.md:37 ../../source/features.md:55
+#: ../../source/features.md:57 ../../source/features.md:58 ../../source/features.md:81
+#: ../../source/features.md:82 ../../source/features.md:96
+msgid "`qq-daddy-slim`"
+msgstr "`qq-daddy-slim`"
+
+#: ../../source/features.md:95
+msgid "macOS DMG"
+msgstr "macOS DMG"
+
+#: ../../source/features.md:1
+msgid "Full feature matrix"
+msgstr "完整功能矩阵"
+
+#: ../../source/features.md:3
+msgid ""
+"This matrix compares QQ-Daddy upstream 1.5.44-era capabilities with the current Slim source. "
+"**Available** means the named Slim implementation exists, within the limits in the notes. "
+"**Partial** means a narrower subset or an integration with missing pieces. **Planned** means a "
+"documented route without a complete current implementation. **Not in scope** means it is not "
+"assigned to the current Slim/v0.5 implementation route."
+msgstr ""
+"本矩阵比较 QQ-Daddy 上游 1.5.44 时期的能力与当前 Slim 源码。**Available** 表示所述 Slim 实现已经存在，但仍受备注中的范围限制。**Partial** "
+"表示只实现较窄的子集或集成仍有缺项。**Planned** 表示已有文档路线，但当前没有完整实现。**Not in scope** 表示未分配给当前 Slim/v0.5 实施路线。"
+
+#: ../../source/features.md:5
+msgid ""
+"Read the notes, not just the status A format can be detectable without being readable, readable "
+"without being writable, and writable without supporting upstream's full arrangement, plug-in, or "
+"transfer semantics. Source availability also does not replace real-DAW validation or third-party "
+"licensing checks."
+msgstr "请同时阅读备注 一种格式可以被检测但不可读取，可以读取但不可写入，也可以写入但不支持上游完整的编排、插件或迁徙语义。源码可用不能替代真实 DAW 验证，也不能替代第三方许可证检查。"
+
+#: ../../source/features.md:9
+msgid "Product shell and management UI"
+msgstr "产品外壳与管理界面"
+
+#: ../../source/features.md:11 ../../source/features.md:24 ../../source/features.md:35
+#: ../../source/features.md:53 ../../source/features.md:68 ../../source/features.md:79
+#: ../../source/features.md:90
+msgid "Product/feature domain"
+msgstr "产品/功能领域"
+
+#: ../../source/features.md:11 ../../source/features.md:24 ../../source/features.md:35
+#: ../../source/features.md:53 ../../source/features.md:68 ../../source/features.md:79
+#: ../../source/features.md:90
+msgid "QQ-Daddy upstream capability"
+msgstr "QQ-Daddy 上游能力"
+
+#: ../../source/features.md:11 ../../source/features.md:24 ../../source/features.md:35
+#: ../../source/features.md:53 ../../source/features.md:68 ../../source/features.md:79
+#: ../../source/features.md:90
+msgid "qq-daddy-slim status"
+msgstr "qq-daddy-slim 状态"
+
+#: ../../source/features.md:11 ../../source/features.md:24 ../../source/features.md:35
+#: ../../source/features.md:53 ../../source/features.md:68 ../../source/features.md:79
+#: ../../source/features.md:90
+msgid "Target repo"
+msgstr "目标仓库"
+
+#: ../../source/features.md:11 ../../source/features.md:24 ../../source/features.md:35
+#: ../../source/features.md:53 ../../source/features.md:68 ../../source/features.md:79
+#: ../../source/features.md:90
+msgid "Notes"
+msgstr "备注"
+
+#: ../../source/features.md:13
+msgid "Main desktop product"
+msgstr "主桌面产品"
+
+#: ../../source/features.md:13
+msgid "Full Lite/Full desktop app, Score Editor, transfer, stem UI"
+msgstr "完整 Lite/Full 桌面应用、Score Editor、迁徙、分轨界面"
+
+#: ../../source/features.md:13 ../../source/features.md:20 ../../source/features.md:26
+#: ../../source/features.md:27 ../../source/features.md:38 ../../source/features.md:39
+#: ../../source/features.md:40 ../../source/features.md:41 ../../source/features.md:44
+#: ../../source/features.md:49 ../../source/features.md:56 ../../source/features.md:57
+#: ../../source/features.md:59 ../../source/features.md:60 ../../source/features.md:64
+#: ../../source/features.md:70 ../../source/features.md:86 ../../source/features.md:97
+msgid "**Partial**"
+msgstr "**Partial**"
+
+#: ../../source/features.md:13
+msgid "Slim supplies operations/manager interfaces, not the complete upstream product UI"
+msgstr "Slim 提供操作/管理界面，不是完整的上游产品界面"
+
+#: ../../source/features.md:14
+msgid "Tk Manager"
+msgstr "Tk 管理器"
+
+#: ../../source/features.md:14
+msgid "Legacy bundled application settings"
+msgstr "旧版捆绑应用设置"
+
+#: ../../source/features.md:14 ../../source/features.md:15 ../../source/features.md:16
+#: ../../source/features.md:17 ../../source/features.md:18 ../../source/features.md:19
+#: ../../source/features.md:28 ../../source/features.md:29 ../../source/features.md:30
+#: ../../source/features.md:31 ../../source/features.md:37 ../../source/features.md:55
+#: ../../source/features.md:58 ../../source/features.md:72 ../../source/features.md:73
+#: ../../source/features.md:74 ../../source/features.md:81 ../../source/features.md:82
+#: ../../source/features.md:83 ../../source/features.md:85 ../../source/features.md:92
+#: ../../source/features.md:93 ../../source/features.md:94 ../../source/features.md:96
+#: ../../source/features.md:99
+msgid "**Available**"
+msgstr "**Available**"
+
+#: ../../source/features.md:14
+msgid "Pure stdlib Tk/ttk manager for venvs, mirrors, slots, logs, library tools, and MCP controls"
+msgstr "纯标准库 Tk/ttk 管理器，覆盖 venv、镜像、插槽、日志、音色库工具和 MCP 控制"
+
+#: ../../source/features.md:15
+msgid "Localhost Web UI"
+msgstr "Localhost Web UI"
+
+#: ../../source/features.md:15
+msgid "Upstream desktop-oriented workflow"
+msgstr "上游以桌面为主的工作流"
+
+#: ../../source/features.md:15
+msgid "`127.0.0.1:8766`, stdlib HTTP, no external CDN, CSRF-protected POST routes"
+msgstr "`127.0.0.1:8766`、标准库 HTTP、无外部 CDN，POST 路由受 CSRF 保护"
+
+#: ../../source/features.md:16
+msgid "Custom core/stem venv"
+msgstr "自定义核心/分轨 venv"
+
+#: ../../source/features.md:16
+msgid "Primarily fixed or bundled legacy paths"
+msgstr "主要为固定路径或捆绑旧版运行时"
+
+#: ../../source/features.md:16
+msgid ""
+"CLI flags, bootstrap scripts, `env-config.json`, installer/launcher state, and environment "
+"overrides"
+msgstr "支持 CLI 参数、引导脚本、`env-config.json`、安装器/启动器状态和环境变量覆盖"
+
+#: ../../source/features.md:17
+msgid "CN mirror failover"
+msgstr "CN 镜像故障转移"
+
+#: ../../source/features.md:17
+msgid "Conventional upstream dependency downloads"
+msgstr "常规上游依赖下载"
+
+#: ../../source/features.md:17
+msgid "Randomized six-mirror PyPI pool, HF mirror default, official fallback, SHA-256 policy"
+msgstr "六个 PyPI 镜像随机排序、默认 HF 镜像、官方回退和 SHA-256 策略"
+
+#: ../../source/features.md:18
+msgid "English/zh-CN application UI"
+msgstr "英文/简体中文应用 UI"
+
+#: ../../source/features.md:18
+msgid "Bilingual upstream application"
+msgstr "上游双语应用"
+
+#: ../../source/features.md:18
+msgid "Live Tk/Web locale controls; this trilingual manual does not imply a Japanese application UI"
+msgstr "Tk/Web 可即时切换语言；本三语手册不表示应用已有日文 UI"
+
+#: ../../source/features.md:19
+msgid "Modular asset architecture"
+msgstr "模块化资源架构"
+
+#: ../../source/features.md:19
+msgid "Monolithic app/resource bundles"
+msgstr "一体化应用/资源包"
+
+#: ../../source/features.md:19
+msgid "`qq-daddy-slim`, `qq-daddy-models`, `qq-daddy-stems`, `qq-daddy-runtimes`"
+msgstr "`qq-daddy-slim`、`qq-daddy-models`、`qq-daddy-stems`、`qq-daddy-runtimes`"
+
+#: ../../source/features.md:19
+msgid ""
+"Application, models, workers, and GPU/runtime inputs have separate repositories and release "
+"cadence"
+msgstr "应用、模型、worker、GPU/运行时输入分仓并采用不同发布节奏"
+
+#: ../../source/features.md:20
+msgid "Source provenance and licensing"
+msgstr "源码来源与许可证"
+
+#: ../../source/features.md:20
+msgid "Current upstream NC Source-Share license and third-party notices"
+msgstr "当前上游 NC Source-Share 许可证和第三方声明"
+
+#: ../../source/features.md:20
+msgid "`qq-daddy-slim`, each derived repo"
+msgstr "`qq-daddy-slim` 及各派生仓库"
+
+#: ../../source/features.md:20
+msgid ""
+"`docs/provenance.md` records the v1.5.44 `stem_io` port; Slim root licensing remains an owner "
+"decision and model rights are separate"
+msgstr "`docs/provenance.md` 记录 v1.5.44 `stem_io` 移植；Slim 根许可证仍由所有者决定，模型权利单独处理"
+
+#: ../../source/features.md:22
+msgid "Five capability slots"
+msgstr "五个能力插槽"
+
+#: ../../source/features.md:26
+msgid "`pitch` slot"
+msgstr "`pitch` 插槽"
+
+#: ../../source/features.md:26
+msgid "Integrated transcription models and Score Editor"
+msgstr "集成转写模型与 Score Editor"
+
+#: ../../source/features.md:26 ../../source/features.md:56
+msgid "`qq-daddy-slim`, `qq-daddy-models`"
+msgstr "`qq-daddy-slim`、`qq-daddy-models`"
+
+#: ../../source/features.md:26
+msgid ""
+"Backend registry supports pYIN, TorchCREPE, RMVPE, CoreML CLI, deprecated ONNX workers, and "
+"disabled; full editor parity is absent"
+msgstr "后端注册表支持 pYIN、TorchCREPE、RMVPE、CoreML CLI、已弃用 ONNX worker 和 disabled；尚无完整编辑器对等能力"
+
+#: ../../source/features.md:27
+msgid "`stems` slot"
+msgstr "`stems` 插槽"
+
+#: ../../source/features.md:27
+msgid "Full edition bundles engines and stem resources"
+msgstr "Full 版捆绑分轨引擎与资源"
+
+#: ../../source/features.md:27
+msgid "`qq-daddy-slim`, `qq-daddy-stems`, `qq-daddy-models`"
+msgstr "`qq-daddy-slim`、`qq-daddy-stems`、`qq-daddy-models`"
+
+#: ../../source/features.md:27
+msgid ""
+"Native Demucs/MSST selections and legacy subprocess options exist; engines/models remain external"
+" and optional"
+msgstr "已有原生 Demucs/MSST 与旧版子进程选项；引擎和模型仍为外部可选资源"
+
+#: ../../source/features.md:28
+msgid "`midi` slot"
+msgstr "`midi` 插槽"
+
+#: ../../source/features.md:28
+msgid "MIDI file/live-port support in the monolithic runtime"
+msgstr "一体化运行时中的 MIDI 文件/实时端口支持"
+
+#: ../../source/features.md:28
+msgid "`mido-file`, macOS CoreMIDI, isolated legacy rtmidi backends, and disabled are registered"
+msgstr "已注册 `mido-file`、macOS CoreMIDI、隔离旧版 rtmidi 后端和 disabled"
+
+#: ../../source/features.md:29
+msgid "`daw_io` slot"
+msgstr "`daw_io` 插槽"
+
+#: ../../source/features.md:29
+msgid "Format-specific upstream readers/writers and live adapters"
+msgstr "上游按格式划分的读写器与实时适配器"
+
+#: ../../source/features.md:29
+msgid ""
+"Multi-select Ardour XML, REAPER RPP, OSC bridge, or disabled; this is a backend selector, not "
+"full DAW parity"
+msgstr "可多选 Ardour XML、REAPER RPP、OSC bridge 或 disabled；这是后端选择器，不代表完整 DAW 对等能力"
+
+#: ../../source/features.md:30
+msgid "`gui_dnd` slot"
+msgstr "`gui_dnd` 插槽"
+
+#: ../../source/features.md:30
+msgid "Desktop file input and editor UI"
+msgstr "桌面文件输入与编辑器 UI"
+
+#: ../../source/features.md:30
+msgid "Stdlib file dialog, localhost web upload, `tkinterdnd2`, or headless/disabled"
+msgstr "标准库文件对话框、localhost Web 上传、`tkinterdnd2` 或 headless/disabled"
+
+#: ../../source/features.md:31
+msgid "Slot persistence and matrix tests"
+msgstr "插槽持久化与矩阵测试"
+
+#: ../../source/features.md:31
+msgid "Not exposed as a modular backend matrix"
+msgstr "未以模块化后端矩阵形式公开"
+
+#: ../../source/features.md:31
+msgid "JSON persistence, package resolution, validation, availability probes, presets, and `test-matrix`"
+msgstr "JSON 持久化、依赖解析、组合验证、可用性探测、预设和 `test-matrix`"
+
+#: ../../source/features.md:33
+msgid "DAW formats and project files"
+msgstr "DAW 格式与工程文件"
+
+#: ../../source/features.md:37
+msgid "DAW format registry"
+msgstr "DAW 格式注册表"
+
+#: ../../source/features.md:37
+msgid "Broad native/exchange format project API"
+msgstr "广泛的原生/交换格式工程 API"
+
+#: ../../source/features.md:37
+msgid ""
+"Detection registry covers 13 format IDs using extensions, bundle structure, and selected magic "
+"bytes"
+msgstr "通过扩展名、bundle 结构和指定 magic bytes 检测 13 种格式 ID"
+
+#: ../../source/features.md:38
+msgid "Ableton Live `.als`"
+msgstr "Ableton Live `.als`"
+
+#: ../../source/features.md:38
+msgid "Arrangement read/edit, media relink, transfer, limited preview"
+msgstr "编排读取/编辑、素材重连、迁徙、有限试听"
+
+#: ../../source/features.md:38
+msgid "`qq-daddy-slim`; later `qd-xml-session-offline`"
+msgstr "`qq-daddy-slim`；后续 `qd-xml-session-offline`"
+
+#: ../../source/features.md:38
+msgid ""
+"Stdlib inspection plus dry-run-default tempo and track-rename editing; full upstream "
+"arrangement/device transfer is not ported"
+msgstr "标准库检查以及默认 dry-run 的速度和轨名编辑；完整上游编排/设备迁徙尚未移植"
+
+#: ../../source/features.md:39
+msgid "Ardour `.ardour`"
+msgstr "Ardour `.ardour`"
+
+#: ../../source/features.md:39
+msgid "Session inspection and selected upstream edits"
+msgstr "会话检查与部分上游编辑"
+
+#: ../../source/features.md:39
+msgid "`qq-daddy-slim`; later `qd-ardour-offline`"
+msgstr "`qq-daddy-slim`；后续 `qd-ardour-offline`"
+
+#: ../../source/features.md:39
+msgid ""
+"Read-only XML session adapter and mix/preset-related helpers; general session writing and live "
+"OSC control are not complete"
+msgstr "有只读 XML 会话适配器和混音/预置相关辅助；通用会话写入与实时 OSC 控制尚未完成"
+
+#: ../../source/features.md:40
+msgid "Cubase/Nuendo `.cpr`/`.npr`"
+msgstr "Cubase/Nuendo `.cpr`/`.npr`"
+
+#: ../../source/features.md:40
+msgid "Native project creation/editing, notes, mixer, arrangement, transfer"
+msgstr "原生工程创建/编辑、音符、混音、编排、迁徙"
+
+#: ../../source/features.md:40
+msgid "`qq-daddy-slim`; later `qd-cubase-offline`"
+msgstr "`qq-daddy-slim`；后续 `qd-cubase-offline`"
+
+#: ../../source/features.md:40
+msgid ""
+"RIF2/RIFX inspection, track/timing/event inventory, mixdown helpers, and UI-decoupled safety "
+"logic; full native writer and Pattern decoding are missing"
+msgstr "有 RIF2/RIFX 检查、轨道/时序/事件清单、缩混辅助和 UI 解耦安全逻辑；完整原生写入器和 Pattern 解码仍缺失"
+
+#: ../../source/features.md:41
+msgid "REAPER offline `.rpp`"
+msgstr "REAPER 离线 `.rpp`"
+
+#: ../../source/features.md:41
+msgid "Create/read/edit projects, embedded MIDI, transfer, headless render"
+msgstr "创建/读取/编辑工程、内嵌 MIDI、迁徙、后台渲染"
+
+#: ../../source/features.md:41
+msgid "`qq-daddy-slim`; later `qd-reaper-offline`"
+msgstr "`qq-daddy-slim`；后续 `qd-reaper-offline`"
+
+#: ../../source/features.md:41
+msgid ""
+"Inspection, creation, safe tempo/track edits, preset operations, and `reaper.exe -renderproject` "
+"exist; complete upstream editing/transfer coverage does not"
+msgstr "已有检查、创建、安全速度/轨名编辑、预置操作和 `reaper.exe -renderproject`；尚无完整上游编辑/迁徙覆盖"
+
+#: ../../source/features.md:42
+msgid "REAPER online"
+msgstr "REAPER 在线"
+
+#: ../../source/features.md:42
+msgid "Opt-in REAPER 7 ReaScript live read/write with guarded tokens"
+msgstr "可选启用的 REAPER 7 ReaScript 实时读写和受保护 token"
+
+#: ../../source/features.md:42 ../../source/features.md:43 ../../source/features.md:61
+#: ../../source/features.md:62 ../../source/features.md:63 ../../source/features.md:71
+#: ../../source/features.md:75 ../../source/features.md:84 ../../source/features.md:95
+#: ../../source/features.md:98
+msgid "**Planned**"
+msgstr "**Planned**"
+
+#: ../../source/features.md:42
+msgid "`qd-reaper-online`"
+msgstr "`qd-reaper-online`"
+
+#: ../../source/features.md:42
+msgid ""
+"v0.5 assigns the upstream Lua mailbox bridge to a new online adapter; it is not a current Slim "
+"live-control tool"
+msgstr "v0.5 将上游 Lua mailbox bridge 分配给新的在线适配器；当前 Slim 没有此实时控制工具"
+
+#: ../../source/features.md:43
+msgid "Logic Pro `.logicx`"
+msgstr "Logic Pro `.logicx`"
+
+#: ../../source/features.md:43
+msgid "Native read/write subsets, arrangement transfer, audit and media checks"
+msgstr "原生读写子集、编排迁徙、审计与媒体检查"
+
+#: ../../source/features.md:43
+msgid "`qd-logic-offline`"
+msgstr "`qd-logic-offline`"
+
+#: ../../source/features.md:43
+msgid ""
+"Slim currently has format/bundle detection; the v0.5 read-only suite remains to be split from "
+"upstream"
+msgstr "Slim 当前仅有格式/bundle 检测；v0.5 只读套件仍待从上游拆分"
+
+#: ../../source/features.md:44
+msgid "Studio One/Fender `.song`"
+msgstr "Studio One/Fender `.song`"
+
+#: ../../source/features.md:44
+msgid "Native inspection/editing, notes/clips, template transfer, experimental MCU"
+msgstr "原生检查/编辑、音符/片段、模板迁徙、实验 MCU"
+
+#: ../../source/features.md:44
+msgid "`qq-daddy-slim`; later `qd-studio-offline`"
+msgstr "`qq-daddy-slim`；后续 `qd-studio-offline`"
+
+#: ../../source/features.md:44
+msgid ""
+"Safe ZIP/XML inspection and track rename exist; full note/clip/template writing and online MCU "
+"are not ported"
+msgstr "已有安全 ZIP/XML 检查和轨道改名；完整音符/片段/模板写入与在线 MCU 尚未移植"
+
+#: ../../source/features.md:45
+msgid "FL Studio `.flp`"
+msgstr "FL Studio `.flp`"
+
+#: ../../source/features.md:45
+msgid "Native create/read/edit and playlist/pattern transfer"
+msgstr "原生创建/读取/编辑及播放列表/Pattern 迁徙"
+
+#: ../../source/features.md:45 ../../source/features.md:46 ../../source/features.md:47
+#: ../../source/features.md:48
+msgid "**Not in scope**"
+msgstr "**Not in scope**"
+
+#: ../../source/features.md:45 ../../source/features.md:46 ../../source/features.md:47
+#: ../../source/features.md:48
+msgid "`QQ-Daddy`; future adapter unassigned"
+msgstr "`QQ-Daddy`；未来适配器未指定"
+
+#: ../../source/features.md:45
+msgid "Slim detects the format only; no current v0.5 FL adapter is assigned"
+msgstr "Slim 仅检测格式；当前 v0.5 未分配 FL 适配器"
+
+#: ../../source/features.md:46
+msgid "Pro Tools `.ptx` and AAF"
+msgstr "Pro Tools `.ptx` 与 AAF"
+
+#: ../../source/features.md:46
+msgid "Experimental timeline/audio interchange"
+msgstr "实验性时间线/音频交接"
+
+#: ../../source/features.md:46
+msgid ""
+"Detection only in Slim; upstream interoperability is experimental and no Slim writer is planned "
+"in v0.5"
+msgstr "Slim 仅检测；上游互操作仍为实验性，v0.5 没有 Slim 写入器计划"
+
+#: ../../source/features.md:47
+msgid "ACE Studio `.acep`"
+msgstr "ACE Studio `.acep`"
+
+#: ../../source/features.md:47
+msgid "Project conversion to/from selected Steinberg/DAWproject formats"
+msgstr "与部分 Steinberg/DAWproject 格式互相转换"
+
+#: ../../source/features.md:47
+msgid "Detection only in Slim; vocal synthesis and singer-state reconstruction are separate problems"
+msgstr "Slim 仅检测；歌声合成与歌手状态重建属于另一类问题"
+
+#: ../../source/features.md:48
+msgid "Bitwig `.bwproject`"
+msgstr "Bitwig `.bwproject`"
+
+#: ../../source/features.md:48
+msgid "Native read-only inspection and limited experimental live control"
+msgstr "原生只读检查与有限实验性实时控制"
+
+#: ../../source/features.md:48
+msgid "Slim detection does not provide native arrangement editing"
+msgstr "Slim 检测并不提供原生编排编辑"
+
+#: ../../source/features.md:49
+msgid "DAWproject exchange"
+msgstr "DAWproject 交换格式"
+
+#: ../../source/features.md:49
+msgid "Read/edit selected clips, notes, mix fields, markers, automation"
+msgstr "读取/编辑部分片段、音符、混音字段、标记、自动化"
+
+#: ../../source/features.md:49
+msgid "`qq-daddy-slim`; optional `qd-xml-session-offline`"
+msgstr "`qq-daddy-slim`；可选 `qd-xml-session-offline`"
+
+#: ../../source/features.md:49
+msgid "Generic XML/ZIP inspection is present; upstream's full editable exchange mapping is not ported"
+msgstr "已有通用 XML/ZIP 检查；上游完整的可编辑交换映射尚未移植"
+
+#: ../../source/features.md:51
+msgid "MIDI, audio, models, and rendering"
+msgstr "MIDI、音频、模型与渲染"
+
+#: ../../source/features.md:55
+msgid "Standard MIDI inspection/editing"
+msgstr "标准 MIDI 检查/编辑"
+
+#: ../../source/features.md:55
+msgid "Note, controller, bend, tempo/meter, and project-embedded MIDI tools"
+msgstr "音符、控制器、弯音、速度/拍号和工程内嵌 MIDI 工具"
+
+#: ../../source/features.md:55
+msgid ""
+"Pure stdlib SMF 0/1 inspection and non-destructive note transpose, velocity, quantization, range,"
+" and channel edits; not the whole upstream editor"
+msgstr "纯标准库 SMF 0/1 检查与非破坏性音符移调、力度、量化、音域和通道编辑；不是完整上游编辑器"
+
+#: ../../source/features.md:56
+msgid "Audio-to-MIDI transcription"
+msgstr "音频转 MIDI"
+
+#: ../../source/features.md:56
+msgid "Multiple recognition profiles, editable `.qqscore`, ARA/Prism workflows"
+msgstr "多种识别配置、可编辑 `.qqscore`、ARA/Prism 工作流"
+
+#: ../../source/features.md:56
+msgid ""
+"Pitch provider protocol/backends exist; the complete Score Editor and cross-mode freeze workflow "
+"remain upstream"
+msgstr "已有音高 provider 协议/后端；完整 Score Editor 和跨模式冻结工作流仍在上游"
+
+#: ../../source/features.md:57
+msgid "Prism reference capture"
+msgstr "Prism 参照捕获"
+
+#: ../../source/features.md:57
+msgid "Optional Windows Prism comparison and editable reference take"
+msgstr "Windows 可选 Prism 对比与可编辑参照 take"
+
+#: ../../source/features.md:57
+msgid ""
+"Optional wrapper for an externally installed `prism-archive-host.exe`; Prism is not bundled and "
+"the integrated editor is not ported"
+msgstr "可包装外部安装的 `prism-archive-host.exe`；不捆绑 Prism，也未移植集成编辑器"
+
+#: ../../source/features.md:58
+msgid "Stem input/output boundary"
+msgstr "分轨输入/输出边界"
+
+#: ../../source/features.md:58
+msgid "WAV/MP3 separation, format preservation/conversion, RF64 and decode checks"
+msgstr "WAV/MP3 分轨、格式保持/转换、RF64 与解码检查"
+
+#: ../../source/features.md:58
+msgid "`qq_daddy_stem_io.py` ports the v1.5.44 boundary with cancellation and collision-safe publication"
+msgstr "`qq_daddy_stem_io.py` 移植了 v1.5.44 边界，并包含取消和防碰撞发布"
+
+#: ../../source/features.md:59
+msgid "Stem engines and model catalog"
+msgstr "分轨引擎与模型目录"
+
+#: ../../source/features.md:59
+msgid "Integrated karaoke, song, drum, MSST/Demucs workflows"
+msgstr "集成卡拉 OK、整曲、鼓组、MSST/Demucs 工作流"
+
+#: ../../source/features.md:59
+msgid "`qq-daddy-stems`, `qq-daddy-models`, `qq-daddy-runtimes`"
+msgstr "`qq-daddy-stems`、`qq-daddy-models`、`qq-daddy-runtimes`"
+
+#: ../../source/features.md:59
+msgid ""
+"Slim selects backends and resolves assets; actual workers, weights, and optional GPU packs are "
+"downloaded separately"
+msgstr "Slim 负责后端选择与资源解析；实际 worker、权重和可选 GPU 包单独下载"
+
+#: ../../source/features.md:60
+msgid "Audio analysis and mixdown preflight"
+msgstr "音频分析与缩混预检"
+
+#: ../../source/features.md:60
+msgid "Saved-project bus/insert/media checks and full preview analysis"
+msgstr "已保存工程的总线/插入/媒体检查与完整试听分析"
+
+#: ../../source/features.md:60
+msgid "`qq-daddy-slim`; shared analysis later in `audio-hub-mcp`"
+msgstr "`qq-daddy-slim`；共享分析后续进入 `audio-hub-mcp`"
+
+#: ../../source/features.md:60
+msgid ""
+"Read-only mixdown bus and blocker inspection exists; complete upstream listening and display "
+"analysis is not reproduced"
+msgstr "有只读缩混总线和阻塞项检查；未复现上游完整试听与显示分析"
+
+#: ../../source/features.md:61
+msgid "Offline VST3 effect render"
+msgstr "离线 VST3 效果渲染"
+
+#: ../../source/features.md:61
+msgid "Isolated VST3 processing from saved state using native host binaries"
+msgstr "通过原生 host 从已保存状态隔离处理 VST3"
+
+#: ../../source/features.md:61
+msgid "Optional native host, `audio-hub-mcp`, adapter repos"
+msgstr "可选原生 host、`audio-hub-mcp`、适配器仓库"
+
+#: ../../source/features.md:61
+msgid ""
+"No current Slim bundled `QQDaddyHost` render pipeline; REAPER's own CLI render is a separate "
+"available path"
+msgstr "当前 Slim 没有捆绑 `QQDaddyHost` 渲染管线；REAPER 自身 CLI 渲染是另一条已可用路径"
+
+#: ../../source/features.md:62
+msgid "Offline instrument streaming"
+msgstr "离线乐器流式试听"
+
+#: ../../source/features.md:62
+msgid "Continuous VST3 note/CC preview and streaming metrics"
+msgstr "连续 VST3 音符/CC 试听与流式指标"
+
+#: ../../source/features.md:62
+msgid "`qq-daddy-slim`, `audio-hub-mcp`"
+msgstr "`qq-daddy-slim`、`audio-hub-mcp`"
+
+#: ../../source/features.md:62
+msgid ""
+"v0.5 assigns the QDS2 protocol and metrics work; a current integrated streaming implementation is"
+" not present"
+msgstr "v0.5 分配了 QDS2 协议和指标工作；当前没有集成流式实现"
+
+#: ../../source/features.md:63
+msgid "Plug-in displays and retained history"
+msgstr "插件显示与保留历史"
+
+#: ../../source/features.md:63
+msgid "Isolated display capture plus permission-dependent history from supported plug-ins"
+msgstr "隔离画面捕获，以及经授权读取受支持插件的历史"
+
+#: ../../source/features.md:63
+msgid "Optional native host and `audio-hub-mcp`"
+msgstr "可选原生 host 与 `audio-hub-mcp`"
+
+#: ../../source/features.md:63
+msgid ""
+"Requires native host/plug-in cooperation and permission; no promise of parity for arbitrary plug-"
+"ins"
+msgstr "需要原生 host/插件配合和授权；不保证任意插件均能对等支持"
+
+#: ../../source/features.md:64
+msgid "Full project mixdown"
+msgstr "完整工程缩混"
+
+#: ../../source/features.md:64
+msgid "Cubase/Nuendo Stereo Out export and REAPER master render"
+msgstr "Cubase/Nuendo Stereo Out 导出与 REAPER 主输出渲染"
+
+#: ../../source/features.md:64
+msgid "`qq-daddy-slim`; later DAW adapters"
+msgstr "`qq-daddy-slim`；后续 DAW 适配器"
+
+#: ../../source/features.md:64
+msgid ""
+"REAPER CLI render is implemented; Cubase has inspection/eligibility logic but not the complete "
+"upstream UI automation/export path"
+msgstr "REAPER CLI 渲染已实现；Cubase 有检查/资格逻辑，但没有完整上游 UI 自动化/导出路径"
+
+#: ../../source/features.md:66
+msgid "Transfer, arrangement, and plug-in libraries"
+msgstr "迁徙、编排与插件音色库"
+
+#: ../../source/features.md:70
+msgid "Cross-DAW project transfer"
+msgstr "跨 DAW 工程迁徙"
+
+#: ../../source/features.md:70
+msgid "Versioned conversion across multiple native and exchange formats"
+msgstr "多种原生与交换格式间的版本化转换"
+
+#: ../../source/features.md:70
+msgid "`audio-hub-mcp` plus offline adapters"
+msgstr "`audio-hub-mcp` 与离线适配器"
+
+#: ../../source/features.md:70
+msgid ""
+"Slim has selected same-format editors, not a universal codec; v0.5 plans explicit payloads and "
+"loss reports"
+msgstr "Slim 有部分同格式编辑器，不是通用编解码器；v0.5 计划显式 payload 和损失报告"
+
+#: ../../source/features.md:71
+msgid "Cubase/Nuendo arrangement"
+msgstr "Cubase/Nuendo 编排"
+
+#: ../../source/features.md:71
+msgid "Track/folder identity, nested arrangement, offline processing history"
+msgstr "轨道/文件夹身份、嵌套编排、离线处理历史"
+
+#: ../../source/features.md:71
+msgid "`qd-cubase-offline`"
+msgstr "`qd-cubase-offline`"
+
+#: ../../source/features.md:71
+msgid ""
+"Upstream `native_arrange`, graph fields, and bounded processing history are assigned to the "
+"adapter split"
+msgstr "上游 `native_arrange`、图字段和有界处理历史已分配给适配器拆分"
+
+#: ../../source/features.md:72
+msgid "Plug-in scan/catalog"
+msgstr "插件扫描/目录"
+
+#: ../../source/features.md:72
+msgid "Local instrument/effect discovery and parameter/state tooling"
+msgstr "本地乐器/效果器发现和参数/状态工具"
+
+#: ../../source/features.md:72 ../../source/features.md:73
+msgid "`qq-daddy-slim`; consolidate into `plugin-index-mcp`"
+msgstr "`qq-daddy-slim`；后续合并到 `plugin-index-mcp`"
+
+#: ../../source/features.md:72
+msgid "Stdlib VST3/VST2/CLAP/AAX scanner, SQLite catalog, moduleinfo and NI metadata support"
+msgstr "标准库 VST3/VST2/CLAP/AAX 扫描、SQLite 目录、moduleinfo 和 NI 元数据支持"
+
+#: ../../source/features.md:73
+msgid "Preset parsing and injection"
+msgstr "预置解析与注入"
+
+#: ../../source/features.md:73
+msgid "NI/VST3 state parsing and project preset application"
+msgstr "NI/VST3 状态解析和工程预置应用"
+
+#: ../../source/features.md:73
+msgid ""
+"NKSF/NKI/VST preset parsing and analyzed REAPER/Ardour injection paths exist; opaque 4KIN "
+"payloads require captured host state"
+msgstr "已有 NKSF/NKI/VST 预置解析及经过分析的 REAPER/Ardour 注入路径；不透明 4KIN payload 需要捕获宿主状态"
+
+#: ../../source/features.md:74
+msgid "Music Wand manual"
+msgstr "Music Wand 手册"
+
+#: ../../source/features.md:74
+msgid "Music knowledge guidance in the product"
+msgstr "产品中的音乐知识指导"
+
+#: ../../source/features.md:74
+msgid "`qq-daddy-slim`; possible future `music-rag-mcp` integration"
+msgstr "`qq-daddy-slim`；未来可能集成 `music-rag-mcp`"
+
+#: ../../source/features.md:74
+msgid ""
+"Embedded data/query module is available in the Manager; it is not a replacement for a full RAG "
+"service"
+msgstr "管理器中有内嵌数据/查询模块；它不是完整 RAG 服务的替代品"
+
+#: ../../source/features.md:75
+msgid "Agent prompt pack"
+msgstr "Agent 提示资料包"
+
+#: ../../source/features.md:75
+msgid "Upstream edition-matched Agent ZIP and manuals"
+msgstr "与上游版本/版本类型匹配的 Agent ZIP 和手册"
+
+#: ../../source/features.md:75
+msgid "Separate prompt-assets package"
+msgstr "独立 prompt-assets 包"
+
+#: ../../source/features.md:75
+msgid "Slim has an Open Prompt Assets shortcut but does not bundle a complete prompt pack"
+msgstr "Slim 有 Open Prompt Assets 快捷按钮，但未捆绑完整提示资料包"
+
+#: ../../source/features.md:77
+msgid "MCP and CLI surfaces"
+msgstr "MCP 与 CLI 接口"
+
+#: ../../source/features.md:81
+msgid "Slim stdio MCP server"
+msgstr "Slim stdio MCP 服务器"
+
+#: ../../source/features.md:81
+msgid "Large upstream MCP/live-control surface"
+msgstr "大型上游 MCP/实时控制接口"
+
+#: ../../source/features.md:81
+msgid ""
+"21 local tools for setup, slots, inspection, selected REAPER creation/render, and preset "
+"planning; see [Tools](tools.md)"
+msgstr "21 个本地工具，覆盖设置、插槽、检查、部分 REAPER 创建/渲染和预置规划；见[工具](tools.md)"
+
+#: ../../source/features.md:82
+msgid "Manager and format CLIs"
+msgstr "管理器与格式 CLI"
+
+#: ../../source/features.md:82
+msgid "Upstream project and desktop command surfaces"
+msgstr "上游工程和桌面命令接口"
+
+#: ../../source/features.md:82
+msgid ""
+"Manager, slots, MCP control, Ableton, Studio One, REAPER, MIDI, library, preset, and project-api "
+"commands"
+msgstr "管理器、插槽、MCP 控制、Ableton、Studio One、REAPER、MIDI、音色库、预置和 project-api 命令"
+
+#: ../../source/features.md:83
+msgid "Shared audio MCP hub"
+msgstr "共享音频 MCP hub"
+
+#: ../../source/features.md:83
+msgid "Multiple upstream domain tools"
+msgstr "多种上游领域工具"
+
+#: ../../source/features.md:83
+msgid "`audio-hub-mcp`"
+msgstr "`audio-hub-mcp`"
+
+#: ../../source/features.md:83
+msgid ""
+"Existing sibling HTTP/stdio orchestrator; v0.5 narrows it to shared orchestration/analysis and "
+"adapter discovery"
+msgstr "已有独立 HTTP/stdio 编排器；v0.5 将其收窄为共享编排/分析和适配器发现"
+
+#: ../../source/features.md:84
+msgid "Offline/online DAW adapters"
+msgstr "离线/在线 DAW 适配器"
+
+#: ../../source/features.md:84
+msgid "Mixed upstream offline/live tool families"
+msgstr "上游混合的离线/实时工具族"
+
+#: ../../source/features.md:84
+msgid "`qd-<daw>-offline`, `qd-<daw>-online`"
+msgstr "`qd-<daw>-offline`、`qd-<daw>-online`"
+
+#: ../../source/features.md:84
+msgid ""
+"REAPER, Ardour, SV2, Cubase, Logic, Studio, and optional XML/mixer routes are specified; not all "
+"repos are implemented"
+msgstr "已规定 REAPER、Ardour、SV2、Cubase、Logic、Studio 和可选 XML/mixer 路线；并非所有仓库均已实现"
+
+#: ../../source/features.md:85
+msgid "Remote macOS MCP client"
+msgstr "macOS 远程 MCP 客户端"
+
+#: ../../source/features.md:85
+msgid "Platform-specific local client setups"
+msgstr "平台特定的本地客户端设置"
+
+#: ../../source/features.md:85
+msgid "`qq-daddy-mcp-client`"
+msgstr "`qq-daddy-mcp-client`"
+
+#: ../../source/features.md:85
+msgid "Separate zero-dependency stdio-to-HTTP/SSE bridge; transport client only, not a DAW tool owner"
+msgstr "独立零依赖 stdio-to-HTTP/SSE bridge；仅负责传输，不拥有 DAW 工具"
+
+#: ../../source/features.md:86
+msgid "Specialist plug-in index MCP"
+msgstr "专业插件索引 MCP"
+
+#: ../../source/features.md:86
+msgid "Upstream plug-in/preset tools"
+msgstr "上游插件/预置工具"
+
+#: ../../source/features.md:86
+msgid "`plugin-index-mcp`"
+msgstr "`plugin-index-mcp`"
+
+#: ../../source/features.md:86
+msgid "Sibling service exists, while Slim still carries modules scheduled for consolidation"
+msgstr "独立服务已存在，Slim 仍保留计划合并的模块"
+
+#: ../../source/features.md:88
+msgid "Packaging, release, and CI route"
+msgstr "打包、发布与 CI 路线"
+
+#: ../../source/features.md:92
+msgid "Windows Setup.exe"
+msgstr "Windows Setup.exe"
+
+#: ../../source/features.md:92
+msgid "Monolithic Lite/Full installers"
+msgstr "一体化 Lite/Full 安装器"
+
+#: ../../source/features.md:92 ../../source/features.md:93 ../../source/features.md:97
+msgid "`qq-daddy-slim`, `qq-daddy-slim-release`"
+msgstr "`qq-daddy-slim`、`qq-daddy-slim-release`"
+
+#: ../../source/features.md:92
+msgid "Small Inno Setup x64 installer, native launcher, first-run environment setup, SHA-256 sidecar"
+msgstr "小型 Inno Setup x64 安装器、原生启动器、首次环境设置、SHA-256 边车文件"
+
+#: ../../source/features.md:93
+msgid "Windows netinstall ZIP"
+msgstr "Windows netinstall ZIP"
+
+#: ../../source/features.md:93
+msgid "Large runtime/model bundles"
+msgstr "大型运行时/模型包"
+
+#: ../../source/features.md:93
+msgid ""
+"Clean source payload without bundled Python, CUDA, or ONNX weights; catalog asset version can lag"
+" Setup.exe"
+msgstr "干净源码载荷，不捆绑 Python、CUDA 或 ONNX 权重；目录资产版本可能落后于 Setup.exe"
+
+#: ../../source/features.md:94
+msgid "macOS per-arch netinstall"
+msgstr "macOS 按架构 netinstall"
+
+#: ../../source/features.md:94
+msgid "Universal upstream application/resource archives"
+msgstr "上游 Universal 应用/资源归档"
+
+#: ../../source/features.md:94
+msgid "`qq-daddy-slim-macos`, `qq-daddy-slim-release`"
+msgstr "`qq-daddy-slim-macos`、`qq-daddy-slim-release`"
+
+#: ../../source/features.md:94
+msgid "Separate arm64/x86_64 app-bundle ZIP entries; no immutable ML/GPU payload in the app release"
+msgstr "独立 arm64/x86_64 app-bundle ZIP 条目；应用发布不含不变的 ML/GPU 载荷"
+
+#: ../../source/features.md:95
+msgid "Upstream platform installers"
+msgstr "上游平台安装器"
+
+#: ../../source/features.md:95
+msgid "Private `qq-daddy-slim-ci` → `qq-daddy-slim-release`"
+msgstr "私有 `qq-daddy-slim-ci` → `qq-daddy-slim-release`"
+
+#: ../../source/features.md:95
+msgid "v0.5 assigns signed per-arch DMG packaging to private release CI; current catalog documents ZIPs"
+msgstr "v0.5 把按架构签名 DMG 打包分配给私有发布 CI；当前目录记录的是 ZIP"
+
+#: ../../source/features.md:96
+msgid "Public source CI"
+msgstr "公开源码 CI"
+
+#: ../../source/features.md:96
+msgid "Upstream workflows changed/removed in current source"
+msgstr "当前上游工作流已变化/移除"
+
+#: ../../source/features.md:96
+msgid "GitHub-hosted Python 3.15 lint, unit tests, Tk smoke test, provenance check, and wheel dry-run"
+msgstr "GitHub 托管的 Python 3.15 lint、单元测试、Tk 冒烟、来源检查和 wheel dry-run"
+
+#: ../../source/features.md:97
+msgid "Release build automation"
+msgstr "发布构建自动化"
+
+#: ../../source/features.md:97
+msgid "Monolithic release packaging"
+msgstr "一体化发布打包"
+
+#: ../../source/features.md:97
+msgid ""
+"Manual Windows rebuild/publish helper exists; additional public manifest/macOS workflows remain "
+"placeholders"
+msgstr "已有 Windows 手动重建/发布辅助；其他公开清单/macOS 工作流仍是占位"
+
+#: ../../source/features.md:98
+msgid "Private signing/native CI"
+msgstr "私有签名/原生 CI"
+
+#: ../../source/features.md:98
+msgid "Private build hosts and licensed DAW checks"
+msgstr "私有构建主机和需要许可证的 DAW 检查"
+
+#: ../../source/features.md:98
+msgid "`qq-daddy-slim-ci`, `audio-mcp-ci`, optional adapter/assets CI"
+msgstr "`qq-daddy-slim-ci`、`audio-mcp-ci`、可选适配器/资源 CI"
+
+#: ../../source/features.md:98
+msgid ""
+"Private workflow-dispatch packaging and scoped release tokens; never expose signing secrets to "
+"public PRs"
+msgstr "私有 workflow-dispatch 打包和限域发布 token；绝不向公开 PR 暴露签名秘密"
+
+#: ../../source/features.md:99
+msgid "Unified catalog and checksums"
+msgstr "统一目录与校验和"
+
+#: ../../source/features.md:99
+msgid "Release downloads and historical hashes"
+msgstr "发布下载和历史哈希"
+
+#: ../../source/features.md:99
+msgid "`qq-daddy-slim-release`, `qing-releases`"
+msgstr "`qq-daddy-slim-release`、`qing-releases`"
+
+#: ../../source/features.md:99
+msgid ""
+"`index.json` maps platform artifacts to release assets; every payload should have a full 64-hex "
+"SHA-256 sidecar"
+msgstr "`index.json` 将平台资产映射到 Release 文件；每个载荷都应带完整 64 位十六进制 SHA-256 边车文件"

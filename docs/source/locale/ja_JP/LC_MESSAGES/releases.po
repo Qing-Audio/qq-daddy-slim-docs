@@ -1,0 +1,442 @@
+# Japanese translations for QQ Daddy Slim Manual.
+# Copyright (C) 2026 Qing Audio
+msgid ""
+msgstr ""
+"Project-Id-Version: QQ Daddy Slim Manual 0.3.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Qing-Audio/qq-daddy-slim-docs/issues\n"
+"POT-Creation-Date: 2026-12-29 03:23+0800\n"
+"PO-Revision-Date: 2026-12-29 03:29+0800\n"
+"Last-Translator: Qing Audio documentation contributors\n"
+"Language: ja_JP\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: ../../source/releases.md:40
+msgid "macOS DMG"
+msgstr "macOS DMG"
+
+#: ../../source/releases.md:56
+msgid "Windows PowerShell"
+msgstr "Windows PowerShell"
+
+#: ../../source/releases.md:88
+msgid "Planned"
+msgstr "計画中"
+
+#: ../../source/releases.md:1
+msgid "Releases and version history"
+msgstr "リリースとバージョン履歴"
+
+#: ../../source/releases.md:3
+msgid "Distribution route"
+msgstr "配布経路"
+
+#: ../../source/releases.md:5
+msgid ""
+"QQ Daddy Slim separates source verification, native packaging, public artifact hosting, and "
+"catalog publication:"
+msgstr "QQ Daddy Slim は、ソース検証、ネイティブパッケージング、公開アセットホスティング、カタログ公開を分離しています。"
+
+#: ../../source/releases.md:23
+msgid ""
+"**Public source CI** runs tests on GitHub-hosted runners without release/signing secrets. Slim "
+"currently has Python 3.15 lint, unit tests, a Linux Tk smoke test, provenance check, and wheel "
+"dry-run."
+msgstr ""
+"**公開ソース CI** は GitHub ホストランナーでテストを実行し、リリース/署名シークレットを持ちません。Slim には現在、Python 3.15 "
+"lint、ユニットテスト、Linux Tk スモークテスト、来歴確認、wheel dry-run があります。"
+
+#: ../../source/releases.md:24
+msgid ""
+"**Native packaging** creates the Windows Setup.exe/netinstall ZIP and macOS per-arch app bundles "
+"without bundling models, PyTorch, or CUDA/cuDNN."
+msgstr ""
+"**ネイティブパッケージング** は Windows Setup.exe/netinstall ZIP と macOS "
+"アーキテクチャ別アプリバンドルを作成し、モデル、PyTorch、CUDA/cuDNN を同梱しません。"
+
+#: ../../source/releases.md:25
+msgid ""
+"**`qq-daddy-slim-release`** is the single Slim artifact host. Every payload should have a "
+"matching `<asset>.sha256` sidecar."
+msgstr "**`qq-daddy-slim-release`** は Slim の単一アーティファクトホストです。各ペイロードに対応する `<asset>.sha256` サイドカーが必要です。"
+
+#: ../../source/releases.md:26
+msgid ""
+"**`qing-releases/index.json`** records the user-facing product version, platform, byte size, full"
+" SHA-256, install type, source repository, release tag, and asset name. A catalog entry is not "
+"validated merely because an asset exists."
+msgstr ""
+"**`qing-releases/index.json`** は、ユーザー向け製品バージョン、プラットフォーム、バイト数、完全な "
+"SHA-256、インストール種別、ソースリポジトリ、リリースタグ、アセット名を記録します。アセットの存在だけでカタログ項目が検証されるわけではありません。"
+
+#: ../../source/releases.md:28
+msgid ""
+"The Windows `windows/manual-rebuild.ps1` helper can run focused tests, rebuild the "
+"launcher/installer, report bytes/hash, optionally reinstall, and optionally publish through `gh`."
+" Release operators still need to update and validate `qing-releases`; the helper does not make "
+"catalog review unnecessary."
+msgstr ""
+"Windows の `windows/manual-rebuild.ps1` "
+"ヘルパーは、重点テスト、ランチャー/インストーラー再ビルド、バイト数/ハッシュ報告、オプションの再インストール、`gh` による公開を実行できます。それでもリリース担当者は `qing-"
+"releases` を更新して検証する必要があり、このヘルパーはカタログレビューを不要にしません。"
+
+#: ../../source/releases.md:30
+msgid "Current catalog artifacts"
+msgstr "現在のカタログアーティファクト"
+
+#: ../../source/releases.md:32
+msgid ""
+"The local catalog identifies product stable version **0.3.0**, but several sources still point to"
+" v0.1.0 assets. This distinction matters when selecting a download."
+msgstr "ローカルカタログでは製品安定版が **0.3.0** ですが、複数のソースは依然 v0.1.0 アセットを指しています。ダウンロード選択時には、この違いが重要です。"
+
+#: ../../source/releases.md:34
+msgid "Catalog platform"
+msgstr "カタログプラットフォーム"
+
+#: ../../source/releases.md:34
+msgid "Product stable version"
+msgstr "製品安定バージョン"
+
+#: ../../source/releases.md:34
+msgid "Current source tag and asset"
+msgstr "現在のソースタグとアセット"
+
+#: ../../source/releases.md:34
+msgid "Install contract"
+msgstr "インストール契約"
+
+#: ../../source/releases.md:36
+msgid "`windows-x64`"
+msgstr "`windows-x64`"
+
+#: ../../source/releases.md:36 ../../source/releases.md:37 ../../source/releases.md:38
+#: ../../source/releases.md:39
+msgid "`0.3.0`"
+msgstr "`0.3.0`"
+
+#: ../../source/releases.md:36
+msgid "`v0.3.0` → `QQ-Daddy-Slim-0.3.0-Windows-x64-Setup.exe`"
+msgstr "`v0.3.0` → `QQ-Daddy-Slim-0.3.0-Windows-x64-Setup.exe`"
+
+#: ../../source/releases.md:36
+msgid "Silent EXE with `/VERYSILENT /NORESTART`"
+msgstr "`/VERYSILENT /NORESTART` を使うサイレント EXE"
+
+#: ../../source/releases.md:37
+msgid "`windows-x64-netinstall`"
+msgstr "`windows-x64-netinstall`"
+
+#: ../../source/releases.md:37
+msgid "`v0.1.0` → `QQ-Daddy-Slim-Windows-netinstall-x64.zip`"
+msgstr "`v0.1.0` → `QQ-Daddy-Slim-Windows-netinstall-x64.zip`"
+
+#: ../../source/releases.md:37
+msgid "Extract archive and bootstrap manually"
+msgstr "アーカイブを展開して手動ブートストラップ"
+
+#: ../../source/releases.md:38
+msgid "`darwin-arm64`"
+msgstr "`darwin-arm64`"
+
+#: ../../source/releases.md:38
+msgid "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-arm64.zip`"
+msgstr "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-arm64.zip`"
+
+#: ../../source/releases.md:38 ../../source/releases.md:39
+msgid "Install `QQ Daddy Slim.app` as an app bundle"
+msgstr "`QQ Daddy Slim.app` をアプリバンドルとしてインストール"
+
+#: ../../source/releases.md:39
+msgid "`darwin-x64`"
+msgstr "`darwin-x64`"
+
+#: ../../source/releases.md:39
+msgid "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-x86_64.zip`"
+msgstr "`v0.1.0` → `QQ-Daddy-Slim-macOS-netinstall-x86_64.zip`"
+
+#: ../../source/releases.md:40
+msgid "—"
+msgstr "—"
+
+#: ../../source/releases.md:40
+msgid "No current catalog entry documented here"
+msgstr "ここに記録する現在のカタログ項目はありません"
+
+#: ../../source/releases.md:40
+msgid "**Planned** per-arch private-CI route"
+msgstr "**計画中**のアーキテクチャ別プライベート CI 経路"
+
+#: ../../source/releases.md:42
+msgid ""
+"Do not infer that macOS received all 0.3.0 source changes merely because the product-level stable"
+" version says 0.3.0. Read the source tag and asset name, review the release notes, and verify the"
+" exact downloaded bytes."
+msgstr ""
+"製品レベルの安定バージョンが 0.3.0 だからといって、macOS が 0.3.0 "
+"の全ソース変更を受け取ったと推定しないでください。ソースタグとアセット名を読み、リリースノートを確認し、実際にダウンロードしたバイトを検証してください。"
+
+#: ../../source/releases.md:44
+msgid "Verify SHA-256"
+msgstr "SHA-256 の検証"
+
+#: ../../source/releases.md:46
+msgid "Run verification from the directory containing both the artifact and its sidecar."
+msgstr "アーティファクトとサイドカーの両方があるディレクトリで検証を実行します。"
+
+#: ../../source/releases.md:48
+msgid "macOS or Linux"
+msgstr "macOS または Linux"
+
+#: ../../source/releases.md:54
+msgid ""
+"On systems with GNU coreutils, `sha256sum -c <asset>.sha256` is equivalent. The expected line "
+"ends with `OK` for the exact asset filename."
+msgstr "GNU coreutils があるシステムでは `sha256sum -c <asset>.sha256` が同等です。正確なアセットファイル名に対して、期待される行は `OK` で終わります。"
+
+#: ../../source/releases.md:63
+msgid ""
+"Compare the complete 64-character lowercase/uppercase-insensitive hexadecimal digest. Stop if the"
+" file is missing, truncated, different, or lacks a trustworthy sidecar. Slim's managed asset "
+"download path is fail-closed by default; bypassing verification with an explicit override is not "
+"a normal installation recommendation."
+msgstr ""
+"完全な 64 桁の 16 進ダイジェストを比較します。大文字小文字は問いません。ファイルがない、切り詰められている、異なる、信頼できるサイドカーがない場合は停止してください。Slim "
+"の管理されたアセットダウンロードは既定で fail-closed です。明示的な上書きで検証を回避することは、通常のインストール方法として推奨しません。"
+
+#: ../../source/releases.md:65
+msgid "Private `*-ci` packaging route"
+msgstr "プライベート `*-ci` パッケージング経路"
+
+#: ../../source/releases.md:67
+msgid "The v0.5 route assigns sensitive or self-hosted packaging to private CI repositories:"
+msgstr "v0.5 経路では、機密処理やセルフホスト処理をプライベート CI リポジトリに割り当てます。"
+
+#: ../../source/releases.md:69
+msgid "Private repository"
+msgstr "プライベートリポジトリ"
+
+#: ../../source/releases.md:69
+msgid "Planned responsibility"
+msgstr "計画された役割"
+
+#: ../../source/releases.md:69
+msgid "Publication"
+msgstr "公開先"
+
+#: ../../source/releases.md:71
+msgid "`qq-daddy-slim-ci`"
+msgstr "`qq-daddy-slim-ci`"
+
+#: ../../source/releases.md:71
+msgid "Windows Setup.exe/netinstall and macOS arm64/x86_64 DMG builds with sidecars"
+msgstr "Windows Setup.exe/netinstall と macOS arm64/x86_64 DMG、サイドカーのビルド"
+
+#: ../../source/releases.md:71
+msgid "`qq-daddy-slim-release`, then optional reviewed `qing-releases` update"
+msgstr "`qq-daddy-slim-release`、その後必要に応じてレビュー済み `qing-releases` 更新"
+
+#: ../../source/releases.md:72
+msgid "`audio-mcp-ci`"
+msgstr "`audio-mcp-ci`"
+
+#: ../../source/releases.md:72
+msgid "Build the MCP wheelhouse from pinned adapter/hub tags and validate `SHA256SUMS.txt`"
+msgstr "固定アダプター/ハブタグから MCP wheelhouse を構築し、`SHA256SUMS.txt` を検証"
+
+#: ../../source/releases.md:72
+msgid "`audio-mcp-releases`"
+msgstr "`audio-mcp-releases`"
+
+#: ../../source/releases.md:73
+msgid "`daw-adapters-ci` (optional)"
+msgstr "`daw-adapters-ci`（オプション）"
+
+#: ../../source/releases.md:73
+msgid "Headless/live integration checks on licensed DAW hosts"
+msgstr "ライセンスを保有する DAW ホストでヘッドレス/ライブ統合確認"
+
+#: ../../source/releases.md:73
+msgid "Status only; no public artifact required"
+msgstr "ステータスのみ。公開アーティファクトは不要"
+
+#: ../../source/releases.md:74
+msgid "`qq-daddy-assets-ci` (optional)"
+msgstr "`qq-daddy-assets-ci`（オプション）"
+
+#: ../../source/releases.md:74
+msgid "Validate model/stem/runtime manifests, hashes, and notices"
+msgstr "モデル/ステム/ランタイムマニフェスト、ハッシュ、通知を検証"
+
+#: ../../source/releases.md:74
+msgid "Relevant asset release and checksum report"
+msgstr "関連アセットリリースとチェックサムレポート"
+
+#: ../../source/releases.md:76
+msgid ""
+"These repositories should use `workflow_dispatch` or controlled internal tags, not public pull-"
+"request triggers. Signing and release credentials must be scoped to the target release repository"
+" and must never be exposed to forked PR jobs. The private **macOS DMG route is planned**, not a "
+"statement that signed DMGs already exist."
+msgstr ""
+"これらのリポジトリは公開 PR トリガーではなく、`workflow_dispatch` "
+"または管理された内部タグを使用する必要があります。署名とリリース認証情報は対象リリースリポジトリにスコープし、fork PR ジョブへ公開してはいけません。プライベート **macOS DMG "
+"経路は計画中**で、署名済み DMG がすでに存在するという意味ではありません。"
+
+#: ../../source/releases.md:78
+msgid "Slim version history"
+msgstr "Slim バージョン履歴"
+
+#: ../../source/releases.md:80
+msgid ""
+"This table combines the local release catalog, available local artifacts, and source history. A "
+"source-development row is not a published stable release."
+msgstr "この表はローカルリリースカタログ、利用可能なローカルアーティファクト、ソース履歴をまとめたものです。ソース開発行は公開安定版を意味しません。"
+
+#: ../../source/releases.md:82
+msgid "Version/route"
+msgstr "バージョン/経路"
+
+#: ../../source/releases.md:82
+msgid "Status"
+msgstr "ステータス"
+
+#: ../../source/releases.md:82
+msgid "Main content"
+msgstr "主な内容"
+
+#: ../../source/releases.md:84
+msgid "**0.1.0**"
+msgstr "**0.1.0**"
+
+#: ../../source/releases.md:84
+msgid "Published asset baseline"
+msgstr "公開アセットの基準"
+
+#: ../../source/releases.md:84
+msgid ""
+"Initial Slim netinstall architecture, Windows native launcher/Inno Setup, custom venv support, "
+"per-arch macOS ZIPs, Windows netinstall ZIP, SHA-256 sidecars; still the source tag for current "
+"macOS and Windows netinstall catalog assets"
+msgstr ""
+"初期 Slim netinstall 構成、Windows ネイティブランチャー/Inno Setup、カスタム venv、アーキテクチャ別 macOS ZIP、Windows "
+"netinstall ZIP、SHA-256 サイドカー。現在の macOS と Windows netinstall カタログアセットのソースタグでもあります"
+
+#: ../../source/releases.md:85
+msgid "**0.2.0**"
+msgstr "**0.2.0**"
+
+#: ../../source/releases.md:85
+msgid "Local artifact/history"
+msgstr "ローカルアーティファクト/履歴"
+
+#: ../../source/releases.md:85
+msgid ""
+"First-run venv setup, revised MCP controls, split Library Viewer tabs, preset injection and host "
+"controls; local Windows Setup artifact exists but is not the current stable catalog entry"
+msgstr ""
+"初回 venv セットアップ、改良した MCP コントロール、分割 Library Viewer タブ、プリセット注入、ホストコントロール。ローカル Windows Setup "
+"アーティファクトはありますが、現在の安定カタログ項目ではありません"
+
+#: ../../source/releases.md:86
+msgid "**0.3.0**"
+msgstr "**0.3.0**"
+
+#: ../../source/releases.md:86
+msgid "Current Windows stable catalog version"
+msgstr "現在の Windows 安定カタログ版"
+
+#: ../../source/releases.md:86
+msgid ""
+"MCP startup fix, zh-CN layout adjustments, Copy CLI, auto-update work, REAPER create/render, and "
+"manual rebuild flow"
+msgstr "MCP 起動修正、zh-CN レイアウト調整、Copy CLI、自動更新作業、REAPER 作成/レンダー、手動再ビルド経路"
+
+#: ../../source/releases.md:87
+msgid "**0.4.0 development source**"
+msgstr "**0.4.0 開発ソース**"
+
+#: ../../source/releases.md:87
+msgid "Newer than the stable catalog; not listed as a stable release here"
+msgstr "安定カタログより新しく、ここでは安定リリースとして扱いません"
+
+#: ../../source/releases.md:87
+msgid ""
+"Subsequent source work includes NCHAN sidechain parity, optional Prism host wrapper, "
+"Cubase/lossless REAPER editor work, logging improvements, bundled MCP wheel updates, and the "
+"v1.5.44 stem I/O boundary"
+msgstr ""
+"NCHAN サイドチェーン同等性、オプション Prism ホストラッパー、Cubase/ロスレス REAPER エディター作業、ログ改善、同梱 MCP wheel 更新、v1.5.44 ステム "
+"I/O 境界を含む後続ソース"
+
+#: ../../source/releases.md:88
+msgid "**v0.5.x route**"
+msgstr "**v0.5.x 経路**"
+
+#: ../../source/releases.md:88
+msgid ""
+"Pinned upstream backports, `qd-<daw>-offline`/`qd-<daw>-online` split, guarded offline/online "
+"tool names, modular automation, and dedicated private release CI"
+msgstr ""
+"固定アップストリームバックポート、`qd-<daw>-offline`/`qd-<daw>-online` "
+"分割、保護されたオフライン/オンラインツール名、モジュール式オートメーション、専用プライベートリリース CI"
+
+#: ../../source/releases.md:90
+msgid ""
+"Upstream QQ-Daddy **1.5.44** at `cbba6dc` is a migration reference, not a QQ Daddy Slim version. "
+"Its current license policy and third-party model restrictions must be evaluated per migrated file"
+" and asset; see [GPU and slots](gpu-and-slots.md)."
+msgstr ""
+"アップストリーム QQ-Daddy **1.5.44**（`cbba6dc`）は移行参照で、QQ Daddy Slim "
+"のバージョンではありません。現在のライセンスポリシーとサードパーティモデル制限は、移植ファイルとアセットごとに評価する必要があります。[GPU とスロット](gpu-and-slots.md) "
+"を参照してください。"
+
+#: ../../source/releases.md:92
+msgid "Release review checklist"
+msgstr "リリースレビューチェックリスト"
+
+#: ../../source/releases.md:94
+msgid "Pin the application and native-shell source revisions; do not build from a floating branch."
+msgstr "アプリとネイティブシェルのソースリビジョンを固定し、浮動ブランチからビルドしない。"
+
+#: ../../source/releases.md:95
+msgid "Run source tests and record actual exit codes."
+msgstr "ソーステストを実行し、実際の終了コードを記録する。"
+
+#: ../../source/releases.md:96
+msgid ""
+"Confirm that no model weights, CUDA packs, credentials, private signing material, or unrelated "
+"dirty files entered the package."
+msgstr "モデルの重み、CUDA パック、認証情報、プライベート署名資料、無関係な変更ファイルがパッケージに入っていないことを確認する。"
+
+#: ../../source/releases.md:97
+msgid "Produce separate architecture artifacts and reject accidental universal/mixed payloads."
+msgstr "アーキテクチャ別アーティファクトを作成し、意図しない Universal/混合ペイロードを拒否する。"
+
+#: ../../source/releases.md:98
+msgid "Generate and independently verify full 64-hex SHA-256 sidecars."
+msgstr "完全な 64 桁 SHA-256 サイドカーを生成し、独立して検証する。"
+
+#: ../../source/releases.md:99
+msgid "Upload only to `qq-daddy-slim-release` (or the appropriate unified MCP/asset release host)."
+msgstr "`qq-daddy-slim-release`（または対応する統一 MCP/アセットリリースホスト）だけにアップロードする。"
+
+#: ../../source/releases.md:100
+msgid ""
+"Update `qing-releases/index.json` with the real version, bytes, hash, source tag, asset, and "
+"install contract; do not leave stale metadata unintentionally."
+msgstr "実際のバージョン、バイト数、ハッシュ、ソースタグ、アセット、インストール契約で `qing-releases/index.json` を更新し、古いメタデータを意図せず残さない。"
+
+#: ../../source/releases.md:101
+msgid "From the `qing-releases` checkout, run its validator and review the result:"
+msgstr "`qing-releases` チェックアウトで検証ツールを実行して結果を確認する。"
+
+#: ../../source/releases.md:107
+msgid ""
+"Test the catalog install path on each claimed platform and keep planned assets out of the stable "
+"catalog until they actually exist."
+msgstr "サポートを明示した各プラットフォームでカタログインストール経路をテストし、計画中のアセットが実在するまでは安定カタログに入れない。"
