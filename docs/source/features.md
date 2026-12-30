@@ -97,3 +97,31 @@ A format can be detectable without being readable, readable without being writab
 | Release build automation | Monolithic release packaging | **Partial** | `qq-daddy-slim`, `qq-daddy-slim-release` | Manual Windows rebuild/publish helper exists; additional public manifest/macOS workflows remain placeholders |
 | Private signing/native CI | Private build hosts and licensed DAW checks | **Planned** | `qq-daddy-slim-ci`, `audio-mcp-ci`, optional adapter/assets CI | Private workflow-dispatch packaging and scoped release tokens; never expose signing secrets to public PRs |
 | Unified catalog and checksums | Release downloads and historical hashes | **Available** | `qq-daddy-slim-release`, `qing-releases` | `index.json` maps platform artifacts to release assets; every payload should have a full 64-hex SHA-256 sidecar |
+
+## Cross-DAW & Host Feature Matrix
+
+Summary of current and planned capabilities across supported DAWs, vocal hosts, and instrument engines (`v0.7` baseline with deferred items flagged as `Planned (v0.8)`).
+
+| Capability | REAPER 7 | Ardour 9 | Cubase 11–16 | Logic Pro | Ableton Live | Studio One | Synthesizer V Studio 2 | Kontakt 8 / Komplete Kontrol (NI) |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Inspect / Parse Session | Yes | Yes | Partial | Planned (v0.8) | Partial | Partial | Yes | Partial |
+| Lossless Copy-on-Write Edit | Yes | Partial | Partial | Planned (v0.8) | Partial | Partial | Yes | Partial |
+| Create Project / Template | Yes | Partial | Partial | Planned (v0.8) | No | No | Yes | N/A |
+| Offline Headless Render | Yes | Partial | No | No | No | No | Yes | Yes (via REAPER) |
+| Live Online Bridge / MCP | Yes | Yes | Partial | No | No | No | Partial | Partial |
+| Stem Export / Split | Yes | Partial | Partial | No | No | No | Partial | N/A |
+| VST3 Harvest / Inject | Yes | Partial | Partial | No | No | No | Yes | Yes |
+| VST2 / Built-in Harvest (ReaPlugs) | Yes | Partial | No | No | No | No | N/A | Partial |
+| Native Preset / Chunk Builder | Yes | Partial | No | No | No | No | Yes | Yes |
+| MIDI / Notes Read & Write | Yes | Partial | Partial | Planned (v0.8) | Partial | Partial | Yes | Planned (v0.8) |
+| Automation Read & Write | Partial | Partial | Partial | Planned (v0.8) | No | No | Partial | No |
+| `qd-session-ir` Lowering | Yes | Partial | Partial | Planned (v0.8) | Partial | Partial | Partial | N/A |
+| 2-ch Stereo Default Guard | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+| Dark / Follow-System UI & Note Tools | Yes (Slim Tk) | Yes (Slim Tk) | Yes (Slim Tk) | Yes (Slim Tk) | Yes (Slim Tk) | Yes (Slim Tk) | Yes (Slim Tk) | Yes (Slim Tk) |
+
+```{note} Reading this matrix
+- **Yes** = implemented and verified in the current `v0.7` toolchain (CLI/MCP or host integration).
+- **Partial** = inspection, subset editing, or external host assistance exists, without full upstream parity.
+- **Planned (v0.8)** = documented route scheduled for `v0.8` or adapter split; see `v0.8-route.md`.
+- **No** / **N/A** = not currently implemented or not applicable to that host type.
+```
