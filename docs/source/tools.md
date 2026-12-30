@@ -89,7 +89,7 @@ python src/qq_daddy_slots.py probe --preset py315-dsp --python /path/to/venv/bin
 python src/qq_daddy_slots.py test-matrix --no-probe
 ```
 
-The `audio-hub-mcp` process controller provides `status`, `start`, `stop`, and `config`:
+The `qd-hub` process controller provides `status`, `start`, `stop`, and `config`:
 
 ```bash
 python src/qq_daddy_mcp_control.py status
@@ -141,11 +141,11 @@ Opaque Kontakt/Battery `4KIN` state cannot be synthesized reliably from generic 
 
 ## Standalone repositories and the v0.5 adapter route
 
-The architectural direction is a thin `audio-hub-mcp` plus independent DAW adapters. Each adapter owns both CLI and standalone MCP entry points and can run without the hub. **Planned rows below are not claims that all named repositories or tools already exist.**
+The architectural direction is a thin `qd-hub` plus independent DAW adapters. Each adapter owns both CLI and standalone MCP entry points and can run without the hub. **Planned rows below are not claims that all named repositories or tools already exist.**
 
 | Repository or family | Role | Current route/status |
 | --- | --- | --- |
-| `audio-hub-mcp` | Shared HTTP/stdio MCP server, `audio-hub` CLI, cross-DAW orchestration, analysis, workspace tools, adapter discovery | Existing sibling; thin-hub and `offline|online|both` filtering are part of v0.5 |
+| `qd-hub` | Shared HTTP/stdio MCP server, `qd-hub` CLI, cross-DAW orchestration, analysis, workspace tools, adapter discovery | Existing sibling; thin-hub and `offline|online|both` filtering are part of v0.5 |
 | `qd-reaper-offline` | `.rpp` create/read/edit/render and offline automation | Planned extraction from Slim/upstream/Ardour-related tooling |
 | `qd-reaper-online` | Opt-in ReaScript Lua mailbox, guarded live controls, undo, online automation | Planned from upstream v1.5.44 |
 | `qd-ardour-offline` | `.ardour` inspection, new-session/populate/export CLI | Planned split from existing Ardour tooling |
@@ -156,13 +156,13 @@ The architectural direction is a thin `audio-hub-mcp` plus independent DAW adapt
 | `qd-logic-offline` | Logic read-only inspection, AU inventory, audit, media verification, target comparison | Planned v0.5 extraction |
 | `qd-studio-offline` | Studio One/Fender `.song` inspect/edit/compose | Planned; online MCU remains optional/experimental |
 | `qd-xml-session-offline` / `qd-mixer1-online` | Optional Ableton/Bitwig/Live XML and mixer SysEx routes | Optional later split |
-| `qq-daddy-mcp-client` | Zero-dependency macOS stdio-to-HTTP/SSE client bridge | Existing separate client; does not own DAW tools |
-| `plugin-index-mcp` | Standalone plug-in/library/preset index and MCP tools | Existing specialist; Slim scanner/parser/injection consolidation is partial |
-| `audio-mcp-releases` / `qing-releases` | Wheel/artifact distribution and unified catalog | Distribution infrastructure, not CLI/MCP tool owners |
+| `qd-remote-bridge` | Zero-dependency macOS stdio-to-HTTP/SSE client bridge | Existing separate client; does not own DAW tools |
+| `qd-plugin-index` | Standalone plug-in/library/preset index and MCP tools | Existing specialist; Slim scanner/parser/injection consolidation is partial |
+| `qd-suite-releases` / `qing-releases` | Wheel/artifact distribution and unified catalog | Distribution infrastructure, not CLI/MCP tool owners |
 
 ### Offline versus online safety contract
 
 - **Offline** tools operate on saved files, use copy-on-write/atomic output where supported, and do not require a running DAW. They cannot see unsaved session edits.
 - **Online** tools require an explicitly enabled bridge, read-before-write state, short-lived target tokens, confirmation, and scoped undo. A timeout must not be blindly retried because the original operation may have succeeded.
-- CLI names follow `audio-hub offline <daw> <action>` and `audio-hub online <daw> <action>` in the planned route. MCP names use `<daw>_offline_<action>` and `<daw>_online_<action>`; legacy aliases are transitional.
+- CLI names follow `qd-hub offline <daw> <action>` and `qd-hub online <daw> <action>` in the planned route. MCP names use `<daw>_offline_<action>` and `<daw>_online_<action>`; legacy aliases are transitional.
 - Project composers belong to offline adapters. The hub coordinates source export, target composition, verification, and explicit loss/unsupported-feature reports rather than pretending to be a lossless universal converter.

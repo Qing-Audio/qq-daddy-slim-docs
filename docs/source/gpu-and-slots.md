@@ -102,7 +102,7 @@ Keep these environments separate:
 | --- | --- | --- |
 | Python 3.15.3 core | Tk/Web Manager, stdlib tools, DSP, native PyTorch/MPS/CoreMIDI backends | Primary host; use official Python with working Tcl/Tk |
 | Python 3.11 legacy worker | Old ONNX, rtmidi, or audio-separator dependencies | Optional compatibility subprocess, not the core venv |
-| Separate MCP environment | `audio-hub-mcp` and sibling MCP dependencies | Keep its own supported Python/ABI; communicate over stdio/HTTP/CLI rather than mixing site-packages |
+| Separate MCP environment | `qd-hub` and sibling MCP dependencies | Keep its own supported Python/ABI; communicate over stdio/HTTP/CLI rather than mixing site-packages |
 
 The verified compatibility work found no Python 3.15 wheels for `onnxruntime`, `python-rtmidi`, or legacy `diffq`. Therefore:
 

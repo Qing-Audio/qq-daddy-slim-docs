@@ -25,7 +25,7 @@ Slim is not a claim of feature parity with upstream QQ Daddy. It currently imple
 | `qq-daddy-models` | Persistent model manifests and on-demand model assets | Rare, versioned asset releases |
 | `qq-daddy-stems` | Stem worker packages and runtime manifests | Rare, platform-specific asset releases |
 | `qq-daddy-runtimes` | Optional Windows CUDA/cuDNN, CI Python inputs, SDK references | Runtime/SDK changes only |
-| `audio-hub-mcp` and `qd-*` adapters | Shared MCP orchestration and the planned offline/online DAW adapter split | Independent tool releases |
+| `qd-hub` and `qd-*` adapters | Shared MCP orchestration and the planned offline/online DAW adapter split | Independent tool releases |
 | `qq-daddy-slim-release` → `qing-releases/index.json` | Public artifacts, SHA-256 sidecars, and the auto-install catalog | Gated release publication |
 
 The split avoids re-bundling immutable models, stem runtimes, CUDA libraries, and both CPU architectures in every application release. It also creates explicit provenance and checksum boundaries.

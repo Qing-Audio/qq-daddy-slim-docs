@@ -69,7 +69,7 @@ The v0.5 route assigns sensitive or self-hosted packaging to private CI reposito
 | Private repository | Planned responsibility | Publication |
 | --- | --- | --- |
 | `qq-daddy-slim-ci` | Windows Setup.exe/netinstall and macOS arm64/x86_64 DMG builds with sidecars | `qq-daddy-slim-release`, then optional reviewed `qing-releases` update |
-| `audio-mcp-ci` | Build the MCP wheelhouse from pinned adapter/hub tags and validate `SHA256SUMS.txt` | `audio-mcp-releases` |
+| `qd-suite-ci` | Build the MCP wheelhouse from pinned adapter/hub tags and validate `SHA256SUMS.txt` | `qd-suite-releases` |
 | `daw-adapters-ci` (optional) | Headless/live integration checks on licensed DAW hosts | Status only; no public artifact required |
 | `qq-daddy-assets-ci` (optional) | Validate model/stem/runtime manifests, hashes, and notices | Relevant asset release and checksum report |
 

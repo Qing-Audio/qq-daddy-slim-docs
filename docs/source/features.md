@@ -57,21 +57,21 @@ A format can be detectable without being readable, readable without being writab
 | Prism reference capture | Optional Windows Prism comparison and editable reference take | **Partial** | `qq-daddy-slim` | Optional wrapper for an externally installed `prism-archive-host.exe`; Prism is not bundled and the integrated editor is not ported |
 | Stem input/output boundary | WAV/MP3 separation, format preservation/conversion, RF64 and decode checks | **Available** | `qq-daddy-slim` | `qq_daddy_stem_io.py` ports the v1.5.44 boundary with cancellation and collision-safe publication |
 | Stem engines and model catalog | Integrated karaoke, song, drum, MSST/Demucs workflows | **Partial** | `qq-daddy-stems`, `qq-daddy-models`, `qq-daddy-runtimes` | Slim selects backends and resolves assets; actual workers, weights, and optional GPU packs are downloaded separately |
-| Audio analysis and mixdown preflight | Saved-project bus/insert/media checks and full preview analysis | **Partial** | `qq-daddy-slim`; shared analysis later in `audio-hub-mcp` | Read-only mixdown bus and blocker inspection exists; complete upstream listening and display analysis is not reproduced |
-| Offline VST3 effect render | Isolated VST3 processing from saved state using native host binaries | **Planned** | Optional native host, `audio-hub-mcp`, adapter repos | No current Slim bundled `QQDaddyHost` render pipeline; REAPER's own CLI render is a separate available path |
-| Offline instrument streaming | Continuous VST3 note/CC preview and streaming metrics | **Planned** | `qq-daddy-slim`, `audio-hub-mcp` | v0.5 assigns the QDS2 protocol and metrics work; a current integrated streaming implementation is not present |
-| Plug-in displays and retained history | Isolated display capture plus permission-dependent history from supported plug-ins | **Planned** | Optional native host and `audio-hub-mcp` | Requires native host/plug-in cooperation and permission; no promise of parity for arbitrary plug-ins |
+| Audio analysis and mixdown preflight | Saved-project bus/insert/media checks and full preview analysis | **Partial** | `qq-daddy-slim`; shared analysis later in `qd-hub` | Read-only mixdown bus and blocker inspection exists; complete upstream listening and display analysis is not reproduced |
+| Offline VST3 effect render | Isolated VST3 processing from saved state using native host binaries | **Planned** | Optional native host, `qd-hub`, adapter repos | No current Slim bundled `QQDaddyHost` render pipeline; REAPER's own CLI render is a separate available path |
+| Offline instrument streaming | Continuous VST3 note/CC preview and streaming metrics | **Planned** | `qq-daddy-slim`, `qd-hub` | v0.5 assigns the QDS2 protocol and metrics work; a current integrated streaming implementation is not present |
+| Plug-in displays and retained history | Isolated display capture plus permission-dependent history from supported plug-ins | **Planned** | Optional native host and `qd-hub` | Requires native host/plug-in cooperation and permission; no promise of parity for arbitrary plug-ins |
 | Full project mixdown | Cubase/Nuendo Stereo Out export and REAPER master render | **Partial** | `qq-daddy-slim`; later DAW adapters | REAPER CLI render is implemented; Cubase has inspection/eligibility logic but not the complete upstream UI automation/export path |
 
 ## Transfer, arrangement, and plug-in libraries
 
 | Product/feature domain | QQ-Daddy upstream capability | qq-daddy-slim status | Target repo | Notes |
 | --- | --- | --- | --- | --- |
-| Cross-DAW project transfer | Versioned conversion across multiple native and exchange formats | **Partial** | `audio-hub-mcp` plus offline adapters | Slim has selected same-format editors, not a universal codec; v0.5 plans explicit payloads and loss reports |
+| Cross-DAW project transfer | Versioned conversion across multiple native and exchange formats | **Partial** | `qd-hub` plus offline adapters | Slim has selected same-format editors, not a universal codec; v0.5 plans explicit payloads and loss reports |
 | Cubase/Nuendo arrangement | Track/folder identity, nested arrangement, offline processing history | **Planned** | `qd-cubase-offline` | Upstream `native_arrange`, graph fields, and bounded processing history are assigned to the adapter split |
-| Plug-in scan/catalog | Local instrument/effect discovery and parameter/state tooling | **Available** | `qq-daddy-slim`; consolidate into `plugin-index-mcp` | Stdlib VST3/VST2/CLAP/AAX scanner, SQLite catalog, moduleinfo and NI metadata support |
-| Preset parsing and injection | NI/VST3 state parsing and project preset application | **Available** | `qq-daddy-slim`; consolidate into `plugin-index-mcp` | NKSF/NKI/VST preset parsing and analyzed REAPER/Ardour injection paths exist; opaque 4KIN payloads require captured host state |
-| Music Wand manual | Music knowledge guidance in the product | **Available** | `qq-daddy-slim`; possible future `music-rag-mcp` integration | Embedded data/query module is available in the Manager; it is not a replacement for a full RAG service |
+| Plug-in scan/catalog | Local instrument/effect discovery and parameter/state tooling | **Available** | `qq-daddy-slim`; consolidate into `qd-plugin-index` | Stdlib VST3/VST2/CLAP/AAX scanner, SQLite catalog, moduleinfo and NI metadata support |
+| Preset parsing and injection | NI/VST3 state parsing and project preset application | **Available** | `qq-daddy-slim`; consolidate into `qd-plugin-index` | NKSF/NKI/VST preset parsing and analyzed REAPER/Ardour injection paths exist; opaque 4KIN payloads require captured host state |
+| Music Wand manual | Music knowledge guidance in the product | **Available** | `qq-daddy-slim`; possible future `qd-music-rag` integration | Embedded data/query module is available in the Manager; it is not a replacement for a full RAG service |
 | Agent prompt pack | Upstream edition-matched Agent ZIP and manuals | **Planned** | Separate prompt-assets package | Slim has an Open Prompt Assets shortcut but does not bundle a complete prompt pack |
 
 ## MCP and CLI surfaces
@@ -80,10 +80,10 @@ A format can be detectable without being readable, readable without being writab
 | --- | --- | --- | --- | --- |
 | Slim stdio MCP server | Large upstream MCP/live-control surface | **Available** | `qq-daddy-slim` | 21 local tools for setup, slots, inspection, selected REAPER creation/render, and preset planning; see [Tools](tools.md) |
 | Manager and format CLIs | Upstream project and desktop command surfaces | **Available** | `qq-daddy-slim` | Manager, slots, MCP control, Ableton, Studio One, REAPER, MIDI, library, preset, and project-api commands |
-| Shared audio MCP hub | Multiple upstream domain tools | **Available** | `audio-hub-mcp` | Existing sibling HTTP/stdio orchestrator; v0.5 narrows it to shared orchestration/analysis and adapter discovery |
+| Shared audio MCP hub | Multiple upstream domain tools | **Available** | `qd-hub` | Existing sibling HTTP/stdio orchestrator; v0.5 narrows it to shared orchestration/analysis and adapter discovery |
 | Offline/online DAW adapters | Mixed upstream offline/live tool families | **Planned** | `qd-<daw>-offline`, `qd-<daw>-online` | REAPER, Ardour, SV2, Cubase, Logic, Studio, and optional XML/mixer routes are specified; not all repos are implemented |
-| Remote macOS MCP client | Platform-specific local client setups | **Available** | `qq-daddy-mcp-client` | Separate zero-dependency stdio-to-HTTP/SSE bridge; transport client only, not a DAW tool owner |
-| Specialist plug-in index MCP | Upstream plug-in/preset tools | **Partial** | `plugin-index-mcp` | Sibling service exists, while Slim still carries modules scheduled for consolidation |
+| Remote macOS MCP client | Platform-specific local client setups | **Available** | `qd-remote-bridge` | Separate zero-dependency stdio-to-HTTP/SSE bridge; transport client only, not a DAW tool owner |
+| Specialist plug-in index MCP | Upstream plug-in/preset tools | **Partial** | `qd-plugin-index` | Sibling service exists, while Slim still carries modules scheduled for consolidation |
 
 ## Packaging, release, and CI route
 
@@ -95,7 +95,7 @@ A format can be detectable without being readable, readable without being writab
 | macOS DMG | Upstream platform installers | **Planned** | Private `qq-daddy-slim-ci` → `qq-daddy-slim-release` | v0.5 assigns signed per-arch DMG packaging to private release CI; current catalog documents ZIPs |
 | Public source CI | Upstream workflows changed/removed in current source | **Available** | `qq-daddy-slim` | GitHub-hosted Python 3.15 lint, unit tests, Tk smoke test, provenance check, and wheel dry-run |
 | Release build automation | Monolithic release packaging | **Partial** | `qq-daddy-slim`, `qq-daddy-slim-release` | Manual Windows rebuild/publish helper exists; additional public manifest/macOS workflows remain placeholders |
-| Private signing/native CI | Private build hosts and licensed DAW checks | **Planned** | `qq-daddy-slim-ci`, `audio-mcp-ci`, optional adapter/assets CI | Private workflow-dispatch packaging and scoped release tokens; never expose signing secrets to public PRs |
+| Private signing/native CI | Private build hosts and licensed DAW checks | **Planned** | `qq-daddy-slim-ci`, `qd-suite-ci`, optional adapter/assets CI | Private workflow-dispatch packaging and scoped release tokens; never expose signing secrets to public PRs |
 | Unified catalog and checksums | Release downloads and historical hashes | **Available** | `qq-daddy-slim-release`, `qing-releases` | `index.json` maps platform artifacts to release assets; every payload should have a full 64-hex SHA-256 sidecar |
 
 ## Cross-DAW & Host Feature Matrix
